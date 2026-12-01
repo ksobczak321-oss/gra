@@ -2,7 +2,7 @@
   "schema_version": 1,
   "as_of": "2026-12-01",
   "created_at_utc": "2026-12-01T14:42:29.365106+00:00",
-  "status": "LOCAL_IMPLEMENTED_RELEASE_VALIDATION_PENDING",
+  "status": "LOCAL_IMPLEMENTED_CANONICAL_VALIDATED_OWN_PUBLICATION_PENDING",
   "target": {
     "version": "0.15.4.1",
     "cache": "frontend-v32-25",
@@ -190,7 +190,22 @@
     },
     "DEV_tag": null,
     "PREPROD_tag": null,
-    "canonical_artifacts": "PENDING_FROZEN_SOURCE_REFRESH_OR_EXPLICIT_PROOF"
+    "canonical_artifacts": {
+      "status": "PASS_ACTUAL_FROZEN_CODE_CONTENT_INDEPENDENTLY_VALIDATED",
+      "report": "/workspace/work/restore-tutorial-20261201/artifacts/attempt2/canonical-artifacts-summary.json",
+      "report_sha256": "a8da28c54af0da799f7a062caf3a82976045ffb2d00150e8cf102a9f60277e1f",
+      "source_sha": "3c7011d278019bb6c04a06469057dfdbedce7a7a",
+      "master_sheets": 164,
+      "master_rows": 69163,
+      "all413_editorial_rows_exact": true,
+      "two_actual_full_simulations_exact": true,
+      "cache24_economy_and_scenario_values_exact": true,
+      "minigames": 55,
+      "Word_TXT_pairs": 55,
+      "original_private_outer_audit_exit1_preserved": true,
+      "corrected_independent_derived_manifest_audit": "PASS"
+    },
+    "code_source_sha": "3c7011d278019bb6c04a06469057dfdbedce7a7a"
   },
   "boundaries": {
     "actual_account_or_clock_writes": false,
@@ -236,6 +251,18 @@
       "failure_report": "/workspace/work/restore-tutorial-20261201/artifacts/attempt1/failure-facts-export.json",
       "preflight_additional_correction": "Master source_checks must assert practicalTutorialEnabled True for the restored optional course; previousFalse assertion was not executed in this attempt.",
       "model_or_account_mutation": false
+    },
+    {
+      "attempt": 2,
+      "source_sha": "3c7011d278019bb6c04a06469057dfdbedce7a7a",
+      "status": "CANONICAL_CONTENT_PASS_ORIGINAL_PRIVATE_OUTER_AUDIT_EXIT1_PRESERVED",
+      "actual_generation_and_check_steps": 12,
+      "all_actual_steps_exit0": true,
+      "original_outer_runner_exit_code": 1,
+      "original_failure_report": "/workspace/work/restore-tutorial-20261201/artifacts/attempt2/private-audit-failure.json",
+      "continuation_audit": "PASS_INDEPENDENT_NARROW_DERIVED_MANIFEST_AND_ALL_DOCUMENT_CONTENT_AUDIT",
+      "canonical_summary": "/workspace/work/restore-tutorial-20261201/artifacts/attempt2/canonical-artifacts-summary.json",
+      "no_generation_or_simulation_repeated_for_audit_correction": true
     }
   ],
   "current_recipe_copy_readback": {
@@ -244,5 +271,31 @@
     "current": "Find the Windmill on the map and assign one worker. Four units of Grain produce one unit of Flour. Carriers deliver Grain to the Windmill and collect the finished Flour.",
     "legacy": "Find the Windmill on the map and assign one worker. Two units of central Grain make one unit of Food. Carriers collect the finished Food."
   },
-  "local_validation_scope_note": "Full local1831Node and4default+3targetedbrowsers passed before final canonical assertion updates and one rules32 English mill-description correction; no production/reward formula changed. The new frozen publication must pass its own complete CI."
+  "local_validation_scope_note": "Full local1831Node and4default+3targetedbrowsers passed before final canonical assertion updates and one rules32 English mill-description correction; no production/reward formula changed. The new frozen publication must pass its own complete CI.",
+  "code_source_sha": "3c7011d278019bb6c04a06469057dfdbedce7a7a",
+  "version": "0.15.4.1",
+  "cache": "frontend-v32-25",
+  "standalone_cache": "minigames-6",
+  "local_frontend_bundle_after_canonical": {
+    "exit_code": 0,
+    "seconds": 12.792698129999962,
+    "log": "/workspace/work/restore-tutorial-20261201/frontend-bundle28-after-canonical.log",
+    "source": "3c7011d278019bb6c04a06469057dfdbedce7a7a",
+    "scope": "Unchanged full28standard frontendbundle tests after freshcanonical generation"
+  },
+  "local_backend_and_board": {
+    "status": "PASS",
+    "backend": {
+      "tests": 178,
+      "pass": 178,
+      "fail": 0,
+      "log": "/workspace/work/restore-tutorial-20261201/backend-and-board.log"
+    },
+    "boardgame": {
+      "exit_code": 0,
+      "seconds": 0.2892271749999509,
+      "log": "/workspace/work/restore-tutorial-20261201/boardgame-correct-path.log"
+    },
+    "prior_local_wrapper_error": "Backend completedPASS; guessed board test path did not exist, so board suite had not executed. Exact CI board path used here; backend not rerun."
+  }
 }

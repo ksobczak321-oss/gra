@@ -114,7 +114,7 @@ Każda pozycja biblioteki ma własny adres. Wariant wybierzesz w adresie lub w p
 
 Identyfikator gry: expedition-triples.
 
-Źródło katalogu: 34dac392fe569c71cee9b913c38ef9c47667ac3e.
+Źródło katalogu: 3c7011d278019bb6c04a06469057dfdbedce7a7a.
 
 Stan opisu: 22 listopada 2026. Opis dotyczy modeli gry wskazanych poniżej.
 

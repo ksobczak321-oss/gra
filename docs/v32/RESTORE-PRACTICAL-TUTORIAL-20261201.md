@@ -1,6 +1,6 @@
 # Przywrócenie opcjonalnego Samouczka — 1 grudnia2026
 
-**Lokalna implementacja0.15.4.1/frontend-v32-25. Własne CI, Pages, tagi i nowe wdrożenie PRE-PROD PENDING.** Użytkownik polecił „przywróc samouczka” i jawnie zatwierdził DEV oraz PRE-PROD. Bieżący odebrany cache24 zachowuje własne historyczne dowody; nie jest odbiorem nowej zmiany.
+**Lokalna implementacja0.15.4.1/frontend-v32-25. Kanoniczne artefakty zweryfikowane dla źródła`3c7011d278019bb6c04a06469057dfdbedce7a7a`; własne CI, Pages, tagi i nowe wdrożenie PRE-PROD PENDING.** Użytkownik polecił „przywróc samouczka” i jawnie zatwierdził DEV oraz PRE-PROD. Bieżący odebrany cache24 zachowuje własne historyczne dowody; nie jest odbiorem nowej zmiany.
 
 ## Zakres
 

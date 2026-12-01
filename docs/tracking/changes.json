@@ -33357,12 +33357,13 @@
           "tests/harborlight-help-v24-smoke.py"
         ],
         "source_sha": null,
-        "code_source_sha": null,
+        "code_source_sha": "3c7011d278019bb6c04a06469057dfdbedce7a7a",
         "publication_source_sha": null,
         "ci_run_url": null,
         "preprod_run_url": null,
         "manual_execution": "NOT_RUN",
-        "release_note": "0.15.4.1/cache25: lokalne przywrócenie kursu; nowy własny CI, Pages i PRE-PROD PENDING. Wszystkie208 ręcznych wyników NOT RUN. Historia527 kart i207 przypadków pozostaje dokładna."
+        "release_note": "0.15.4.1/cache25: lokalne przywrócenie kursu; nowy własny CI, Pages i PRE-PROD PENDING. Wszystkie208 ręcznych wyników NOT RUN. Historia527 kart i207 przypadków pozostaje dokładna.",
+        "canonical_report": "/workspace/work/restore-tutorial-20261201/artifacts/attempt2/canonical-artifacts-summary.json"
       },
       "notes": [
         "Karta HL-CHG-1177 zachowuje historyczną decyzję o czasowym ukryciu. Nowa dyspozycja przywraca dostęp; starych527 obiektów kart nie przepisano.",
@@ -37923,9 +37924,9 @@
     "candidate_next_release": {
       "version": "0.15.4.1",
       "cache": "frontend-v32-25",
-      "status": "LOCAL_RESTORED_COURSE_VALIDATION_IN_PROGRESS",
-      "source_sha": null,
-      "code_source_sha": null,
+      "status": "CODE_FROZEN_CANONICAL_PASS_OWN_PUBLICATION_PENDING",
+      "source_sha": "3c7011d278019bb6c04a06469057dfdbedce7a7a",
+      "code_source_sha": "3c7011d278019bb6c04a06469057dfdbedce7a7a",
       "publication_sha": null,
       "ci": null,
       "pages": null,
@@ -37935,7 +37936,10 @@
       "evidence": "docs/v32/RESTORE-PRACTICAL-TUTORIAL-20261201.json",
       "manual_user_acceptance": "NOT_RUN",
       "new_PREPROD_authorized": true,
-      "no_reset_PROD_DNS_password_changes": true
+      "no_reset_PROD_DNS_password_changes": true,
+      "standalone_cache": "minigames-6",
+      "canonical_report": "/workspace/work/restore-tutorial-20261201/artifacts/attempt2/canonical-artifacts-summary.json",
+      "master_rows": 69163
     },
     "historical_cache19_candidate_fields": {
       "dev_application_version": "0.15.2.2",
@@ -41046,9 +41050,9 @@
     "pending_restore_practical_tutorial_20261201": {
       "version": "0.15.4.1",
       "cache": "frontend-v32-25",
-      "status": "LOCAL_RESTORED_COURSE_VALIDATION_IN_PROGRESS",
-      "source_sha": null,
-      "code_source_sha": null,
+      "status": "CODE_FROZEN_CANONICAL_PASS_OWN_PUBLICATION_PENDING",
+      "source_sha": "3c7011d278019bb6c04a06469057dfdbedce7a7a",
+      "code_source_sha": "3c7011d278019bb6c04a06469057dfdbedce7a7a",
       "publication_sha": null,
       "ci": null,
       "pages": null,
@@ -41058,7 +41062,10 @@
       "evidence": "docs/v32/RESTORE-PRACTICAL-TUTORIAL-20261201.json",
       "manual_user_acceptance": "NOT_RUN",
       "new_PREPROD_authorized": true,
-      "no_reset_PROD_DNS_password_changes": true
+      "no_reset_PROD_DNS_password_changes": true,
+      "standalone_cache": "minigames-6",
+      "canonical_report": "/workspace/work/restore-tutorial-20261201/artifacts/attempt2/canonical-artifacts-summary.json",
+      "master_rows": 69163
     }
   }
 }
