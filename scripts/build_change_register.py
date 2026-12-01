@@ -169,8 +169,8 @@ def index(data, changes):
         lines[position:position] = [
             '## Bieżące środowiska', '',
             '- Nowy DEV **' + current['dev_application_version'] + '**: `' + current['dev_status'] + '`; CI `' + current['dev_ci'] + '`. Wyniki nowego zakresu wymagają własnego SHA i przebiegu.',
-            '- Odebrany PRE-PROD **' + current['preprod_application_version'] + '**: źródło `' + current['preprod_source_sha'] + '`; [deploy ' + str(current['preprod_deployment_run_id']) + '](https://github.com/ksobczak321-oss/gra/actions/runs/' + str(current['preprod_deployment_run_id']) + '), próba ' + str(current['preprod_deployment_attempt']) + '.',
-            '- PRE-PROD tej wcześniejszej wersji nie oznacza promocji nowych kart. PROD oraz pełny reset kont: bez nowej operacji.',
+            '- Bieżący PRE-PROD **' + current['preprod_application_version'] + '**: źródło `' + current['preprod_source_sha'] + '`; [deploy ' + str(current['preprod_deployment_run_id']) + '](https://github.com/ksobczak321-oss/gra/actions/runs/' + str(current['preprod_deployment_run_id']) + '), próba ' + str(current['preprod_deployment_attempt']) + '.',
+            '- Samo opublikowanie PRE-PROD nie oznacza pełnego odbioru nowych kart. PROD oraz pełny reset kont: bez nowej operacji.',
             current['note'], '',
         ]
     for epic in data['epics']:

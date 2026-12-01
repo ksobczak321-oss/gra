@@ -1,6 +1,8 @@
-# Przywrócenie opcjonalnego Samouczka — 1 grudnia2026
+# Przywrócony Samouczek (25 lekcji) — DEV i PRE-PROD 0.15.4.1; PRE-PROD QUALITY HOLD
 
-**Lokalna implementacja0.15.4.1/frontend-v32-25. Kanoniczne artefakty zweryfikowane dla źródła`3c7011d278019bb6c04a06469057dfdbedce7a7a`; własne CI, Pages, tagi i nowe wdrożenie PRE-PROD PENDING.** Użytkownik polecił „przywróc samouczka” i jawnie zatwierdził DEV oraz PRE-PROD. Bieżący odebrany cache24 zachowuje własne historyczne dowody; nie jest odbiorem nowej zmiany.
+**Opublikowane; pełny odbiór PRE-PROD nieudany.** CODE `3c7011d278019bb6c04a06469057dfdbedce7a7a`, publikacja `62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98`. Własny CI 46687316886: SUCCESS (42 min 52 s), 2016 Node / 173 Python / 84 programy Chromium. Pages 46687316849: SUCCESS (58 s); 469 plików PRE-PROD identycznych z committed package. Standardowy GCP 46696457419, próba 1: FAILURE (7 min 29 s); admin1 nie osiągnął gotowości przed wymaganym limitem 30 s, admin3 NOT_RUN. QUALITY HOLD; nie utworzono udanych artefaktów frontend/receipt ani zaakceptowanego nowego tagu PRE-PROD. Historyczny odbiór cache24 zachowuje odrębne dowody. Audyt przed/po: wszystkie trzy profile zachowały identyczne bajty, początki i generacje wysp oraz zegar admin3. 528 kart / 208 przypadków; wszystkie ręczne wyniki NOT RUN, wcześniejsze próby i dowody zachowano. Bez resetu, zapisów świata lub zegara, zmian haseł, PROD lub DNS.
+
+Oddzielna odczytowa diagnostyka rzeczywistego hostingu ukończyła start admin1 po **3 min 19 s**. Następne 10 s pozostało responsywne; aktualny kurs ma enabled=true, blocking=false. Zapis wyspy pozostał identyczny, bez zmiany zegara lub obejścia TLS. Pomoc pominięto przez istniejący modal (zero kliknięć), więc nie deklarujemy pełnego przejścia panelu. Ten wynik funkcjonalny nie zalicza oryginalnego limitu 30 s, który nadal ma **FAIL**.
 
 ## Zakres
 

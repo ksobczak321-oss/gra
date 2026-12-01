@@ -2,18 +2,20 @@
   "schema_version": 1,
   "as_of": "2026-12-01",
   "created_at_utc": "2026-12-01T14:42:29.365106+00:00",
-  "status": "LOCAL_IMPLEMENTED_CANONICAL_VALIDATED_OWN_PUBLICATION_PENDING",
+  "status": "DEV_PUBLISHED_PREPROD_HOSTING_PUBLISHED_QUALITY_HOLD_NOT_ACCEPTED",
   "target": {
     "version": "0.15.4.1",
     "cache": "frontend-v32-25",
-    "code_source_sha": null,
-    "publication_source_sha": null
+    "code_source_sha": "3c7011d278019bb6c04a06469057dfdbedce7a7a",
+    "publication_source_sha": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98"
   },
   "authorization": {
     "request": "przywróc samouczka",
     "followup_DEV_and_PREPROD_explicitly_authorized": true,
     "authorization_source": "Current conversation, root-confirmed",
-    "PROD_DNS_reset_passwords": "NO_ACTION"
+    "PROD_DNS_reset_passwords": "NO_ACTION",
+    "executed_standard_PREPROD_run": 46696457419,
+    "full_acceptance_completed": false
   },
   "accepted_before_restore": {
     "version": "0.15.4.0",
@@ -177,18 +179,54 @@
   },
   "new_release": {
     "CI": {
-      "status": "PENDING_OWN_EXACT_SOURCE",
-      "run_id": null
+      "status": "SUCCESS",
+      "run_id": 46687316886,
+      "attempt": 1,
+      "Node": 2016,
+      "Python": 173,
+      "Chromium": 84,
+      "seconds": 2572
     },
     "Pages": {
-      "status": "PENDING_OWN_SOURCE_AND_PUBLIC_BYTES",
-      "run_id": null
+      "status": "SUCCESS",
+      "run_id": 46687316849,
+      "attempt": 1,
+      "normal_TLS_files": 468,
+      "separate_XLSX": 2,
+      "seconds": 58
     },
     "PREPROD": {
-      "status": "PENDING_NEW_STANDARD_WORKFLOW_NATIVE_ORIGINAL_ARTIFACTS_PUBLIC_BYTES_ACCOUNTS",
-      "run_id": null
+      "status": "HOSTING_PUBLISHED_BYTE_VERIFIED",
+      "source": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
+      "version": "0.15.4.1",
+      "cache": "frontend-v32-25",
+      "run": 46696457419,
+      "attempt": 1,
+      "hosting_release_completed_at_utc": "2026-12-01T16:54:26.8740904Z",
+      "hosting_log_lines": [
+        1737
+      ],
+      "workflow_conclusion": "failure",
+      "quality": "QUALITY_HOLD_REQUIRED_NATIVE_STARTUP_FAILED",
+      "all469_public_bytes": {
+        "path": "/workspace/work/restore-tutorial-20261201/release/preprod-public-byte-audit.json",
+        "sha256": "3e1e334eb2c9db95c074efa7cf11fc6c6fea56e80207027dc050c2796127ff19",
+        "bytes": 103389
+      },
+      "normal_TLS": true,
+      "comparison_origin": "Committed local package independently checked by unchanged standard verifier; not a successful workflow original artifact",
+      "accepted_at_utc": null,
+      "accepted_tag": null,
+      "full_release_acceptance": false,
+      "run_id": 46696457419
     },
-    "DEV_tag": null,
+    "DEV_tag": {
+      "name": "dev-0.15.4.1-20261201",
+      "object": "21802facd958cb4277ccf0e58f9ef98061415247",
+      "peeled": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
+      "remote_verified": true,
+      "at": "2026-12-01T16:51:54.120170+00:00"
+    },
     "PREPROD_tag": null,
     "canonical_artifacts": {
       "status": "PASS_ACTUAL_FROZEN_CODE_CONTENT_INDEPENDENTLY_VALIDATED",
@@ -216,12 +254,14 @@
     "old527_cards_and207_cases_exact": true
   },
   "remaining_tests": {
-    "full_frontend_Node": "PASS_LOCAL_1831_FROZEN_SOURCE_CI_STILL_REQUIRED",
-    "backend_and_Python": "PENDING_ACTUAL_ROOT_REPORT",
-    "final_source_browser_regressions": "PASS_LOCAL_DEFAULT4_CONTEXTS_AND_THREE_ARCHIVAL_CACHE_PROGRAMS_OWN_CI_STILL_REQUIRED",
-    "canonical_artifacts": "PENDING_ACTUAL_ROOT_REPORT",
-    "CI_and_Pages": "PENDING",
-    "standard_PREPROD_and_independent_audits": "PENDING"
+    "full_frontend_Node": "PASS_OWN_CI_2016_NODE_TOTAL",
+    "backend_and_Python": "PASS_OWN_CI_178_BACKEND_7_BOARD_173_PYTHON",
+    "final_source_browser_regressions": "PASS_OWN_CI_ALL84_PROGRAMS",
+    "canonical_artifacts": "PASS_ACTUAL_FROZEN_CODE_CANONICAL_ARTIFACTS",
+    "CI_and_Pages": "SUCCESS_EXACT_PUB_PUBLIC_BYTES_AND_XLSX_PASS",
+    "standard_PREPROD_and_independent_audits": "QUALITY_HOLD_REQUIRED_ADMIN1_30S_STARTUP_FAIL_ADMIN3_NOT_RUN_ORIGINAL_RECEIPT_ABSENT",
+    "hosted_functional_diagnostic": "COMPLETE_REAL_HOSTED_READ_ONLY_ORIGINAL30S_FAIL_NOT_ACCEPTANCE",
+    "strict_accounts": "PASS_THREE_BYTE_IDENTICAL_PROFILES"
   },
   "local_full_frontend_attempts": [
     {
@@ -324,6 +364,801 @@
         "report_sha256": "ad6c470dcdef79b65b89cadc36157d0967faeafa051fbe5edacce05bb8032c33",
         "scope": "Exact failed full learning-flow-v26 program, all original assertions retained; assert hidden after reload then explicitly reopen from Help. No runtime or canonical changes."
       }
+    },
+    {
+      "source": "65545c039b2e6aa24ab480dcba4ad97d39e4217f",
+      "CI": 46681250068,
+      "attempt": 1,
+      "conclusion": "failure",
+      "workflow_seconds": 1488.0,
+      "completed_node_tests": 2016,
+      "completed_python_tests": 173,
+      "failure_program": "tests/harborlight-release-v28-smoke.py",
+      "failure_line": 138,
+      "cause": "Actual Lighthouse introduction intercepted an unrelated Help click. Scenario-only real notice-close correction later passed the complete program with all original assertions retained.",
+      "full_log": "/workspace/work/restore-tutorial-20261201/release/CI-46681250068-1/CI-full.log",
+      "full_log_sha256": "0b8cbc328dd61914cad9239780ea7b65c8e5db247681f42d3398040146716aab",
+      "full_log_bytes": 649377,
+      "Pages": {
+        "run": 46681250228,
+        "conclusion": "success",
+        "source_of_observation": "/workspace/work/restore-tutorial-20261201/release/final-publication-62d5d0b-pending-facts.json"
+      },
+      "PREPROD": "NOT_DISPATCHED_ROOT_RECORDED",
+      "not_cancelled": true,
+      "targeted_test_correction": {
+        "status": "PASS",
+        "seconds": 98.71325360599985,
+        "scope": "FULL_PROGRAM_PASS_AFTER_SCENARIO_ONLY_REAL_NOTICE_CLOSE",
+        "log": "/workspace/work/restore-tutorial-20261201/ci-review-recovery/release28-retry-attempt1/full-program.log",
+        "log_sha256": "21302065981e9939c58b9d8fcd9501181c012bec9b0216a429d32a8d1c8ab1f2",
+        "original_failure_preserved": true
+      }
     }
-  ]
+  ],
+  "local_post_publication_recovery": {
+    "status": "PASS_35_DISTINCT_COMPLETE_LOCAL_PROGRAMS_ACROSS_COMPLETED_RUNS",
+    "unique_programs": 35,
+    "actual_program_invocations": 40,
+    "historical_failed_invocations": 5,
+    "reports": [
+      {
+        "path": "/workspace/work/restore-tutorial-20261201/ci-review-recovery/cloud18-combined-summary.json",
+        "sha256": "6499c5f316fee3b5eb40668b42478c00040e5e7a97b3733930e40e65aeee1529",
+        "status": "PASS_ALL18_LOCAL_FIXTURE_PROGRAMS"
+      },
+      {
+        "path": "/workspace/work/restore-tutorial-20261201/ci-review-recovery/all17-final-proof.json",
+        "sha256": "5099dfba4de5ef1f90d541ef17688ed87fec428a713fbcfbc45da03c4e21f1c7",
+        "status": "PASS_ALL17_DISTINCT_COMPLETE_POST_REVIEW_BROWSER_PROGRAMS"
+      }
+    ],
+    "all35_pass_log_hashes_independently_rechecked": true,
+    "application_identity_to_final_publication_proof": {
+      "path": "/workspace/work/restore-tutorial-20261201/release/publication-62d5d0b-unchanged-application-proof.json",
+      "sha256": "b1f158ea25b2b7db8a15b6c83f215439ca7878c3c362b09075d67a8b4a21b05f"
+    },
+    "one_contiguous_clean_suite_claimed": false,
+    "all_final_test_sources_run_simultaneously_claimed": false,
+    "new_own_full_CI_PASS_claimed": false,
+    "native_hosted_acceptance_claimed": false,
+    "actual_cloud_or_account_access": false,
+    "original_failures_retained": true,
+    "programs": [
+      "tests/harborlight-v32-live-cas-smoke.py",
+      "tests/harborlight-dev-auth-smoke.py",
+      "tests/harborlight-dev-game-smoke.py",
+      "tests/harborlight-settings-signout-smoke.py",
+      "tests/harborlight-v18-auth-smoke.py",
+      "tests/harborlight-onboarding-v20-smoke.py",
+      "tests/harborlight-v21-features-smoke.py",
+      "tests/harborlight-help-v24-smoke.py",
+      "tests/harborlight-community-v24-smoke.py",
+      "tests/harborlight-charity-v24-smoke.py",
+      "tests/harborlight-manual-checklist-smoke.py",
+      "tests/harborlight-polish-panels-smoke.py",
+      "tests/harborlight-economy-review-v26-smoke.py",
+      "tests/harborlight-housing-v27-smoke.py",
+      "tests/harborlight-onboarding-v28-smoke.py",
+      "tests/harborlight-social-v28-smoke.py",
+      "tests/harborlight-ship-capacity-v28-smoke.py",
+      "tests/harborlight-cloud-interruption-v31-smoke.py",
+      "tests/harborlight-learning-flow-v26-smoke.py",
+      "tests/harborlight-starter-course-v26-smoke.py",
+      "tests/harborlight-learning-feedback-v27-smoke.py",
+      "tests/harborlight-learning-flow-v27-smoke.py",
+      "tests/harborlight-missions-ui-v27-smoke.py",
+      "tests/harborlight-missions-game-v27-smoke.py",
+      "tests/harborlight-release-v28-smoke.py",
+      "tests/harborlight-starter-course-v28-smoke.py",
+      "scripts/test_frontend_v29_learning.py",
+      "tests/harborlight-theatre-v29-smoke.py",
+      "tests/harborlight-adventures-v29-smoke.py",
+      "tests/harborlight-release-v29-smoke.py",
+      "tests/harborlight-theatre-v30-smoke.py",
+      "tests/harborlight-theatre-v30-game-smoke.py",
+      "tests/harborlight-adventures-v31-smoke.py",
+      "tests/harborlight-missions-v31-smoke.py",
+      "tests/harborlight-release-v31-smoke.py"
+    ],
+    "scope": "Local completed isolated fixture programs with disclosed source cohorts. This is not a full84-program local suite or success of the new exact-source CI."
+  },
+  "local_startup_diagnostics": {
+    "status": "LOCAL_DIAGNOSTIC_COMPLETE_ORIGINAL_30S_STARTUP_GATE_REMAINS_FAIL",
+    "source": "3c7011d278019bb6c04a06469057dfdbedce7a7a",
+    "publication_source": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
+    "scope": "Private exact-capture loopback UI on admin1 capture revision647; no live account writes, hosted acceptance, timing waiver, or acceptance claim.",
+    "original_startup_limit_ms": 30000,
+    "quiet_full_replay_absence_hours_approx": 218,
+    "all_original_failures_and_raw_reports_retained": true,
+    "records": [
+      {
+        "report": "/workspace/work/restore-tutorial-20261201/startup-probe/admin1-attempt1/summary.json",
+        "report_sha256": "a7a6cde12f01c61f8cdd3d097f76fdfbfb45907578d73bfca81c952ae707324d",
+        "status": "FAIL_LOCAL_DIAGNOSTIC",
+        "source": "3c7011d278019bb6c04a06469057dfdbedce7a7a",
+        "scope": "Private exact-capture loopback UI, not hosted/native acceptance",
+        "startup_limit_ms": 30000,
+        "startup_elapsed_ms": 1066.2839910000912,
+        "startup_ready": false,
+        "original_failure_preserved": true,
+        "actual_network_or_account_calls": 0,
+        "actual_world_or_clock_writes": false,
+        "source_pins_stable": true,
+        "pinned_source_files": 131,
+        "hosted_acceptance_claimed": false,
+        "full_captured_absence_preserved": false,
+        "raw_payload_passed_without_edits": true,
+        "clock_mode": "Native Date.now offset, continuous real1x; timers/performance/RAF unmodified",
+        "diagnostic_gates": {
+          "startup": false,
+          "full_absence": false,
+          "native_worker_observed": false,
+          "replay_positive_samples": false,
+          "replay_gap": true,
+          "post_ready_10s": false,
+          "post_ready_stays_ready": false,
+          "post_ready_positive_samples": false,
+          "post_ready_gap": false,
+          "real1x_clock_continues": false,
+          "source_pins": true,
+          "no_disallowed_requests": false,
+          "no_browser_errors": true,
+          "no_failed_HTTP": true
+        },
+        "context": "Initial private fixture attempt failed on an unserved local backend/island-name.mjs asset; no successful startup claim."
+      },
+      {
+        "report": "/workspace/work/restore-tutorial-20261201/startup-probe/admin1-attempt2/summary.json",
+        "report_sha256": "c12e7781b0e60d103228fd3e5781644257936b28afc2673c77e5e3c5c1c00858",
+        "status": "FAIL_LOCAL_DIAGNOSTIC",
+        "source": "3c7011d278019bb6c04a06469057dfdbedce7a7a",
+        "scope": "Private exact-capture loopback UI, not hosted/native acceptance",
+        "startup_limit_ms": 30000,
+        "startup_elapsed_ms": 30007.91389699998,
+        "startup_ready": false,
+        "original_failure_preserved": true,
+        "actual_network_or_account_calls": 0,
+        "actual_world_or_clock_writes": false,
+        "source_pins_stable": true,
+        "pinned_source_files": 120,
+        "hosted_acceptance_claimed": false,
+        "startup_error_type": "TimeoutError",
+        "full_captured_absence_preserved": true,
+        "raw_payload_passed_without_edits": true,
+        "clock_mode": "Native Date.now offset, continuous real1x; timers/performance/RAF unmodified",
+        "diagnostic_gates": {
+          "startup": false,
+          "full_absence": true,
+          "native_worker_observed": false,
+          "replay_positive_samples": true,
+          "replay_gap": true,
+          "post_ready_10s": false,
+          "post_ready_stays_ready": false,
+          "post_ready_positive_samples": false,
+          "post_ready_gap": false,
+          "real1x_clock_continues": false,
+          "source_pins": true,
+          "no_disallowed_requests": true,
+          "no_browser_errors": true,
+          "no_failed_HTTP": true
+        },
+        "context": "Subsequent original 30s observation timed out; source and full captured absence retained."
+      },
+      {
+        "report": "/workspace/work/restore-tutorial-20261201/startup-probe/admin1-full-diagnostic-600s-attempt1/summary.json",
+        "report_sha256": "645854216740a78ce1ecbde32d3361e3977447651c92fc3554a290cd0ff51a71",
+        "status": "FAIL_LOCAL_DIAGNOSTIC",
+        "source": "3c7011d278019bb6c04a06469057dfdbedce7a7a",
+        "scope": "Private exact-capture loopback UI, not hosted/native acceptance",
+        "startup_limit_ms": 30000,
+        "startup_elapsed_ms": 600048.8440710006,
+        "startup_ready": false,
+        "original_failure_preserved": true,
+        "actual_network_or_account_calls": 0,
+        "actual_world_or_clock_writes": false,
+        "source_pins_stable": true,
+        "pinned_source_files": 120,
+        "hosted_acceptance_claimed": false,
+        "diagnostic_observation_limit_ms": 600000,
+        "extended_observation_is_diagnostic_only": true,
+        "startup_error_type": "TimeoutError",
+        "original_startup_gate": "FAIL",
+        "full_replay_and_post_ready_completed": false,
+        "full_captured_absence_preserved": true,
+        "raw_payload_passed_without_edits": true,
+        "clock_mode": "Native Date.now offset, continuous real1x; timers/performance/RAF unmodified",
+        "diagnostic_gates": {
+          "startup": false,
+          "full_absence": true,
+          "native_worker_observed": false,
+          "replay_positive_samples": true,
+          "replay_gap": true,
+          "post_ready_10s": false,
+          "post_ready_stays_ready": false,
+          "post_ready_positive_samples": false,
+          "post_ready_gap": false,
+          "real1x_clock_continues": false,
+          "source_pins": true,
+          "no_disallowed_requests": true,
+          "no_browser_errors": true,
+          "no_failed_HTTP": true
+        },
+        "context": "Earlier extended diagnostic timed out after 600048.844071ms without reaching ready. Root described this run as CPU-contended; no independent CPU-contention measurement is claimed.",
+        "startup_heartbeat_max_gap_ms": 300.8999999994412
+      },
+      {
+        "report": "/workspace/work/restore-tutorial-20261201/startup-probe/admin1-quiet-diagnostic-600s-attempt1/summary.json",
+        "report_sha256": "985791d2334aa8ab832a3a2bf26f59ea4c3da9237e8bb00804827f3a07c4fb55",
+        "status": "COMPLETE_LOCAL_DIAGNOSTIC_ORIGINAL_STARTUP_LIMIT_FAIL",
+        "source": "3c7011d278019bb6c04a06469057dfdbedce7a7a",
+        "scope": "Private exact-capture loopback UI, not hosted/native acceptance",
+        "startup_limit_ms": 30000,
+        "startup_elapsed_ms": 197683.81664699974,
+        "startup_ready": true,
+        "original_failure_preserved": true,
+        "actual_network_or_account_calls": 0,
+        "actual_world_or_clock_writes": false,
+        "source_pins_stable": true,
+        "pinned_source_files": 120,
+        "hosted_acceptance_claimed": false,
+        "diagnostic_observation_limit_ms": 600000,
+        "extended_observation_is_diagnostic_only": true,
+        "original_startup_gate": "FAIL",
+        "full_replay_and_post_ready_completed": true,
+        "full_captured_absence_preserved": true,
+        "raw_payload_passed_without_edits": true,
+        "clock_mode": "Native Date.now offset, continuous real1x; timers/performance/RAF unmodified",
+        "cpu_context": "Root explicitly declared no other Chrome or CPU-test processes before launch; not independently inferred by this harness",
+        "diagnostic_gates": {
+          "startup": false,
+          "full_absence": true,
+          "native_worker_observed": true,
+          "replay_positive_samples": true,
+          "replay_gap": true,
+          "post_ready_10s": true,
+          "post_ready_stays_ready": true,
+          "post_ready_positive_samples": true,
+          "post_ready_gap": true,
+          "real1x_clock_continues": true,
+          "source_pins": true,
+          "no_disallowed_requests": true,
+          "no_browser_errors": true,
+          "no_failed_HTTP": true
+        },
+        "context": "Separate quiet full-absence diagnostic completed replay and a responsive 10s native1x window, while the unchanged original 30s startup gate remained FAIL.",
+        "startup_heartbeat_max_gap_ms": 242.5,
+        "post_ready": {
+          "elapsed_ms": 10021.800000000745,
+          "ready": true,
+          "heartbeat_count": 97,
+          "max_gap_ms": 280.5,
+          "virtual_elapsed_ms": 10094,
+          "game_elapsed_ms": 11810,
+          "paused": false
+        },
+        "private_harness": "/workspace/work/restore-tutorial-20261201/startup-probe/probe_startup_quiet.py",
+        "private_harness_sha256": "fb6e1316576111562faa60ffb7aacfb2ccb61181092b7ceb4a62c5f2470bcb62",
+        "optional_help_readback": {
+          "status": "SKIP_EXISTING_MODAL",
+          "report": "/workspace/work/restore-tutorial-20261201/startup-probe/admin1-quiet-diagnostic-600s-attempt1/help-readback.json",
+          "not_part_of_timing_gates": true,
+          "report_sha256": "96a6ee86c29e615872b34841e378a07bf1b46cf217d6bcb4b76a864f25ca08be",
+          "existing_dialog_id": "daily-loyalty-offer",
+          "ui_clicks": 0,
+          "timing_gates_changed": false
+        },
+        "probe_exit_code_root_reported": 1
+      }
+    ],
+    "release_consequence": "Normal acceptance still requires its own actual standard GCP run and every unchanged gate. A conditional published-but-QUALITY-HOLD plan may be considered only after an actual standard GCP failure after hosting; this local diagnostic does not activate that plan or authorize acceptance."
+  },
+  "metadata_preparation_history": [
+    {
+      "status": "ROOT_REPORTED_PRIVATE_ASSERTION_FAILURE_BEFORE_METADATA_WRITES",
+      "cause": "Inline preparation expected literal PASS although the completed summary status is PASS_ALL18_LOCAL_FIXTURE_PROGRAMS; this did not mean the browser programs failed.",
+      "outcome": "Only the five explicitly authorized test files were committed; documentation history was deferred. No application or test result changed.",
+      "source_record": "/workspace/work/restore-tutorial-20261201/release/final-publication-62d5d0b-pending-facts.json",
+      "raw_inline_log_path": null,
+      "scope": "Private metadata preparation, not app CI or a release gate."
+    }
+  ],
+  "initial_restore_implementation_status": "LOCAL_IMPLEMENTED_CANONICAL_VALIDATED_OWN_PUBLICATION_PENDING",
+  "publication_source_sha": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
+  "accepted_at_utc": null,
+  "release_acceptance": {
+    "status": "NOT_ACCEPTED_QUALITY_HOLD",
+    "code_source_sha": "3c7011d278019bb6c04a06469057dfdbedce7a7a",
+    "publication_source_sha": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
+    "CI_run": 46687316886,
+    "Pages_run": 46687316849,
+    "PREPROD_run": 46696457419,
+    "attempt": 1,
+    "accepted_at_utc": null,
+    "accepted_PREPROD_tag": null,
+    "full_release_acceptance": false
+  },
+  "manual_user_acceptance": "NOT_RUN",
+  "account_preservation": {
+    "status": "PASS",
+    "release": "0.15.4.1/cache25",
+    "before_at": "2026-12-01T16:52:11.205Z",
+    "after_at": "2026-12-01T17:01:24.328Z",
+    "same_three_UIDs": true,
+    "all_generations_preserved": true,
+    "all_island_origin_timestamps_preserved": true,
+    "all_generations_and_origin_timestamps_preserved": true,
+    "all_revisions_non_decreasing": true,
+    "all_clock_rate_revision_generation_preserved": true,
+    "profiles_byte_identical": true,
+    "records": [
+      {
+        "uid": "dev-admin1",
+        "same_generation": true,
+        "same_island_origin": true,
+        "island_origin_status": "PRESERVED",
+        "revision_non_decreasing": true,
+        "before_island_started_at": 1795282462850,
+        "after_island_started_at": 1795282462850,
+        "before_onboarding_world_started_at": 1795282462850,
+        "after_onboarding_world_started_at": 1795282462850,
+        "before_revision": 647,
+        "after_revision": 647,
+        "same_payload_hash": true,
+        "legitimate_newer_save_allowed": false,
+        "clock_rate_revision_generation_preserved": true
+      },
+      {
+        "uid": "dev-admin2",
+        "same_generation": true,
+        "same_island_origin": true,
+        "island_origin_status": "PRESERVED",
+        "revision_non_decreasing": true,
+        "before_island_started_at": 1795773549478,
+        "after_island_started_at": 1795773549478,
+        "before_onboarding_world_started_at": 1795773549478,
+        "after_onboarding_world_started_at": 1795773549478,
+        "before_revision": 764,
+        "after_revision": 764,
+        "same_payload_hash": true,
+        "legitimate_newer_save_allowed": false,
+        "clock_rate_revision_generation_preserved": true
+      },
+      {
+        "uid": "dev-admin3",
+        "same_generation": true,
+        "same_island_origin": true,
+        "island_origin_status": "PRESERVED",
+        "revision_non_decreasing": true,
+        "before_island_started_at": 1794837111444,
+        "after_island_started_at": 1794837111444,
+        "before_onboarding_world_started_at": 1794837111444,
+        "after_onboarding_world_started_at": 1794837111444,
+        "before_revision": 597,
+        "after_revision": 597,
+        "same_payload_hash": true,
+        "legitimate_newer_save_allowed": false,
+        "clock_rate_revision_generation_preserved": true,
+        "preserved_selected_rate": 1,
+        "preserved_clock_revision": 12
+      }
+    ],
+    "actual_island_or_clock_writes": false,
+    "accounts_reset_by_auditor": false,
+    "snapshots_rebaselined": false,
+    "raw_save_or_credentials_saved": false,
+    "comparison_network_requests": 0,
+    "manual_user_acceptance": "NOT_RUN"
+  },
+  "frontend_package": {
+    "archive": "/workspace/work/restore-tutorial-20261201/release/committed-frontend-62d5d0b.tar.gz",
+    "archive_sha256": "74dfa8e603618f6714a48a0d0487003750bab111592ac318873714fd3d692f3c",
+    "commit": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
+    "file_count": 469,
+    "manifest_sha256": "273bfc4f48587abc241d4fabd3215e939c16396ecebd0e0b1544d2e09a983c02",
+    "total_bytes": 97006400,
+    "frontend_dir": "/workspace/work/restore-tutorial-20261201/release/verified-local-standard-62d5d0b"
+  },
+  "PREPROD_failure_evidence": {
+    "status": "FAILURE_REQUIRED_NATIVE_STARTUP_NOT_ACCEPTED",
+    "run": 46696457419,
+    "attempt": 1,
+    "source": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
+    "seconds": 449.0,
+    "completed_at": "2026-12-01T17:00:05Z",
+    "failed_step": "Test the actual hosted game in Chromium",
+    "original_log": {
+      "path": "/workspace/work/restore-tutorial-20261201/release/GCP-46696457419-1/GCP-full.log",
+      "sha256": "6b45c5a2d90f0c9e76e4dfee04742ecf5fbdde44a15f4e180a5f16787d053f79",
+      "bytes": 269869
+    },
+    "timeout_log_lines": [
+      1952,
+      1986
+    ],
+    "configured_startup_limit_ms": 30000,
+    "full_readiness_observed": false,
+    "completed_startup_elapsed_ms": null,
+    "admin3": {
+      "status": "NOT_RUN",
+      "reason": "First required admin1 invocation failed before the separate admin3 invocation"
+    },
+    "successful_frontend_and_receipt_steps": "SKIPPED",
+    "original_failure_preserved": true
+  },
+  "publication_proof": {
+    "status": "HOSTING_PUBLISHED_BYTE_VERIFIED",
+    "source": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
+    "version": "0.15.4.1",
+    "cache": "frontend-v32-25",
+    "run": 46696457419,
+    "attempt": 1,
+    "hosting_release_completed_at_utc": "2026-12-01T16:54:26.8740904Z",
+    "hosting_log_lines": [
+      1737
+    ],
+    "workflow_conclusion": "failure",
+    "quality": "QUALITY_HOLD_REQUIRED_NATIVE_STARTUP_FAILED",
+    "all469_public_bytes": {
+      "path": "/workspace/work/restore-tutorial-20261201/release/preprod-public-byte-audit.json",
+      "sha256": "3e1e334eb2c9db95c074efa7cf11fc6c6fea56e80207027dc050c2796127ff19",
+      "bytes": 103389
+    },
+    "normal_TLS": true,
+    "comparison_origin": "Committed local package independently checked by unchanged standard verifier; not a successful workflow original artifact",
+    "accepted_at_utc": null,
+    "accepted_tag": null,
+    "full_release_acceptance": false
+  },
+  "original_artifact_status": {
+    "status": "NO_SUCCESSFUL_FRONTEND_OR_RECEIPT_ARTIFACTS",
+    "artifact_list": {
+      "path": "/workspace/work/restore-tutorial-20261201/release/GCP-46696457419-1/GCP-artifacts-rest.json",
+      "sha256": "25765e1a51fe7aeffda27afec7fd636ea3cf6f4a7f4ccf333d26b1bea065a602",
+      "bytes": 730
+    },
+    "actual_artifacts": [
+      {
+        "id": 15513778659,
+        "node_id": "MDg6QXJ0aWZhY3QxNTUxMzc3ODY1OQ==",
+        "name": "hosted-browserfailure-46696457419-1",
+        "size_in_bytes": 820,
+        "url": "https://api.github.com/repos/ksobczak321-oss/gra/actions/artifacts/15513778659",
+        "archive_download_url": "https://api.github.com/repos/ksobczak321-oss/gra/actions/artifacts/15513778659/zip",
+        "expired": false,
+        "digest": "sha256:8151b90df88c4ffc0172ba8fe6a2892dc43d9ab45fdb72edf38cc07582b4bce6",
+        "created_at": "2026-12-01T17:00:00Z",
+        "updated_at": "2026-12-01T17:00:00Z",
+        "expires_at": "2026-12-08T16:59:59Z",
+        "workflow_run": {
+          "id": 46696457419,
+          "repository_id": 1428128759,
+          "head_repository_id": 1428128759,
+          "head_branch": "main",
+          "head_sha": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98"
+        }
+      }
+    ],
+    "successful_frontend_upload_step": "SKIPPED",
+    "successful_receipt_write_and_upload_steps": "SKIPPED",
+    "original_successful_artifact_pair_verified": false,
+    "receipt_v2_verified": false,
+    "accepted_receipt": null
+  },
+  "actual_report_paths": {
+    "CI": "/workspace/work/restore-tutorial-20261201/release/CI-46687316886-1/CI-summary.json",
+    "Pages": "/workspace/work/restore-tutorial-20261201/release/Pages-46687316849-1/Pages-summary.json",
+    "GCP": "/workspace/work/restore-tutorial-20261201/release/GCP-46696457419-1/GCP-summary.json",
+    "GCP_run": "/workspace/work/restore-tutorial-20261201/release/GCP-46696457419-1/GCP-run-rest.json",
+    "GCP_jobs": "/workspace/work/restore-tutorial-20261201/release/GCP-46696457419-1/GCP-jobs-rest.json",
+    "GCP_log": "/workspace/work/restore-tutorial-20261201/release/GCP-46696457419-1/GCP-full.log",
+    "GCP_artifacts": "/workspace/work/restore-tutorial-20261201/release/GCP-46696457419-1/GCP-artifacts-rest.json",
+    "GCP_hold": "/workspace/work/restore-tutorial-20261201/release/GCP-46696457419-1/publication-quality-hold.json",
+    "Pages_public": "/workspace/work/restore-tutorial-20261201/release/pages-public-byte-audit.json",
+    "Pages_XLSX": "/workspace/work/restore-tutorial-20261201/release/Pages-XLSX-62d5d0b.json",
+    "PREPROD_public": "/workspace/work/restore-tutorial-20261201/release/preprod-public-byte-audit.json",
+    "package": "/workspace/work/restore-tutorial-20261201/release/committed-package.json",
+    "standard_verifier": "/workspace/work/restore-tutorial-20261201/release/strict-local-package-62d5d0b.log",
+    "accounts_before": "/workspace/work/restore-tutorial-20261201/release/before-release25-account-metadata.json",
+    "accounts_after": "/workspace/work/restore-tutorial-20261201/release/after-release25-account-metadata.json",
+    "accounts": "/workspace/work/restore-tutorial-20261201/release/release25-account-preservation.json",
+    "DEV_tag": "/workspace/work/restore-tutorial-20261201/release/DEV-tag-62d5d0b.json",
+    "canonical": "/workspace/work/restore-tutorial-20261201/artifacts/attempt2/canonical-artifacts-summary.json",
+    "history": "/workspace/work/restore-tutorial-20261201/release/final-history-insertions-62d5d0b.DRAFT.json",
+    "source_closure": "/workspace/work/restore-tutorial-20261201/startup-analysis/startup-source-provenance-34dac-to-3c701.json",
+    "hosted_diagnostic": "/workspace/work/restore-tutorial-20261201/startup-probe/hosted-admin1-readonly-diagnostic-attempt1/hosted-summary.json",
+    "TLS_initial_failure": "/workspace/work/restore-tutorial-20261201/startup-probe/hosted-admin1-readonly-diagnostic-attempt1/native-anonymous-TLS-probe.json",
+    "TLS_trace_failure": "/workspace/work/restore-tutorial-20261201/startup-probe/hosted-admin1-readonly-diagnostic-attempt1/native-NSS-trace-result.json",
+    "TLS_EROFS_assessment": "/workspace/work/restore-tutorial-20261201/startup-probe/hosted-admin1-readonly-diagnostic-attempt1/trust-store-assessment-corrected.json",
+    "TLS_verified_after_permission": "/workspace/work/restore-tutorial-20261201/startup-probe/hosted-admin1-readonly-diagnostic-attempt1/native-anonymous-TLS-after-scoped-permission.json"
+  },
+  "actual_report_provenance": {
+    "CI": {
+      "path": "/workspace/work/restore-tutorial-20261201/release/CI-46687316886-1/CI-summary.json",
+      "sha256": "befbfaf831726876d2fca8efd80fc57dbbd87759a754d6c6743530afb6feb242",
+      "bytes": 15256
+    },
+    "Pages": {
+      "path": "/workspace/work/restore-tutorial-20261201/release/Pages-46687316849-1/Pages-summary.json",
+      "sha256": "4a2c33da2cc716bdeaec52e56808c0619233403872cf64b8a76ba375adcfa4fd",
+      "bytes": 2073
+    },
+    "GCP": {
+      "path": "/workspace/work/restore-tutorial-20261201/release/GCP-46696457419-1/GCP-summary.json",
+      "sha256": "e5320ebb2a96c6cd3ac7c1de678855d5ed2c3a86d6f41a2106d3d716a181bd2b",
+      "bytes": 8146
+    },
+    "GCP_run": {
+      "path": "/workspace/work/restore-tutorial-20261201/release/GCP-46696457419-1/GCP-run-rest.json",
+      "sha256": "e54de0a3ebfa30b5222fb0c8458c84a5716bd8b4c28543e3b95097edb458da4d",
+      "bytes": 13732
+    },
+    "GCP_jobs": {
+      "path": "/workspace/work/restore-tutorial-20261201/release/GCP-46696457419-1/GCP-jobs-rest.json",
+      "sha256": "f811e65d7f614147459673113fa2998840819ad02312948f45da1b6f4c767079",
+      "bytes": 12892
+    },
+    "GCP_log": {
+      "path": "/workspace/work/restore-tutorial-20261201/release/GCP-46696457419-1/GCP-full.log",
+      "sha256": "6b45c5a2d90f0c9e76e4dfee04742ecf5fbdde44a15f4e180a5f16787d053f79",
+      "bytes": 269869
+    },
+    "GCP_artifacts": {
+      "path": "/workspace/work/restore-tutorial-20261201/release/GCP-46696457419-1/GCP-artifacts-rest.json",
+      "sha256": "25765e1a51fe7aeffda27afec7fd636ea3cf6f4a7f4ccf333d26b1bea065a602",
+      "bytes": 730
+    },
+    "GCP_hold": {
+      "path": "/workspace/work/restore-tutorial-20261201/release/GCP-46696457419-1/publication-quality-hold.json",
+      "sha256": "d3a50055f0eff4cfd25f008083dea54c8a3107f3af76bbeb12d19e7a410b8d3e",
+      "bytes": 839
+    },
+    "Pages_public": {
+      "path": "/workspace/work/restore-tutorial-20261201/release/pages-public-byte-audit.json",
+      "sha256": "a35bd81ea90248bd691a43e1871a8d9fd633d2f407a117428ce3e4c4868694f0",
+      "bytes": 103935
+    },
+    "Pages_XLSX": {
+      "path": "/workspace/work/restore-tutorial-20261201/release/Pages-XLSX-62d5d0b.json",
+      "sha256": "157919b50bfc6def16d763d95b6bf2451888bd60a7ab434ffad4e88249a58a0c",
+      "bytes": 1055
+    },
+    "PREPROD_public": {
+      "path": "/workspace/work/restore-tutorial-20261201/release/preprod-public-byte-audit.json",
+      "sha256": "3e1e334eb2c9db95c074efa7cf11fc6c6fea56e80207027dc050c2796127ff19",
+      "bytes": 103389
+    },
+    "package": {
+      "path": "/workspace/work/restore-tutorial-20261201/release/committed-package.json",
+      "sha256": "9e92b58f5fb875a6ef45327171fc69868c07d2cb9e89ec7964ed505ad984c7c7",
+      "bytes": 487
+    },
+    "standard_verifier": {
+      "path": "/workspace/work/restore-tutorial-20261201/release/strict-local-package-62d5d0b.log",
+      "sha256": "d903792e0e591cf4fc261af150355ba67437ec7f90168d19463f49774c04d1ca",
+      "bytes": 370
+    },
+    "accounts_before": {
+      "path": "/workspace/work/restore-tutorial-20261201/release/before-release25-account-metadata.json",
+      "sha256": "4c52ca3a02e02dd89fc0916d4c79a669f2ad836e3601131e4ebfc95a69ed25d3",
+      "bytes": 2721
+    },
+    "accounts_after": {
+      "path": "/workspace/work/restore-tutorial-20261201/release/after-release25-account-metadata.json",
+      "sha256": "d10cd02320b5f73a04d7b9e55a25e63bf7e40764d9f932495ce5597655f7c5f3",
+      "bytes": 2726
+    },
+    "accounts": {
+      "path": "/workspace/work/restore-tutorial-20261201/release/release25-account-preservation.json",
+      "sha256": "aea2d848d0bc3db3da889f3ee9f36885b79b3112031c08f0a52a39edec7ec3f4",
+      "bytes": 2551
+    },
+    "DEV_tag": {
+      "path": "/workspace/work/restore-tutorial-20261201/release/DEV-tag-62d5d0b.json",
+      "sha256": "5e76884cd9410409508468382b8829e774b6927cf3f2e99fb6c32698f7ecec37",
+      "bytes": 221
+    },
+    "canonical": {
+      "path": "/workspace/work/restore-tutorial-20261201/artifacts/attempt2/canonical-artifacts-summary.json",
+      "sha256": "a8da28c54af0da799f7a062caf3a82976045ffb2d00150e8cf102a9f60277e1f",
+      "bytes": 113883
+    },
+    "history": {
+      "path": "/workspace/work/restore-tutorial-20261201/release/final-history-insertions-62d5d0b.DRAFT.json",
+      "sha256": "3e88fea1b171bc036c6c526ff717d217ab30167ab87b20491250e7d88ca6a211",
+      "bytes": 17355
+    },
+    "source_closure": {
+      "path": "/workspace/work/restore-tutorial-20261201/startup-analysis/startup-source-provenance-34dac-to-3c701.json",
+      "sha256": "f50593078d865e23ee4e8d763c4c4164bda9f6e319db3cdd0ffda6663e6ba72a",
+      "bytes": 116705
+    },
+    "hosted_diagnostic": {
+      "path": "/workspace/work/restore-tutorial-20261201/startup-probe/hosted-admin1-readonly-diagnostic-attempt1/hosted-summary.json",
+      "sha256": "3efc27b43b1f8c164abae20d15f343ba7db655269ffc6d65cb934a8728db765a",
+      "bytes": 87478
+    },
+    "TLS_initial_failure": {
+      "path": "/workspace/work/restore-tutorial-20261201/startup-probe/hosted-admin1-readonly-diagnostic-attempt1/native-anonymous-TLS-probe.json",
+      "sha256": "ed31a75b362e2f0111a047d29a7808de38a54aa7722a56d345d6e291b9463b34",
+      "bytes": 743
+    },
+    "TLS_trace_failure": {
+      "path": "/workspace/work/restore-tutorial-20261201/startup-probe/hosted-admin1-readonly-diagnostic-attempt1/native-NSS-trace-result.json",
+      "sha256": "52a53536cb9cf7e05e4988e44c4d8d9c5427af23e8955fc90ce11f1ac6305b52",
+      "bytes": 757
+    },
+    "TLS_EROFS_assessment": {
+      "path": "/workspace/work/restore-tutorial-20261201/startup-probe/hosted-admin1-readonly-diagnostic-attempt1/trust-store-assessment-corrected.json",
+      "sha256": "2e183c0d7051a65c4eae09d97241df4ff5fee4cacefc302b75695020494f8f9d",
+      "bytes": 2329
+    },
+    "TLS_verified_after_permission": {
+      "path": "/workspace/work/restore-tutorial-20261201/startup-probe/hosted-admin1-readonly-diagnostic-attempt1/native-anonymous-TLS-after-scoped-permission.json",
+      "sha256": "b929fa3ddf3f12182eced7ff1f1fad18598452a0bff46c426471e47be092b844",
+      "bytes": 3245
+    }
+  },
+  "hosted_extended_diagnostic": {
+    "status": "COMPLETE_HOSTED_READONLY_DIAGNOSTIC_ORIGINAL30S_FAIL",
+    "report": {
+      "path": "/workspace/work/restore-tutorial-20261201/startup-probe/hosted-admin1-readonly-diagnostic-attempt1/hosted-summary.json",
+      "sha256": "3efc27b43b1f8c164abae20d15f343ba7db655269ffc6d65cb934a8728db765a",
+      "bytes": 87478
+    },
+    "source": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
+    "uid": "dev-admin1",
+    "diagnostic_observation_ceiling_ms": 600000,
+    "startup_elapsed_ms": 199375.74013700034,
+    "original_startup_limit_ms": 30000,
+    "original30s_criterion": "FAIL",
+    "standard_GCP_failure_preserved": true,
+    "acceptance_waiver": false,
+    "full_release_acceptance": false,
+    "actual_stored_absence_ms": 793538642,
+    "actual_stored_absence_hours": 220.42740055555555,
+    "all12_diagnostic_gates": {
+      "actual_selected_uid": true,
+      "startup_completed_within_diagnostic600s": true,
+      "full_actual_stored_absence": true,
+      "native_Worker_complete": true,
+      "replay_responsive": true,
+      "postready10s_responsive": true,
+      "native1x_no_clock_changes": true,
+      "actual_policy_exports": true,
+      "exact_requested_static_bytes": true,
+      "no_browser_errors": true,
+      "actual_stored_world_unchanged": true,
+      "no_fixture_or_local_save": true
+    },
+    "actual_hosted_policy_exports": {
+      "enabled": true,
+      "blocking": false
+    },
+    "native_Worker_observed": true,
+    "post_ready": {
+      "elapsed_ms": 10013.5,
+      "wall_elapsed_ms": 10013,
+      "ready": true,
+      "ticks": 100,
+      "max_gap_ms": 155.09999999962747,
+      "HUD_clock_before": null,
+      "HUD_clock_after": null,
+      "testClockInstalled": false,
+      "rateChangeSent": false
+    },
+    "Help_readback": {
+      "status": "SKIP_EXISTING_MODAL",
+      "dialogs": [
+        "daily-loyalty-offer"
+      ],
+      "Help_opener_present": true,
+      "UI_clicks": 0
+    },
+    "actual_stored_world_unchanged": true,
+    "account_before_and_after_identical": true,
+    "account_revision": 647,
+    "account_generation": 2,
+    "account_payload_sha256": "b0188c4150c9313ea65fd8e6558fedae0d06892a5bac924e6aef34c3a832bd19",
+    "actual_gameplay_world_clock_writes": 0,
+    "fixture_state_or_time_override": false,
+    "browser_errors": [],
+    "certificate_verification": true,
+    "NSS_trusted_certificate_list_unchanged": true,
+    "scope": "Separate read-only real-hosted functional diagnostic; completed startup and current optional-course exports proved. Existing daily-loyalty modal prevented Help panel readback, so no course click-through or manual acceptance claimed. Does not satisfy unchanged 30s standard acceptance.",
+    "actual_checked_static_assets": 131,
+    "request_counts": {
+      "direct_readonly_API_and_asset_GET": 13,
+      "direct_existing_admin1_Auth_signin_POST": 1,
+      "browser_requests": 268,
+      "browser_blocked_requests": 0,
+      "browser_allowed_gameplay_mutations": 0,
+      "actual_world_or_clock_writes": 0
+    },
+    "earlier_full469_audit": {
+      "path": "/workspace/work/restore-tutorial-20261201/release/preprod-public-byte-audit.json",
+      "sha256": "3e1e334eb2c9db95c074efa7cf11fc6c6fea56e80207027dc050c2796127ff19",
+      "source": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
+      "checked_at_utc": "2026-12-01T16:58:11.317208+00:00",
+      "file_count": 469,
+      "scope": "Reuse prior source-bound full audit; this diagnostic rechecks current manifest and six critical HTML/policy/runtime files, not a second full469 audit"
+    },
+    "fresh_critical_hosted_byte_pins": [
+      {
+        "path": "harborlight-v1-layered.html",
+        "sha256": "d12b4c6916dfd03e78faab3368da832c9ae6274d31e6d03ec540eda930697569",
+        "bytes": 13296
+      },
+      {
+        "path": "harborlight-v1-play.js",
+        "sha256": "bb717354ba85cb7216ac3501ca3ecbf70104c784bf02c7a32579e484a9184aef",
+        "bytes": 447936
+      },
+      {
+        "path": "harborlight-v1-learning-policy.js",
+        "sha256": "e43ba338990f777d888686aea37782913fd6d92dc7edcec5bd5a9641b948bb4b",
+        "bytes": 1482
+      },
+      {
+        "path": "harborlight-v1-state.js",
+        "sha256": "e5d15908b8b01b4497258ae3a4e2e0a6f6a52eabbe898e827a968e9680989e6b",
+        "bytes": 104618
+      },
+      {
+        "path": "harborlight-v1-startup-replay-worker.js",
+        "sha256": "7ed0bf6b3a57af362584460870eba08bb19192609fc3ba5d1075fadb80f9d645",
+        "bytes": 678
+      },
+      {
+        "path": "harborlight-v1-startup-replay-model.js",
+        "sha256": "6228090ca005e264d5cc038829713c290cd929308990d4ce2bc3a861cd1ef98f",
+        "bytes": 2446
+      }
+    ],
+    "helper_sha256": "fa9fabf3090eb3a87d0b041493315b6356d53829641536cfc45efb738ad4da51"
+  },
+  "model_preservation_of_actual_218h_capture": {
+    "status": "NOT_RUN_NOT_CLAIMED_UNUSED_FUTURE_POLICY_OPTION",
+    "claimed": false,
+    "active_work": false,
+    "restoration_gate": false,
+    "source_closure_provenance": {
+      "path": "/workspace/work/restore-tutorial-20261201/startup-analysis/startup-source-provenance-34dac-to-3c701.json",
+      "sha256": "f50593078d865e23ee4e8d763c4c4164bda9f6e319db3cdd0ffda6663e6ba72a",
+      "bytes": 116705
+    },
+    "source_proof_scope": "Scoped replay dependency provenance only: 47 files, exact dependency sets and cache-normalized edges; explicitly classified optional-course availability and English description residuals. No accepted-source full-capture replay, timing comparison, state equality or hosted acceptance claimed.",
+    "startup_bounds_or_acceptance_policy_changed": false
+  },
+  "final_metadata_scope": "REVIEWED_METADATA_ONLY_WITH_NEUTRAL_REGISTER_LABEL_APP_CANONICAL_AND_SUCCESS_GATES_UNCHANGED",
+  "hosted_diagnostic_environment_preflight": {
+    "initial_anonymous_TLS_failure": {
+      "path": "/workspace/work/restore-tutorial-20261201/startup-probe/hosted-admin1-readonly-diagnostic-attempt1/native-anonymous-TLS-probe.json",
+      "sha256": "ed31a75b362e2f0111a047d29a7808de38a54aa7722a56d345d6e291b9463b34",
+      "bytes": 743
+    },
+    "anonymous_trace_failure": {
+      "path": "/workspace/work/restore-tutorial-20261201/startup-probe/hosted-admin1-readonly-diagnostic-attempt1/native-NSS-trace-result.json",
+      "sha256": "52a53536cb9cf7e05e4988e44c4d8d9c5427af23e8955fc90ce11f1ac6305b52",
+      "bytes": 757
+    },
+    "corrected_EROFS_assessment": {
+      "path": "/workspace/work/restore-tutorial-20261201/startup-probe/hosted-admin1-readonly-diagnostic-attempt1/trust-store-assessment-corrected.json",
+      "sha256": "2e183c0d7051a65c4eae09d97241df4ff5fee4cacefc302b75695020494f8f9d",
+      "bytes": 2329
+    },
+    "verified_TLS_after_scoped_permission": {
+      "path": "/workspace/work/restore-tutorial-20261201/startup-probe/hosted-admin1-readonly-diagnostic-attempt1/native-anonymous-TLS-after-scoped-permission.json",
+      "sha256": "b929fa3ddf3f12182eced7ff1f1fad18598452a0bff46c426471e47be092b844",
+      "bytes": 3245
+    },
+    "existing_NSS_directory": "/home/agent/.pki/nssdb",
+    "actual_fix_scope": "Root granted normal write access only to the existing NSS directory after syscall trace showed cert9.db W_OK returned EROFS; existing environment trust was retained.",
+    "CA_import_or_modification": false,
+    "certificate_bypass": false,
+    "NSS_trusted_certificate_list_unchanged": true,
+    "scope": "Diagnostic execution environment only; no application, account, startup-bound or acceptance-policy change."
+  },
+  "full_release_acceptance": false,
+  "accepted_PREPROD_tag": null
 }

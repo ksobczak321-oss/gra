@@ -1,4 +1,4 @@
-# HL-CHG-1199 — Przywróć opcjonalny samouczek25 lekcji bez resetu postępu
+# HL-CHG-1199 — Przywróć opcjonalny samouczek (25 lekcji) bez resetu postępu
 
 **Typ:** Story · **Obszar:** Samouczek i Pomoc · **Epik:** `HL-EPIC-TUT`
 
@@ -8,10 +8,10 @@ Ta karta jest wersjonowanym wpisem w Git. **Nie została opublikowana jako natyw
 
 | Warstwa | Stan |
 |---|---|
-| Implementacja | `implemented_local_validation_in_progress` |
-| DEV | `LOCAL_CANDIDATE_OWN_CI_PAGES_PENDING` |
-| CI | `pending_own_exact_source` |
-| PRE-PROD | `authorized_pending_standard_workflow` |
+| Implementacja | `implemented` |
+| DEV | `ACCEPTED_OWN_CI_PAGES_ALL_BYTES` |
+| CI | `SUCCESS_46687316886` |
+| PRE-PROD | `HOSTING_PUBLISHED_QUALITY_HOLD_NATIVE_STARTUP_FAILED` |
 | PROD | `postponed_by_user` |
 | Decyzja | `accepted` |
 
@@ -40,13 +40,16 @@ Data pierwotnej wiadomości: 2026-12-01. Europe/Warsaw; nowe zlecenie przywróce
 - **Dokumenty:** [docs/v32/RESTORE-PRACTICAL-TUTORIAL-20261201.md](../../v32/RESTORE-PRACTICAL-TUTORIAL-20261201.md), [docs/v32/RESTORE-PRACTICAL-TUTORIAL-20261201.json](../../v32/RESTORE-PRACTICAL-TUTORIAL-20261201.json)
 - **Kod:** [harborlight-v1-learning-policy.js](../../../harborlight-v1-learning-policy.js), [harborlight-v1-play.js](../../../harborlight-v1-play.js), [harborlight-v1-tutorial-ui.js](../../../harborlight-v1-tutorial-ui.js)
 - **Scenariusze automatyczne:** [tests/harborlight-learning-policy.test.mjs](../../../tests/harborlight-learning-policy.test.mjs), [tests/harborlight-practical-paused-v32-smoke.py](../../../tests/harborlight-practical-paused-v32-smoke.py), [tests/harborlight-learning-review-v26-smoke.py](../../../tests/harborlight-learning-review-v26-smoke.py), [tests/harborlight-help-v24-smoke.py](../../../tests/harborlight-help-v24-smoke.py)
+- **Kod dowodowy:** `62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98`.
+- **CI tego wydania:** https://github.com/ksobczak321-oss/gra/actions/runs/46687316886.
+- **Promocja kodu:** https://github.com/ksobczak321-oss/gra/actions/runs/46696457419/attempts/1.
 - **Ręczne wykonanie przypadku:** `NOT_RUN`.
 
 Powiązane przypadki do ręcznego przeklikania:
 
 - [HL-TC-0208 — Przywrócony samouczek wznawia lekcje bez resetu nagród i nie blokuje gry](../../testing/manual/HL-TC-0208.md) — `NOT RUN`.
 
-0.15.4.1/cache25: lokalne przywrócenie kursu; nowy własny CI, Pages i PRE-PROD PENDING. Wszystkie208 ręcznych wyników NOT RUN. Historia527 kart i207 przypadków pozostaje dokładna.
+0.15.4.1 / cache25 opublikowane na DEV i hostingu PRE-PROD. Własny CI 46687316886: SUCCESS (42 min 52 s), 2016 Node / 173 Python / 84 programy Chromium. Pages 46687316849: SUCCESS (58 s); wszystkie 469 plików PRE-PROD identyczne z pakietem. Standardowy GCP 46696457419, próba 1: FAILURE (7 min 29 s); admin1 nie osiągnął gotowości przed limitem 30 s, admin3 NOT_RUN. QUALITY HOLD; brak udanej pary artefaktów frontend/receipt i zaakceptowanego tagu PRE-PROD. Audyt trzech profili: identyczne bajty. 528 kart / 208 przypadków; stare 527 kart, wszystkie 208 definicji i historia zachowane. Wszystkie ręczne wyniki: NOT RUN. Oddzielna odczytowa diagnostyka rzeczywistego hostingu ukończyła start admin1 po 3 min 19 s i potwierdziła 10 s responsywności oraz dostępność opcjonalnego kursu w eksportach. Panelu Pomocy nie otwarto przez istniejący modal; bez kliknięć i zapisów wyspy. Oryginalny limit 30 s nadal FAIL.
 
 ## Relacje
 

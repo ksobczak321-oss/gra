@@ -1,25 +1,16 @@
 # HARBORLIGHT
 
-## Przywrócenie samouczka — DEV0.15.4.1/cache25, publikacje oczekują
+## DEV i PRE-PROD 0.15.4.1 / cache25 — opublikowane; PRE-PROD QUALITY HOLD
 
-Użytkownik zlecił przywrócenie Samouczka oraz DEV i PRE-PROD. Pomoc ponownie udostępnia „Wznów samouczek” i przegląd25 instrukcji od początku. Zapisany postęp i nagrody pozostają zachowane; samouczek jest opcjonalny, nie wyskakuje przy wejściu i nie blokuje Doradcy lub misji. Poprawiono też widoczny tekst „null” w przeglądzie.
+Przywrócono opcjonalny Samouczek (25 lekcji) w Pomocy i Zasadach wyspy, z zachowaniem postępu, kursora i nagród. Przegląd od początku nie resetuje gry. Kod i artefakty: `3c7011d278019bb6c04a06469057dfdbedce7a7a`; aktualnie serwowana publikacja: `62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98`.
 
-Pełny lokalny frontend Node1831/1831 PASS192.673s; kierunkowe15/15 Node PASS oraz4 rzeczywiste konteksty przeglądarki PASS19.638s. Dwie wcześniejsze nieudane próby pozostają oddzielnie w dowodach. Zamrożone źródło, świeże artefakty, własny CI/Pages i nowy standardowy PRE-PROD są PENDING. Bieżące odebrane wydanie nadal0.15.4.0/cache24/PUB7f87.528kart i208ręcznych przypadków; wszystkie wyniki ręczne NOT RUN, poprzednie527/207 zachowane bez zmian.
+Własny [CI 46687316886](https://github.com/ksobczak321-oss/gra/actions/runs/46687316886) **SUCCESS (42 min 52 s)**: 2016 Node, 173 Python i 84 programy Chromium. [Pages 46687316849](https://github.com/ksobczak321-oss/gra/actions/runs/46687316849) **SUCCESS (58 s)**; 468 publicznych plików i oba XLSX zweryfikowano przez normalny TLS. Tag `dev-0.15.4.1-20261201` zdalnie potwierdzono na tym samym PUB.
 
-[Zakres](docs/v32/RESTORE-PRACTICAL-TUTORIAL-20261201.md) · [Dowody](docs/v32/RESTORE-PRACTICAL-TUTORIAL-20261201.json). Bez resetu, zmian haseł, PROD lub DNS.
+Hosting PRE-PROD opublikował nowy pakiet; wszystkie 469 publicznych plików są identyczne z committed package PUB 62d5. Standardowy [GCP 46696457419 / próba 1](https://github.com/ksobczak321-oss/gra/actions/runs/46696457419/attempts/1) **FAILURE (7 min 29 s)**: wyspa admin1 nie osiągnęła gotowości przed wymaganym limitem 30 s. Pełny odbiór ma **QUALITY HOLD**; osobnego testu admin3 nie uruchomiono po pierwszej awarii. Nie powstały udane artefakty frontend/receipt ani nowy zaakceptowany tag PRE-PROD.
 
+Oddzielna odczytowa diagnostyka rzeczywistego hostingu ukończyła start admin1 po **3 min 19 s** i potwierdziła kolejne 10 s responsywności oraz eksporty opcjonalnego kursu (enabled=true, blocking=false). Zapis wyspy pozostał identyczny; bez zmiany zegara lub obejścia TLS. Panelu Pomocy nie otwarto z powodu istniejącego modalu, bez kliknięć. Jest to osobny wynik funkcjonalny; oryginalna bramka 30 s pozostaje **FAIL**.
 
-
-
-
-
-
-
-
-
-
-
-
+Rzeczywisty audyt przed/po potwierdził identyczne bajty wszystkich trzech profili, UID, generacje i początki wysp oraz tempo i rewizję zegara admin3. Ostatnie w pełni odebrane wydanie historyczne pozostaje 0.15.4.0 / cache24 / PUB 7f87; jego dowody nie oznaczają odbioru nowej publikacji. [Zakres](docs/v32/RESTORE-PRACTICAL-TUTORIAL-20261201.md) · [Dowody](docs/v32/RESTORE-PRACTICAL-TUTORIAL-20261201.json). 528 kart / 208 przypadków; stare 527 obiektów kart i wszystkie 208 definicji oraz wyników zachowane, ręczne **NOT RUN**. Bez resetu, zapisów świata lub zegara przez QA, zmian haseł, PROD lub DNS.
 
 ## DEV i PRE-PROD 0.15.4.0 / cache24 — odebrane automatycznie
 

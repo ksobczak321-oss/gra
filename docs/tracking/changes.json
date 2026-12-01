@@ -33308,7 +33308,7 @@
       "epic": "HL-EPIC-TUT",
       "area": "Samouczek i Pomoc",
       "type": "Story",
-      "title": "Przywróć opcjonalny samouczek25 lekcji bez resetu postępu",
+      "title": "Przywróć opcjonalny samouczek (25 lekcji) bez resetu postępu",
       "source": {
         "kind": "current_user_chat",
         "date": "2026-12-01",
@@ -33317,10 +33317,10 @@
         "reference": "chat:2026-12-01:restore-practical-tutorial; docs/v32/RESTORE-PRACTICAL-TUTORIAL-20261201.md"
       },
       "status": {
-        "implementation": "implemented_local_validation_in_progress",
-        "dev": "LOCAL_CANDIDATE_OWN_CI_PAGES_PENDING",
-        "ci": "pending_own_exact_source",
-        "preprod": "authorized_pending_standard_workflow",
+        "implementation": "implemented",
+        "dev": "ACCEPTED_OWN_CI_PAGES_ALL_BYTES",
+        "ci": "SUCCESS_46687316886",
+        "preprod": "HOSTING_PUBLISHED_QUALITY_HOLD_NATIVE_STARTUP_FAILED",
         "prod": "postponed_by_user",
         "decision": "accepted"
       },
@@ -33356,13 +33356,13 @@
           "tests/harborlight-learning-review-v26-smoke.py",
           "tests/harborlight-help-v24-smoke.py"
         ],
-        "source_sha": null,
+        "source_sha": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
         "code_source_sha": "3c7011d278019bb6c04a06469057dfdbedce7a7a",
-        "publication_source_sha": null,
-        "ci_run_url": null,
-        "preprod_run_url": null,
+        "publication_source_sha": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
+        "ci_run_url": "https://github.com/ksobczak321-oss/gra/actions/runs/46687316886",
+        "preprod_run_url": "https://github.com/ksobczak321-oss/gra/actions/runs/46696457419/attempts/1",
         "manual_execution": "NOT_RUN",
-        "release_note": "0.15.4.1/cache25: lokalne przywrócenie kursu; nowy własny CI, Pages i PRE-PROD PENDING. Wszystkie208 ręcznych wyników NOT RUN. Historia527 kart i207 przypadków pozostaje dokładna.",
+        "release_note": "0.15.4.1 / cache25 opublikowane na DEV i hostingu PRE-PROD. Własny CI 46687316886: SUCCESS (42 min 52 s), 2016 Node / 173 Python / 84 programy Chromium. Pages 46687316849: SUCCESS (58 s); wszystkie 469 plików PRE-PROD identyczne z pakietem. Standardowy GCP 46696457419, próba 1: FAILURE (7 min 29 s); admin1 nie osiągnął gotowości przed limitem 30 s, admin3 NOT_RUN. QUALITY HOLD; brak udanej pary artefaktów frontend/receipt i zaakceptowanego tagu PRE-PROD. Audyt trzech profili: identyczne bajty. 528 kart / 208 przypadków; stare 527 kart, wszystkie 208 definicji i historia zachowane. Wszystkie ręczne wyniki: NOT RUN. Oddzielna odczytowa diagnostyka rzeczywistego hostingu ukończyła start admin1 po 3 min 19 s i potwierdziła 10 s responsywności oraz dostępność opcjonalnego kursu w eksportach. Panelu Pomocy nie otwarto przez istniejący modal; bez kliknięć i zapisów wyspy. Oryginalny limit 30 s nadal FAIL.",
         "canonical_report": "/workspace/work/restore-tutorial-20261201/artifacts/attempt2/canonical-artifacts-summary.json"
       },
       "notes": [
@@ -33385,15 +33385,15 @@
   ],
   "current_environment": {
     "as_of": "2026-12-01",
-    "preprod_application_version": "0.15.4.0",
-    "preprod_source_sha": "7f87e9392211a2e853dd2db744fb04a53fe549ee",
-    "preprod_ci_run_id": 45042424655,
-    "preprod_deployment_run_id": 45045856773,
+    "preprod_application_version": "0.15.4.1",
+    "preprod_source_sha": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
+    "preprod_ci_run_id": 46687316886,
+    "preprod_deployment_run_id": 46696457419,
     "preprod_deployment_attempt": 1,
-    "preprod_status": "ACCEPTED_NATIVE_ORIGINAL_ARTIFACTS_ALL_BYTES_STRICT_ACCOUNTS",
+    "preprod_status": "HOSTING_PUBLISHED_QUALITY_HOLD_NOT_ACCEPTED",
     "prod_status": "postponed_by_user",
     "full_test_account_reset": "earlier_RESET_SUCCESS_INDEPENDENTLY_VERIFIED_not_repeated_by_this_deployment",
-    "note": "Accepted packet 0.15.4.0/cache24 from own exact-source CI/Pages and standard manual PRE-PROD, with independent native/original/public/account/tag proofs. All 207 manual cases NOT RUN; no reset, PROD, DNS or password actions.",
+    "note": "DEV 0.15.4.1 / cache25: własny CI 46687316886 SUCCESS (42 min 52 s), 2016 Node / 173 Python / 84 programy Chromium; Pages, publiczne bajty i oba XLSX mają PASS. Hosting PRE-PROD serwuje ten sam PUB 62d5; wszystkie 469 plików są identyczne z pakietem. Standardowy GCP 46696457419, próba 1: FAILURE (7 min 29 s); admin1 nie osiągnął gotowości przed limitem 30 s. QUALITY HOLD; admin3 NOT_RUN, brak udanej pary oryginalnych artefaktów frontend/receipt i zaakceptowanego nowego tagu PRE-PROD. Wszystkie trzy profile zachowały identyczne bajty, początki i generacje wysp oraz zegar admin3. Ostatnie w pełni odebrane PRE-PROD pozostaje historyczne: 0.15.4.0 / cache24 / PUB 7f87. 528 kart / 208 przypadków; wszystkie ręczne wyniki NOT RUN. Bez resetu, zapisów świata lub zegara, zmian haseł, PROD lub DNS. Oddzielna odczytowa diagnostyka rzeczywistego hostingu ukończyła start admin1 po 3 min 19 s; następne 10 s pozostało responsywne. Potwierdzono aktualne eksporty opcjonalnego kursu (enabled=true, blocking=false), identyczny zapis wyspy i brak zmian zegara. Pomoc: SKIP_EXISTING_MODAL, zero kliknięć. Ten wynik funkcjonalny nie zalicza limitu 30 s.",
     "previous_accepted_dev": {
       "as_of": "2026-11-04",
       "dev_application_version": "0.14.0.0",
@@ -33420,8 +33420,8 @@
         "dev_tag": "dev-0.13.0.0-20261103"
       }
     },
-    "preprod_promotion_status": "COMPLETED_ACCEPTED",
-    "preprod_promotion_target": "0.15.4.0",
+    "preprod_promotion_status": "PUBLISHED_ACCEPTANCE_FAILED",
+    "preprod_promotion_target": "0.15.4.1",
     "previous_accepted_preprod": {
       "preprod_application_version": "0.12.0.0",
       "preprod_source_sha": "d9e2940b9a00755d979c159ec0fb62e290dd7ff1",
@@ -33430,38 +33430,63 @@
       "preprod_deployment_attempt": 1,
       "preprod_status": "previous_release_verified"
     },
-    "preprod_pages_run_id": 45042424738,
+    "preprod_pages_run_id": 46687316849,
     "preprod_bridge_run_id": null,
-    "preprod_tag": "preprod-0.15.4.0-20261122",
-    "preprod_tag_remote_object": "a0ae4107b9380905887837659cb894985120626d",
+    "preprod_tag": null,
+    "preprod_tag_remote_object": null,
     "preprod_artifacts": {
-      "status": "PASS_ORIGINAL_ZIPS_RECEIPT4_IMAGE_TAR469_ALL_PUBLIC_BYTES",
-      "source_sha": "7f87e9392211a2e853dd2db744fb04a53fe549ee",
-      "run": 45045856773,
+      "status": "FAILED_WORKFLOW_NO_VERIFIED_SUCCESSFUL_RECEIPT_PAIR",
+      "source_sha": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
+      "run": 46696457419,
       "attempt": 1,
-      "package": {
-        "archive": "/workspace/work/minigry-packet-20261122/release/committed-frontend-7f87e93.tar.gz",
-        "archive_sha256": "ce7f5f74dbe8c02062400c69195d8c6fea6d55a803903f197f7ade6f7fe3dc42",
-        "commit": "7f87e9392211a2e853dd2db744fb04a53fe549ee",
+      "committed_local_package": {
+        "archive": "/workspace/work/restore-tutorial-20261201/release/committed-frontend-62d5d0b.tar.gz",
+        "archive_sha256": "74dfa8e603618f6714a48a0d0487003750bab111592ac318873714fd3d692f3c",
+        "commit": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
         "file_count": 469,
-        "manifest_sha256": "6f9c2a5a0bda20128a90fd984f9ae171446fd3b7ff6c0b802c600ec16c3de934",
-        "total_bytes": 97005137,
-        "frontend_dir": "/workspace/work/minigry-packet-20261122/release/verified-local-standard-7f87e93"
+        "manifest_sha256": "273bfc4f48587abc241d4fabd3215e939c16396ecebd0e0b1544d2e09a983c02",
+        "total_bytes": 97006400,
+        "frontend_dir": "/workspace/work/restore-tutorial-20261201/release/verified-local-standard-62d5d0b"
       },
-      "image_digest": "sha256:4116810756d78f8aac0cfb12022378ab5e5bef2bc4b0fb2e3bda97a1434dcf35",
-      "reports": {
-        "CI": "/workspace/work/minigry-packet-20261122/release/CI-45042424655-1/CI-summary.json",
-        "Pages": "/workspace/work/minigry-packet-20261122/release/Pages-45042424738-1/Pages-summary.json",
-        "Pages_public": "/workspace/work/minigry-packet-20261122/release/pages-public-byte-audit.json",
-        "Pages_XLSX": "/workspace/work/minigry-packet-20261122/release/Pages-XLSX-7f87e93.json",
-        "PREPROD": "/workspace/work/minigry-packet-20261122/release/GCP-45045856773-1/GCP-acceptance-summary.json",
-        "original_artifacts": "/workspace/work/minigry-packet-20261122/release/original-artifact-audit-45045856773-1.json",
-        "PREPROD_public": "/workspace/work/minigry-packet-20261122/release/preprod-public-byte-audit.json",
-        "building_manifest_header": "/workspace/work/minigry-packet-20261122/release/building-manifest-header-7f87e93-45045856773.json",
-        "accounts": "/workspace/work/minigry-packet-20261122/release/release24-account-preservation.json",
-        "DEV_tag": "/workspace/work/minigry-packet-20261122/release/DEV-tag-7f87e93.json",
-        "PREPROD_tag": "/workspace/work/minigry-packet-20261122/release/PREPROD-tag-7f87e93.json",
-        "canonical_artifacts": "/workspace/work/minigry-packet-20261122/artifacts/attempt5/canonical-artifacts-summary.json"
+      "actual_artifacts": {
+        "status": "NO_SUCCESSFUL_FRONTEND_OR_RECEIPT_ARTIFACTS",
+        "artifact_list": {
+          "path": "/workspace/work/restore-tutorial-20261201/release/GCP-46696457419-1/GCP-artifacts-rest.json",
+          "sha256": "25765e1a51fe7aeffda27afec7fd636ea3cf6f4a7f4ccf333d26b1bea065a602",
+          "bytes": 730
+        },
+        "actual_artifacts": [
+          {
+            "id": 15513778659,
+            "node_id": "MDg6QXJ0aWZhY3QxNTUxMzc3ODY1OQ==",
+            "name": "hosted-browserfailure-46696457419-1",
+            "size_in_bytes": 820,
+            "url": "https://api.github.com/repos/ksobczak321-oss/gra/actions/artifacts/15513778659",
+            "archive_download_url": "https://api.github.com/repos/ksobczak321-oss/gra/actions/artifacts/15513778659/zip",
+            "expired": false,
+            "digest": "sha256:8151b90df88c4ffc0172ba8fe6a2892dc43d9ab45fdb72edf38cc07582b4bce6",
+            "created_at": "2026-12-01T17:00:00Z",
+            "updated_at": "2026-12-01T17:00:00Z",
+            "expires_at": "2026-12-08T16:59:59Z",
+            "workflow_run": {
+              "id": 46696457419,
+              "repository_id": 1428128759,
+              "head_repository_id": 1428128759,
+              "head_branch": "main",
+              "head_sha": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98"
+            }
+          }
+        ],
+        "successful_frontend_upload_step": "SKIPPED",
+        "successful_receipt_write_and_upload_steps": "SKIPPED",
+        "original_successful_artifact_pair_verified": false,
+        "receipt_v2_verified": false,
+        "accepted_receipt": null
+      },
+      "public_all469": {
+        "path": "/workspace/work/restore-tutorial-20261201/release/preprod-public-byte-audit.json",
+        "sha256": "3e1e334eb2c9db95c074efa7cf11fc6c6fea56e80207027dc050c2796127ff19",
+        "bytes": 103389
       }
     },
     "previous_accepted_dev_v30": {
@@ -33519,17 +33544,17 @@
       ]
     },
     "preprod_bridge_duration": null,
-    "preprod_deployment_duration": "8 min 31 s",
-    "dev_application_version": "0.15.4.0",
+    "preprod_deployment_duration": "7 min 10 s; FAILURE",
+    "dev_application_version": "0.15.4.1",
     "dev_status": "ACCEPTED_OWN_EXACT_CI_PAGES_ALL_BYTES",
     "dev_ci": "SUCCESS",
-    "dev_source_sha": "7f87e9392211a2e853dd2db744fb04a53fe549ee",
-    "dev_implementation_source_sha": "34dac392fe569c71cee9b913c38ef9c47667ac3e",
-    "dev_ci_run_id": 45042424655,
-    "dev_pages_run_id": 45042424738,
+    "dev_source_sha": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
+    "dev_implementation_source_sha": "3c7011d278019bb6c04a06469057dfdbedce7a7a",
+    "dev_ci_run_id": 46687316886,
+    "dev_pages_run_id": 46687316849,
     "dev_pages_conclusion": "SUCCESS",
-    "dev_tag": "dev-0.15.4.0-20261122",
-    "dev_cache": "frontend-v32-24",
+    "dev_tag": "dev-0.15.4.1-20261201",
+    "dev_cache": "frontend-v32-25",
     "previous_accepted_v32": {
       "source_sha": "fc2e87eec57c0388a16fb9b15a7d80ea0bc9c67c",
       "cache": "frontend-v32-4",
@@ -33538,10 +33563,10 @@
       "pages_run_id": 43703967803,
       "pages_conclusion": "success"
     },
-    "frontend_archive_sha256": "ce7f5f74dbe8c02062400c69195d8c6fea6d55a803903f197f7ade6f7fe3dc42",
-    "frontend_manifest_sha256": "6f9c2a5a0bda20128a90fd984f9ae171446fd3b7ff6c0b802c600ec16c3de934",
+    "frontend_archive_sha256": "74dfa8e603618f6714a48a0d0487003750bab111592ac318873714fd3d692f3c",
+    "frontend_manifest_sha256": "273bfc4f48587abc241d4fabd3215e939c16396ecebd0e0b1544d2e09a983c02",
     "frontend_file_count": 469,
-    "frontend_total_bytes": 97005137,
+    "frontend_total_bytes": 97006400,
     "previous_published_v32_cache5": {
       "dev_application_version": "0.15.0.0",
       "dev_status": "published_pages_verified; final_metadata_ci_requires_own_result",
@@ -33603,12 +33628,12 @@
       "dev_ci_failure_reason": "v17 delayed memory-board resize with120cards produced16.328px card width below unchanged20px minimum"
     },
     "public_asset_file_count": 468,
-    "public_asset_total_bytes": 96948189,
-    "current_directory_scope": "Local optional practical-course restoration0.15.4.1/cache25. New CODE/CI/Pages/PREPROD pending; actual accepted DEV/PREPROD remain0.15.4.0/PUB7f87. 528cards/208manualNOTRUN.",
-    "dev_tag_remote_object": "c8b675671399f150ac15cdd20f1b84acb02c1df7",
+    "public_asset_total_bytes": 96949452,
+    "current_directory_scope": "DEV 0.15.4.1 / cache25: własny CI 46687316886 SUCCESS (42 min 52 s), 2016 Node / 173 Python / 84 programy Chromium; Pages, publiczne bajty i oba XLSX mają PASS. Hosting PRE-PROD serwuje ten sam PUB 62d5; wszystkie 469 plików są identyczne z pakietem. Standardowy GCP 46696457419, próba 1: FAILURE (7 min 29 s); admin1 nie osiągnął gotowości przed limitem 30 s. QUALITY HOLD; admin3 NOT_RUN, brak udanej pary oryginalnych artefaktów frontend/receipt i zaakceptowanego nowego tagu PRE-PROD. Wszystkie trzy profile zachowały identyczne bajty, początki i generacje wysp oraz zegar admin3. Ostatnie w pełni odebrane PRE-PROD pozostaje historyczne: 0.15.4.0 / cache24 / PUB 7f87. 528 kart / 208 przypadków; wszystkie ręczne wyniki NOT RUN. Bez resetu, zapisów świata lub zegara, zmian haseł, PROD lub DNS. Oddzielna odczytowa diagnostyka rzeczywistego hostingu ukończyła start admin1 po 3 min 19 s; następne 10 s pozostało responsywne. Potwierdzono aktualne eksporty opcjonalnego kursu (enabled=true, blocking=false), identyczny zapis wyspy i brak zmian zegara. Pomoc: SKIP_EXISTING_MODAL, zero kliknięć. Ten wynik funkcjonalny nie zalicza limitu 30 s.",
+    "dev_tag_remote_object": "21802facd958cb4277ccf0e58f9ef98061415247",
     "dev_tag_remote_verified": true,
-    "dev_ci_completed_at": "2026-11-22T16:46:40Z",
-    "dev_ci_duration": "35 min 11 s",
+    "dev_ci_completed_at": "2026-12-01T16:50:08Z",
+    "dev_ci_duration": "42 min 52 s",
     "dev_ci_successful_steps": 36,
     "dev_ci_failed_steps": 0,
     "previous_accepted_dev_cache8": {
@@ -33670,8 +33695,8 @@
       "preprod_bridge_duration": "13s",
       "preprod_deployment_duration": "2m12s"
     },
-    "preprod_tag_scope": "immutable_exact_packet_cache24_accepted_publication",
-    "dev_tag_scope": "immutable_exact_packet_cache24_accepted_publication",
+    "preprod_tag_scope": "NO_ACCEPTED_CACHE25_TAG_WORKFLOW_FAILED",
+    "dev_tag_scope": "immutable_exact_restore_cache25_CI_Pages_accepted_publication",
     "latest_fix_candidate_failure": {
       "status": "HISTORICAL_FAILURE_SUPERSEDED_BY_ACCEPTED_NEW_PUB",
       "history": [
@@ -34729,14 +34754,14 @@
       "preprod_account_API_enabled": false,
       "preprod_tag_scope": "historical source and artifact verification; functional acceptance reopened"
     },
-    "preprod_application_source_sha": "34dac392fe569c71cee9b913c38ef9c47667ac3e",
-    "preprod_gate_duration": "0 min 17 s",
-    "preprod_tag_remote_verified": true,
+    "preprod_application_source_sha": "3c7011d278019bb6c04a06469057dfdbedce7a7a",
+    "preprod_gate_duration": "10 s",
+    "preprod_tag_remote_verified": false,
     "preprod_public_content_files": 468,
-    "preprod_public_content_bytes": 96942141,
+    "preprod_public_content_bytes": 96943404,
     "preprod_public_including_manifest_files": 469,
-    "preprod_public_HTTPS_hash_audit": "PASS_ALL469_NORMAL_TLS_EXACT_ORIGINAL_PACKAGE",
-    "preprod_next_promotion_status": "COMPLETED_ACCEPTED",
+    "preprod_public_HTTPS_hash_audit": "PASS_ALL469_NORMAL_TLS_EXACT_COMMITTED_LOCAL_PACKAGE",
+    "preprod_next_promotion_status": "QUALITY_HOLD_PENDING_REAL_FIX",
     "owner_reset_report": {
       "status": "RESET_SUCCESS_INDEPENDENTLY_VERIFIED",
       "deployment_run_id": 43768861718,
@@ -36333,10 +36358,10 @@
       "subsequent_promotion_as_of": "2026-11-18"
     },
     "preprod_observed_candidate": {
-      "source_sha": "7f87e9392211a2e853dd2db744fb04a53fe549ee",
-      "version": "0.15.4.0",
-      "status": "ACCEPTED",
-      "run": 45045856773,
+      "source_sha": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
+      "version": "0.15.4.1",
+      "status": "HOSTING_PUBLISHED_NOT_ACCEPTED",
+      "run": 46696457419,
       "attempt": 1,
       "manual_user_acceptance": "NOT_RUN"
     },
@@ -37681,14 +37706,20 @@
     },
     "pending_next_source": null,
     "active_promotion_request": {
-      "status": "AUTHORIZED_DEV_THEN_PREPROD_PENDING_OWN_VALIDATION",
+      "status": "PUBLICATION_OCCURRED_QUALITY_ACCEPTANCE_INCOMPLETE",
       "target_version": "0.15.4.1",
       "target_cache": "frontend-v32-25",
       "authorization_quote": "przywróc samouczka",
       "followup_DEV_and_PREPROD_authorized": true,
-      "new_deployment_run": null,
+      "new_deployment_run": 46696457419,
       "new_deployment_completed": false,
-      "no_reset_PROD_DNS_password_changes": true
+      "no_reset_PROD_DNS_password_changes": true,
+      "new_deployment_completed_scope": "Accepted full promotion; hosting publication occurred separately",
+      "workflow_completed": true,
+      "workflow_conclusion": "failure",
+      "hosting_publication_completed": true,
+      "accepted_deployment_completed": false,
+      "quality_hold": true
     },
     "CI_test_totals": {
       "Node": 2016,
@@ -37697,30 +37728,30 @@
       "board": 7,
       "Python": 173,
       "Chromium_programs": 84,
-      "source_sha": "7f87e9392211a2e853dd2db744fb04a53fe549ee",
-      "run": 45042424655
+      "source_sha": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
+      "run": 46687316886
     },
     "latest_DEV_ci_observation": {
       "status": "completed",
       "conclusion": "success",
-      "run": 45042424655,
-      "source": "7f87e9392211a2e853dd2db744fb04a53fe549ee",
+      "run": 46687316886,
+      "source": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
       "accepted": true,
-      "report": "/workspace/work/minigry-packet-20261122/release/CI-45042424655-1/CI-summary.json"
+      "report": "/workspace/work/restore-tutorial-20261201/release/CI-46687316886-1/CI-summary.json"
     },
     "dev_ci_failure_reason": null,
     "current_preprod_fix": {
-      "source_sha": "7f87e9392211a2e853dd2db744fb04a53fe549ee",
-      "code_source_sha": "34dac392fe569c71cee9b913c38ef9c47667ac3e",
-      "status": "ACCEPTED_PACKET_20261122_ALL_GATES",
-      "run": 45045856773,
+      "source_sha": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
+      "code_source_sha": "3c7011d278019bb6c04a06469057dfdbedce7a7a",
+      "status": "RESTORE_PUBLISHED_QUALITY_HOLD_NATIVE_STARTUP_FAILED",
+      "run": 46696457419,
       "attempt": 1,
-      "evidence": "docs/v32/PACKET-20261122-EVIDENCE.json"
+      "evidence": "docs/v32/RESTORE-PRACTICAL-TUTORIAL-20261201.json"
     },
     "current_workbook": {
       "path": "docs/arkusze/HARBORLIGHT15-redakcja-6-zakladek.xlsx",
-      "source_sha": "34dac392fe569c71cee9b913c38ef9c47667ac3e",
-      "publication_sha": "7f87e9392211a2e853dd2db744fb04a53fe549ee",
+      "source_sha": "3c7011d278019bb6c04a06469057dfdbedce7a7a",
+      "publication_sha": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
       "sheets": 6,
       "rows": 413,
       "columns": [
@@ -37730,49 +37761,49 @@
       ],
       "C_all_blank": true,
       "validation": "PASS",
-      "sha256": "fc1e75b8e046441d0e65e96fe7d860a9a0bd7f11466b805e629a61c6dfb64eed",
+      "sha256": "9182a4d80e40eb054404eccca04ed9f1f8cb7adee803be1110071409f7fff976",
       "source_files": 119,
-      "accepted_changed_rows": 5,
-      "other408_rows_exact": true,
-      "public_workbook_TLS": "PASS_SEPARATE_NORMAL_TLS_EXACT_PUBLICATION",
-      "new_publication_pending": false
+      "all413_effective_rows_exact_to_cache24": true,
+      "public_workbook_TLS": "PASS_SEPARATE_EXACT_PUBLICATION",
+      "new_publication_pending": false,
+      "report": "/workspace/work/restore-tutorial-20261201/artifacts/attempt2/canonical-artifacts-summary.json"
     },
     "master_workbook15_task": {
-      "status": "FRESH_CODE_OWN_PUBLICATION_CI_PREPROD_PASS",
-      "source_freeze_sha": "34dac392fe569c71cee9b913c38ef9c47667ac3e",
-      "publication_sha": "7f87e9392211a2e853dd2db744fb04a53fe549ee",
+      "status": "FRESH_CODE_CI_PAGES_EXPORT_PASS_PREPROD_HOSTING_QUALITY_HOLD",
+      "source_freeze_sha": "3c7011d278019bb6c04a06469057dfdbedce7a7a",
+      "publication_sha": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
       "output_workbook": "docs/arkusze/HARBORLIGHT15-zasady.xlsx",
-      "output_sha256": "97e56228071c977ab92be76306e5eff23372d7464cc09113182e95dc6826cf1e",
-      "output_bytes": 8608624,
+      "output_sha256": "f31e80ade51f9bb20cd60b907df479a5e5e48b3c0475c2e178816d5bfed25e59",
+      "output_bytes": 8610750,
       "final_sheet_count": 164,
       "final_current_sheet_count": 64,
-      "final_row_count": 69153,
+      "final_row_count": 69163,
       "validation": "PASS",
       "historical100_220_48_4982_preserved": true,
       "new_reset_executed": false,
-      "report": "/workspace/work/minigry-packet-20261122/artifacts/attempt5/canonical-artifacts-summary.json"
+      "report": "/workspace/work/restore-tutorial-20261201/artifacts/attempt2/canonical-artifacts-summary.json"
     },
     "metadata_only_followup": {
-      "scope": "Final metadata only; application, canonical artifacts and tags unchanged",
-      "accepted_publication_sha": "7f87e9392211a2e853dd2db744fb04a53fe549ee",
-      "code_source_sha": "34dac392fe569c71cee9b913c38ef9c47667ac3e",
+      "scope": "Truthful publication and QUALITY HOLD metadata only, plus neutral generated-register wording; app/canonical/strict success gates unchanged",
+      "publication_sha": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
+      "code_source_sha": "3c7011d278019bb6c04a06469057dfdbedce7a7a",
       "new_GCP_deployment": false,
-      "new_reset": false
+      "new_reset": false,
+      "full_release_acceptance": false
     },
-    "next_dev_scope": "docs/v32/GO-ADVISOR-TASKS.md",
+    "next_dev_scope": "docs/v32/RESTORE-PRACTICAL-TUTORIAL-20261201.md",
     "latest_local_validation": {
-      "status": "LOCAL_ATTEMPTS_PRESERVED_SEPARATE_FROM_COMPLETE_OWN_CI",
-      "code_source_sha": "34dac392fe569c71cee9b913c38ef9c47667ac3e",
-      "own_publication_sha": "7f87e9392211a2e853dd2db744fb04a53fe549ee",
-      "own_CI_run": 45042424655,
-      "own_CI_frontend": 1831,
-      "own_CI_backend": 178,
-      "own_CI_board": 7,
-      "own_CI_Python": 173,
-      "own_CI_browser_programs": 84,
-      "local_attempt_history": "docs/v32/PACKET-20261122-EVIDENCE.json#local_full_frontend_attempts",
-      "source_anchor_remedy": "docs/v32/PACKET-20261122-EVIDENCE.json#exporter_source_anchor_remedy",
-      "canonical_report": "/workspace/work/minigry-packet-20261122/artifacts/attempt5/canonical-artifacts-summary.json",
+      "status": "LOCAL_ATTEMPTS_PRESERVED_SEPARATE_FROM_OWN_COMPLETE_CI_AND_HOSTED_QUALITY_HOLD",
+      "code_source_sha": "3c7011d278019bb6c04a06469057dfdbedce7a7a",
+      "publication_sha": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
+      "own_CI_run": 46687316886,
+      "Node": 2016,
+      "Python": 173,
+      "Chromium": 84,
+      "local_history": "docs/v32/RESTORE-PRACTICAL-TUTORIAL-20261201.json#local_targeted_tests",
+      "local_recovery_history": "docs/v32/RESTORE-PRACTICAL-TUTORIAL-20261201.json#local_post_publication_recovery",
+      "startup_diagnostics": "docs/v32/RESTORE-PRACTICAL-TUTORIAL-20261201.json#local_startup_diagnostics",
+      "canonical_report": "/workspace/work/restore-tutorial-20261201/artifacts/attempt2/canonical-artifacts-summary.json",
       "manual_user_acceptance": "NOT_RUN"
     },
     "performance_fix_task": {
@@ -37910,28 +37941,30 @@
       }
     },
     "actually_deployed_preprod": {
-      "version": "0.15.4.0",
-      "cache": "frontend-v32-24",
-      "source": "7f87e9392211a2e853dd2db744fb04a53fe549ee",
-      "code_source": "34dac392fe569c71cee9b913c38ef9c47667ac3e",
-      "run": 45045856773,
+      "version": "0.15.4.1",
+      "cache": "frontend-v32-25",
+      "source": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
+      "code_source": "3c7011d278019bb6c04a06469057dfdbedce7a7a",
+      "run": 46696457419,
       "attempt": 1,
-      "workflow": "SUCCESS",
-      "quality": "ACCEPTED_ALL_INDEPENDENT_GATES",
-      "accepted_tag": "preprod-0.15.4.0-20261122"
+      "workflow": "FAILURE",
+      "publication": "HOSTING_PUBLISHED_BYTE_VERIFIED",
+      "quality": "QUALITY_HOLD_REQUIRED_NATIVE_STARTUP_FAILED",
+      "accepted_tag": null,
+      "accepted_at_utc": null
     },
     "CI_test_totals_pending_next": null,
     "candidate_next_release": {
       "version": "0.15.4.1",
       "cache": "frontend-v32-25",
-      "status": "CODE_FROZEN_CANONICAL_PASS_OWN_PUBLICATION_PENDING",
+      "status": "HOSTING_PUBLISHED_QUALITY_HOLD_NOT_ACCEPTED",
       "source_sha": "3c7011d278019bb6c04a06469057dfdbedce7a7a",
       "code_source_sha": "3c7011d278019bb6c04a06469057dfdbedce7a7a",
-      "publication_sha": null,
-      "ci": null,
-      "pages": null,
-      "preprod": null,
-      "preprod_status": "AUTHORIZED_PENDING_NEW_STANDARD_WORKFLOW",
+      "publication_sha": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
+      "ci": 46687316886,
+      "pages": 46687316849,
+      "preprod": 46696457419,
+      "preprod_status": "HOSTING_PUBLISHED_QUALITY_HOLD_NOT_ACCEPTED",
       "requirements": "docs/v32/RESTORE-PRACTICAL-TUTORIAL-20261201.md",
       "evidence": "docs/v32/RESTORE-PRACTICAL-TUTORIAL-20261201.json",
       "manual_user_acceptance": "NOT_RUN",
@@ -37939,7 +37972,11 @@
       "no_reset_PROD_DNS_password_changes": true,
       "standalone_cache": "minigames-6",
       "canonical_report": "/workspace/work/restore-tutorial-20261201/artifacts/attempt2/canonical-artifacts-summary.json",
-      "master_rows": 69163
+      "master_rows": 69163,
+      "publication_source_sha": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
+      "full_release_acceptance": false,
+      "accepted_at_utc": null,
+      "accepted_PREPROD_tag": null
     },
     "historical_cache19_candidate_fields": {
       "dev_application_version": "0.15.2.2",
@@ -38196,7 +38233,7 @@
       "CI_run": 44520278661,
       "Pages_run": 44520278629
     },
-    "dev_pages_duration": "0 min 30 s",
+    "dev_pages_duration": "58 s",
     "historical_preprod_observed_candidate_before_C6": {
       "source_sha": "03f39a2e8e8854208548ba53dc842aae5955e2af",
       "run_id": 44093734171,
@@ -38279,10 +38316,11 @@
       "conclusion": "success"
     },
     "currently_public_DEV": {
-      "version": "0.15.4.0",
-      "cache": "frontend-v32-24",
-      "source_sha": "7f87e9392211a2e853dd2db744fb04a53fe549ee",
-      "evidence": "docs/v32/PACKET-20261122-EVIDENCE.json"
+      "version": "0.15.4.1",
+      "cache": "frontend-v32-25",
+      "source_sha": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
+      "evidence": "docs/v32/RESTORE-PRACTICAL-TUTORIAL-20261201.json",
+      "quality": "CI_PAGES_PUBLIC_BYTES_PASS"
     },
     "advisor_guidance_task": {
       "status": "ACCEPTED_DEV_PREPROD_ALL_AUTOMATED_GATES_PASS",
@@ -38347,18 +38385,19 @@
       }
     },
     "canonical_guidance_minigames": {
+      "status": "PASS_CURRENT_SOURCE_INSTRUCTIONS_AND_PUBLIC_BYTES_PREPROD_QUALITY_HOLD_SEPARATE",
+      "source_sha": "3c7011d278019bb6c04a06469057dfdbedce7a7a",
+      "publication_sha": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
       "games": 55,
       "DOCX": 55,
       "TXT": 55,
-      "language": "pl",
       "runtime_languages": [
         "pl",
         "en"
       ],
-      "sha256": "d3c5ff62eb1b678bff5e03602fce7dd29d69369552c8835f39fb0de5441bca59",
-      "status": "PASS_EXACT_CODE_OWN_CI_PAGES_PREPROD",
-      "source_sha": "34dac392fe569c71cee9b913c38ef9c47667ac3e",
-      "report": "/workspace/work/minigry-packet-20261122/artifacts/attempt5/canonical-artifacts-summary.json"
+      "sha256": "87a16abc4b81b5d6a9a52c6150707cd2c247fde51f58575ec1ba25f9b682bc27",
+      "unchanged_instructions_except_current_source": true,
+      "report": "/workspace/work/restore-tutorial-20261201/artifacts/attempt2/canonical-artifacts-summary.json"
     },
     "historical_before_final_guidance_currently_public_DEV": {
       "version": "0.15.2.4",
@@ -39876,12 +39915,10 @@
     },
     "public_index_accounting": {
       "Pages_source": "Git(PUB:index.html)",
-      "PREPROD_source": "Original generated TAR index.html",
-      "Pages_content_bytes": 96948189,
-      "PREPROD_content_bytes": 96942141,
-      "Pages_minus_PREPROD_content_bytes": 6048,
-      "manifest_bytes": 62996,
-      "source_sha": "7f87e9392211a2e853dd2db744fb04a53fe549ee"
+      "PREPROD_source": "Committed local generated TAR index.html; no successful original workflow artifact",
+      "Pages_content_bytes": 96949452,
+      "PREPROD_including_manifest_bytes": 97006400,
+      "source_sha": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98"
     },
     "pending_packet_20261122": {
       "status": "ACCEPTED_DEV_PREPROD_ALL_AUTOMATED_GATES",
@@ -41002,7 +41039,7 @@
       "source_sha": "1e21ff1340c7327db9d63a42934547f14548294e",
       "evidence": "docs/v32/ADVISOR-TASKS-EVIDENCE.json"
     },
-    "next_release_planning_status": "RESTORE_PRACTICAL_TUTORIAL_20261201_PENDING",
+    "next_release_planning_status": "CURRENT_RESTORE_PUBLISHED_QUALITY_HOLD_PENDING_REAL_FIX",
     "cache24_current_acceptance": {
       "event": "ACCEPTED_PACKET",
       "source_sha": "7f87e9392211a2e853dd2db744fb04a53fe549ee",
@@ -41050,14 +41087,14 @@
     "pending_restore_practical_tutorial_20261201": {
       "version": "0.15.4.1",
       "cache": "frontend-v32-25",
-      "status": "CODE_FROZEN_CANONICAL_PASS_OWN_PUBLICATION_PENDING",
+      "status": "HOSTING_PUBLISHED_QUALITY_HOLD_NOT_ACCEPTED",
       "source_sha": "3c7011d278019bb6c04a06469057dfdbedce7a7a",
       "code_source_sha": "3c7011d278019bb6c04a06469057dfdbedce7a7a",
-      "publication_sha": null,
-      "ci": null,
-      "pages": null,
-      "preprod": null,
-      "preprod_status": "AUTHORIZED_PENDING_NEW_STANDARD_WORKFLOW",
+      "publication_sha": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
+      "ci": 46687316886,
+      "pages": 46687316849,
+      "preprod": 46696457419,
+      "preprod_status": "HOSTING_PUBLISHED_QUALITY_HOLD_NOT_ACCEPTED",
       "requirements": "docs/v32/RESTORE-PRACTICAL-TUTORIAL-20261201.md",
       "evidence": "docs/v32/RESTORE-PRACTICAL-TUTORIAL-20261201.json",
       "manual_user_acceptance": "NOT_RUN",
@@ -41065,7 +41102,343 @@
       "no_reset_PROD_DNS_password_changes": true,
       "standalone_cache": "minigames-6",
       "canonical_report": "/workspace/work/restore-tutorial-20261201/artifacts/attempt2/canonical-artifacts-summary.json",
-      "master_rows": 69163
+      "master_rows": 69163,
+      "publication_source_sha": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
+      "full_release_acceptance": false,
+      "accepted_at_utc": null,
+      "accepted_PREPROD_tag": null
+    },
+    "historical_cache24_serving_fields_before_restore_hold": {
+      "actually_deployed_preprod": {
+        "version": "0.15.4.0",
+        "cache": "frontend-v32-24",
+        "source": "7f87e9392211a2e853dd2db744fb04a53fe549ee",
+        "code_source": "34dac392fe569c71cee9b913c38ef9c47667ac3e",
+        "run": 45045856773,
+        "attempt": 1,
+        "workflow": "SUCCESS",
+        "quality": "ACCEPTED_ALL_INDEPENDENT_GATES",
+        "accepted_tag": "preprod-0.15.4.0-20261122"
+      },
+      "currently_public_DEV": {
+        "version": "0.15.4.0",
+        "cache": "frontend-v32-24",
+        "source_sha": "7f87e9392211a2e853dd2db744fb04a53fe549ee",
+        "evidence": "docs/v32/PACKET-20261122-EVIDENCE.json"
+      },
+      "current_preprod_fix": {
+        "source_sha": "7f87e9392211a2e853dd2db744fb04a53fe549ee",
+        "code_source_sha": "34dac392fe569c71cee9b913c38ef9c47667ac3e",
+        "status": "ACCEPTED_PACKET_20261122_ALL_GATES",
+        "run": 45045856773,
+        "attempt": 1,
+        "evidence": "docs/v32/PACKET-20261122-EVIDENCE.json"
+      },
+      "preprod_observed_candidate": {
+        "source_sha": "7f87e9392211a2e853dd2db744fb04a53fe549ee",
+        "version": "0.15.4.0",
+        "status": "ACCEPTED",
+        "run": 45045856773,
+        "attempt": 1,
+        "manual_user_acceptance": "NOT_RUN"
+      },
+      "preprod_artifacts": {
+        "status": "PASS_ORIGINAL_ZIPS_RECEIPT4_IMAGE_TAR469_ALL_PUBLIC_BYTES",
+        "source_sha": "7f87e9392211a2e853dd2db744fb04a53fe549ee",
+        "run": 45045856773,
+        "attempt": 1,
+        "package": {
+          "archive": "/workspace/work/minigry-packet-20261122/release/committed-frontend-7f87e93.tar.gz",
+          "archive_sha256": "ce7f5f74dbe8c02062400c69195d8c6fea6d55a803903f197f7ade6f7fe3dc42",
+          "commit": "7f87e9392211a2e853dd2db744fb04a53fe549ee",
+          "file_count": 469,
+          "manifest_sha256": "6f9c2a5a0bda20128a90fd984f9ae171446fd3b7ff6c0b802c600ec16c3de934",
+          "total_bytes": 97005137,
+          "frontend_dir": "/workspace/work/minigry-packet-20261122/release/verified-local-standard-7f87e93"
+        },
+        "image_digest": "sha256:4116810756d78f8aac0cfb12022378ab5e5bef2bc4b0fb2e3bda97a1434dcf35",
+        "reports": {
+          "CI": "/workspace/work/minigry-packet-20261122/release/CI-45042424655-1/CI-summary.json",
+          "Pages": "/workspace/work/minigry-packet-20261122/release/Pages-45042424738-1/Pages-summary.json",
+          "Pages_public": "/workspace/work/minigry-packet-20261122/release/pages-public-byte-audit.json",
+          "Pages_XLSX": "/workspace/work/minigry-packet-20261122/release/Pages-XLSX-7f87e93.json",
+          "PREPROD": "/workspace/work/minigry-packet-20261122/release/GCP-45045856773-1/GCP-acceptance-summary.json",
+          "original_artifacts": "/workspace/work/minigry-packet-20261122/release/original-artifact-audit-45045856773-1.json",
+          "PREPROD_public": "/workspace/work/minigry-packet-20261122/release/preprod-public-byte-audit.json",
+          "building_manifest_header": "/workspace/work/minigry-packet-20261122/release/building-manifest-header-7f87e93-45045856773.json",
+          "accounts": "/workspace/work/minigry-packet-20261122/release/release24-account-preservation.json",
+          "DEV_tag": "/workspace/work/minigry-packet-20261122/release/DEV-tag-7f87e93.json",
+          "PREPROD_tag": "/workspace/work/minigry-packet-20261122/release/PREPROD-tag-7f87e93.json",
+          "canonical_artifacts": "/workspace/work/minigry-packet-20261122/artifacts/attempt5/canonical-artifacts-summary.json"
+        }
+      },
+      "latest_DEV_ci_observation": {
+        "status": "completed",
+        "conclusion": "success",
+        "run": 45042424655,
+        "source": "7f87e9392211a2e853dd2db744fb04a53fe549ee",
+        "accepted": true,
+        "report": "/workspace/work/minigry-packet-20261122/release/CI-45042424655-1/CI-summary.json"
+      },
+      "public_index_accounting": {
+        "Pages_source": "Git(PUB:index.html)",
+        "PREPROD_source": "Original generated TAR index.html",
+        "Pages_content_bytes": 96948189,
+        "PREPROD_content_bytes": 96942141,
+        "Pages_minus_PREPROD_content_bytes": 6048,
+        "manifest_bytes": 62996,
+        "source_sha": "7f87e9392211a2e853dd2db744fb04a53fe549ee"
+      },
+      "CI_test_totals": {
+        "Node": 2016,
+        "frontend": 1831,
+        "backend": 178,
+        "board": 7,
+        "Python": 173,
+        "Chromium_programs": 84,
+        "source_sha": "7f87e9392211a2e853dd2db744fb04a53fe549ee",
+        "run": 45042424655
+      },
+      "current_directory_scope": "Local optional practical-course restoration0.15.4.1/cache25. New CODE/CI/Pages/PREPROD pending; actual accepted DEV/PREPROD remain0.15.4.0/PUB7f87. 528cards/208manualNOTRUN.",
+      "latest_local_validation": {
+        "status": "LOCAL_ATTEMPTS_PRESERVED_SEPARATE_FROM_COMPLETE_OWN_CI",
+        "code_source_sha": "34dac392fe569c71cee9b913c38ef9c47667ac3e",
+        "own_publication_sha": "7f87e9392211a2e853dd2db744fb04a53fe549ee",
+        "own_CI_run": 45042424655,
+        "own_CI_frontend": 1831,
+        "own_CI_backend": 178,
+        "own_CI_board": 7,
+        "own_CI_Python": 173,
+        "own_CI_browser_programs": 84,
+        "local_attempt_history": "docs/v32/PACKET-20261122-EVIDENCE.json#local_full_frontend_attempts",
+        "source_anchor_remedy": "docs/v32/PACKET-20261122-EVIDENCE.json#exporter_source_anchor_remedy",
+        "canonical_report": "/workspace/work/minigry-packet-20261122/artifacts/attempt5/canonical-artifacts-summary.json",
+        "manual_user_acceptance": "NOT_RUN"
+      },
+      "current_workbook": {
+        "path": "docs/arkusze/HARBORLIGHT15-redakcja-6-zakladek.xlsx",
+        "source_sha": "34dac392fe569c71cee9b913c38ef9c47667ac3e",
+        "publication_sha": "7f87e9392211a2e853dd2db744fb04a53fe549ee",
+        "sheets": 6,
+        "rows": 413,
+        "columns": [
+          "A",
+          "B",
+          "C"
+        ],
+        "C_all_blank": true,
+        "validation": "PASS",
+        "sha256": "fc1e75b8e046441d0e65e96fe7d860a9a0bd7f11466b805e629a61c6dfb64eed",
+        "source_files": 119,
+        "accepted_changed_rows": 5,
+        "other408_rows_exact": true,
+        "public_workbook_TLS": "PASS_SEPARATE_NORMAL_TLS_EXACT_PUBLICATION",
+        "new_publication_pending": false
+      },
+      "master_workbook15_task": {
+        "status": "FRESH_CODE_OWN_PUBLICATION_CI_PREPROD_PASS",
+        "source_freeze_sha": "34dac392fe569c71cee9b913c38ef9c47667ac3e",
+        "publication_sha": "7f87e9392211a2e853dd2db744fb04a53fe549ee",
+        "output_workbook": "docs/arkusze/HARBORLIGHT15-zasady.xlsx",
+        "output_sha256": "97e56228071c977ab92be76306e5eff23372d7464cc09113182e95dc6826cf1e",
+        "output_bytes": 8608624,
+        "final_sheet_count": 164,
+        "final_current_sheet_count": 64,
+        "final_row_count": 69153,
+        "validation": "PASS",
+        "historical100_220_48_4982_preserved": true,
+        "new_reset_executed": false,
+        "report": "/workspace/work/minigry-packet-20261122/artifacts/attempt5/canonical-artifacts-summary.json"
+      },
+      "canonical_guidance_minigames": {
+        "games": 55,
+        "DOCX": 55,
+        "TXT": 55,
+        "language": "pl",
+        "runtime_languages": [
+          "pl",
+          "en"
+        ],
+        "sha256": "d3c5ff62eb1b678bff5e03602fce7dd29d69369552c8835f39fb0de5441bca59",
+        "status": "PASS_EXACT_CODE_OWN_CI_PAGES_PREPROD",
+        "source_sha": "34dac392fe569c71cee9b913c38ef9c47667ac3e",
+        "report": "/workspace/work/minigry-packet-20261122/artifacts/attempt5/canonical-artifacts-summary.json"
+      }
+    },
+    "last_fully_accepted_PREPROD": {
+      "event": "ACCEPTED_PACKET",
+      "source_sha": "7f87e9392211a2e853dd2db744fb04a53fe549ee",
+      "code_source_sha": "34dac392fe569c71cee9b913c38ef9c47667ac3e",
+      "CI_run": 45042424655,
+      "Pages_run": 45042424738,
+      "PREPROD_run": 45045856773,
+      "attempt": 1,
+      "accepted_at_utc": "2026-11-22T17:01:20.277686+00:00",
+      "version": "0.15.4.0",
+      "cache": "frontend-v32-24",
+      "evidence": "docs/v32/PACKET-20261122-EVIDENCE.json"
+    },
+    "preprod_cache": "frontend-v32-25",
+    "currently_public_PREPROD": {
+      "status": "HOSTING_PUBLISHED_BYTE_VERIFIED",
+      "source": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
+      "version": "0.15.4.1",
+      "cache": "frontend-v32-25",
+      "run": 46696457419,
+      "attempt": 1,
+      "hosting_release_completed_at_utc": "2026-12-01T16:54:26.8740904Z",
+      "hosting_log_lines": [
+        1737
+      ],
+      "workflow_conclusion": "failure",
+      "quality": "QUALITY_HOLD_REQUIRED_NATIVE_STARTUP_FAILED",
+      "all469_public_bytes": {
+        "path": "/workspace/work/restore-tutorial-20261201/release/preprod-public-byte-audit.json",
+        "sha256": "3e1e334eb2c9db95c074efa7cf11fc6c6fea56e80207027dc050c2796127ff19",
+        "bytes": 103389
+      },
+      "normal_TLS": true,
+      "comparison_origin": "Committed local package independently checked by unchanged standard verifier; not a successful workflow original artifact",
+      "accepted_at_utc": null,
+      "accepted_tag": null,
+      "full_release_acceptance": false
+    },
+    "account_integrity_after_restore_20261201": {
+      "status": "PASS",
+      "release": "0.15.4.1/cache25",
+      "profiles_byte_identical": true,
+      "all_origins_preserved": true,
+      "report": "/workspace/work/restore-tutorial-20261201/release/release25-account-preservation.json"
+    },
+    "hosted_restore_functional_diagnostic": {
+      "status": "COMPLETE_HOSTED_READONLY_DIAGNOSTIC_ORIGINAL30S_FAIL",
+      "report": {
+        "path": "/workspace/work/restore-tutorial-20261201/startup-probe/hosted-admin1-readonly-diagnostic-attempt1/hosted-summary.json",
+        "sha256": "3efc27b43b1f8c164abae20d15f343ba7db655269ffc6d65cb934a8728db765a",
+        "bytes": 87478
+      },
+      "source": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
+      "uid": "dev-admin1",
+      "diagnostic_observation_ceiling_ms": 600000,
+      "startup_elapsed_ms": 199375.74013700034,
+      "original_startup_limit_ms": 30000,
+      "original30s_criterion": "FAIL",
+      "standard_GCP_failure_preserved": true,
+      "acceptance_waiver": false,
+      "full_release_acceptance": false,
+      "actual_stored_absence_ms": 793538642,
+      "actual_stored_absence_hours": 220.42740055555555,
+      "all12_diagnostic_gates": {
+        "actual_selected_uid": true,
+        "startup_completed_within_diagnostic600s": true,
+        "full_actual_stored_absence": true,
+        "native_Worker_complete": true,
+        "replay_responsive": true,
+        "postready10s_responsive": true,
+        "native1x_no_clock_changes": true,
+        "actual_policy_exports": true,
+        "exact_requested_static_bytes": true,
+        "no_browser_errors": true,
+        "actual_stored_world_unchanged": true,
+        "no_fixture_or_local_save": true
+      },
+      "actual_hosted_policy_exports": {
+        "enabled": true,
+        "blocking": false
+      },
+      "native_Worker_observed": true,
+      "post_ready": {
+        "elapsed_ms": 10013.5,
+        "wall_elapsed_ms": 10013,
+        "ready": true,
+        "ticks": 100,
+        "max_gap_ms": 155.09999999962747,
+        "HUD_clock_before": null,
+        "HUD_clock_after": null,
+        "testClockInstalled": false,
+        "rateChangeSent": false
+      },
+      "Help_readback": {
+        "status": "SKIP_EXISTING_MODAL",
+        "dialogs": [
+          "daily-loyalty-offer"
+        ],
+        "Help_opener_present": true,
+        "UI_clicks": 0
+      },
+      "actual_stored_world_unchanged": true,
+      "account_before_and_after_identical": true,
+      "account_revision": 647,
+      "account_generation": 2,
+      "account_payload_sha256": "b0188c4150c9313ea65fd8e6558fedae0d06892a5bac924e6aef34c3a832bd19",
+      "actual_gameplay_world_clock_writes": 0,
+      "fixture_state_or_time_override": false,
+      "browser_errors": [],
+      "certificate_verification": true,
+      "NSS_trusted_certificate_list_unchanged": true,
+      "scope": "Separate read-only real-hosted functional diagnostic; completed startup and current optional-course exports proved. Existing daily-loyalty modal prevented Help panel readback, so no course click-through or manual acceptance claimed. Does not satisfy unchanged 30s standard acceptance.",
+      "actual_checked_static_assets": 131,
+      "request_counts": {
+        "direct_readonly_API_and_asset_GET": 13,
+        "direct_existing_admin1_Auth_signin_POST": 1,
+        "browser_requests": 268,
+        "browser_blocked_requests": 0,
+        "browser_allowed_gameplay_mutations": 0,
+        "actual_world_or_clock_writes": 0
+      },
+      "earlier_full469_audit": {
+        "path": "/workspace/work/restore-tutorial-20261201/release/preprod-public-byte-audit.json",
+        "sha256": "3e1e334eb2c9db95c074efa7cf11fc6c6fea56e80207027dc050c2796127ff19",
+        "source": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
+        "checked_at_utc": "2026-12-01T16:58:11.317208+00:00",
+        "file_count": 469,
+        "scope": "Reuse prior source-bound full audit; this diagnostic rechecks current manifest and six critical HTML/policy/runtime files, not a second full469 audit"
+      },
+      "fresh_critical_hosted_byte_pins": [
+        {
+          "path": "harborlight-v1-layered.html",
+          "sha256": "d12b4c6916dfd03e78faab3368da832c9ae6274d31e6d03ec540eda930697569",
+          "bytes": 13296
+        },
+        {
+          "path": "harborlight-v1-play.js",
+          "sha256": "bb717354ba85cb7216ac3501ca3ecbf70104c784bf02c7a32579e484a9184aef",
+          "bytes": 447936
+        },
+        {
+          "path": "harborlight-v1-learning-policy.js",
+          "sha256": "e43ba338990f777d888686aea37782913fd6d92dc7edcec5bd5a9641b948bb4b",
+          "bytes": 1482
+        },
+        {
+          "path": "harborlight-v1-state.js",
+          "sha256": "e5d15908b8b01b4497258ae3a4e2e0a6f6a52eabbe898e827a968e9680989e6b",
+          "bytes": 104618
+        },
+        {
+          "path": "harborlight-v1-startup-replay-worker.js",
+          "sha256": "7ed0bf6b3a57af362584460870eba08bb19192609fc3ba5d1075fadb80f9d645",
+          "bytes": 678
+        },
+        {
+          "path": "harborlight-v1-startup-replay-model.js",
+          "sha256": "6228090ca005e264d5cc038829713c290cd929308990d4ce2bc3a861cd1ef98f",
+          "bytes": 2446
+        }
+      ],
+      "helper_sha256": "fa9fabf3090eb3a87d0b041493315b6356d53829641536cfc45efb738ad4da51"
+    },
+    "cache25_current_acceptance": {
+      "status": "NOT_ACCEPTED_QUALITY_HOLD",
+      "code_source_sha": "3c7011d278019bb6c04a06469057dfdbedce7a7a",
+      "publication_source_sha": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
+      "CI_run": 46687316886,
+      "Pages_run": 46687316849,
+      "PREPROD_run": 46696457419,
+      "attempt": 1,
+      "accepted_at_utc": null,
+      "accepted_PREPROD_tag": null,
+      "full_release_acceptance": false
     }
   }
 }
