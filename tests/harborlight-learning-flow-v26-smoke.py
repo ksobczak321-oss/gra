@@ -176,6 +176,11 @@ def review_roundtrip(browser, mobile):
         assert active['learning']['practical']['reviewActive']
         page.reload()
         page.wait_for_function('document.getElementById("loading").hidden')
+        # Restoring the optional course keeps its saved cursor without opening
+        # a lesson on login. Resume it through the player's real Help controls.
+        expect(review).to_be_hidden()
+        help_panel(page)
+        page.locator('[data-help-return-lessons]').click()
         expect(review).to_have_attribute('data-tutorial-review-index', '3')
         no_offer(page)
         review.locator('[data-tutorial-review-exit]').click()

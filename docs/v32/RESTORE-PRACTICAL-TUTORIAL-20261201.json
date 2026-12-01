@@ -297,5 +297,33 @@
       "log": "/workspace/work/restore-tutorial-20261201/boardgame-correct-path.log"
     },
     "prior_local_wrapper_error": "Backend completedPASS; guessed board test path did not exist, so board suite had not executed. Exact CI board path used here; backend not rerun."
-  }
+  },
+  "publication_attempts": [
+    {
+      "source": "f38a5d55d39b36825aa2dac0481ef0fa4916659d",
+      "CI": 46674446131,
+      "attempt": 1,
+      "conclusion": "failure",
+      "workflow_seconds": 1490.0,
+      "completed_node_tests": 2016,
+      "completed_python_tests": 173,
+      "failure_program": "tests/harborlight-learning-flow-v26-smoke.py",
+      "failure_line": 179,
+      "cause": "Archived browser test required saved review to reopen automatically after reload. Current restored optional course deliberately requires explicit Help and preserves the cursor. No reward, cursor, or world assertion is to be weakened.",
+      "full_log_sha256": "91e0d3868dbc47663f1e8525c5413f427dd2d3c9c341c4e1ae2925733abef319",
+      "Pages": {
+        "run": 46674445994,
+        "conclusion": "success",
+        "public_file_count": 468,
+        "both_XLSX_verified": true
+      },
+      "PREPROD": "NOT_DISPATCHED",
+      "targeted_test_correction": {
+        "status": "PASS",
+        "seconds": 59.372468583,
+        "report_sha256": "ad6c470dcdef79b65b89cadc36157d0967faeafa051fbe5edacce05bb8032c33",
+        "scope": "Exact failed full learning-flow-v26 program, all original assertions retained; assert hidden after reload then explicitly reopen from Help. No runtime or canonical changes."
+      }
+    }
+  ]
 }
