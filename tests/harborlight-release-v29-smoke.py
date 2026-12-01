@@ -7,6 +7,7 @@ import json
 import os
 from pathlib import Path
 from playwright.sync_api import expect, sync_playwright
+from helpers.browser_offers import dismiss_player_offers
 
 SOURCE = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('v29_release_base', SOURCE / 'tests/harborlight-release-v28-smoke.py')
@@ -15,6 +16,7 @@ spec.loader.exec_module(base)
 
 
 def open_menu_item(page, mobile, label):
+    dismiss_player_offers(page)
     base.home(page, mobile)
     page.locator('#island-dialog').get_by_role('button', name=label, exact=True).click()
 

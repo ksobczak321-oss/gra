@@ -10,6 +10,7 @@ import re
 import subprocess
 from pathlib import Path
 from playwright.sync_api import expect, sync_playwright
+from helpers.browser_offers import dismiss_player_offers
 from helpers.browser_tutorial import legacy_practical_node_env, request_practical_guidance
 
 SOURCE = Path(__file__).resolve().parents[1]
@@ -34,6 +35,7 @@ def screen(page, name):
 
 
 def menu_item(page, mobile, label):
+    dismiss_player_offers(page)
     base.home(page, mobile)
     page.locator('#island-dialog').get_by_role('button', name=label, exact=True).click()
 
@@ -243,6 +245,7 @@ def scenario(browser, language, mobile):
         assert geometry['top'] + geometry['height'] / 2 > geometry['quarry']['top'] + geometry['quarry']['height'] / 2, geometry
         assert geometry['left'] > 1000 and abs((geometry['left'] + 57) - (geometry['quarry']['left'] + geometry['quarry']['width'] / 2)) < 50, geometry
 
+        dismiss_player_offers(page)
         page.locator('[data-mobile-control="tutorial"]' if mobile else '#hit-tutorial').click()
         page.locator('[data-help-tour-from-start]').click()
         tour = next_to(page, 'building-theatre')

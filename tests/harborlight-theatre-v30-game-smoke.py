@@ -12,6 +12,7 @@ from pathlib import Path
 import subprocess
 
 from playwright.sync_api import expect, sync_playwright
+from helpers.browser_offers import dismiss_player_offers
 from helpers.browser_tutorial import legacy_practical_node_env
 
 SOURCE = Path(__file__).resolve().parents[1]
@@ -78,6 +79,7 @@ def mood(page, lighting, paving):
 
 
 def open_theatre(page, language, mobile):
+    dismiss_player_offers(page)
     if mobile:
         base.home(page, mobile)
         page.locator('#island-dialog').get_by_role('button', name='Teatr' if language == 'pl' else 'Theatre', exact=True).click()

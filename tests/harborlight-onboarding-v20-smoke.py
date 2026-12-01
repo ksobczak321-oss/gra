@@ -11,7 +11,7 @@ import subprocess
 
 from playwright.sync_api import expect, sync_playwright
 from helpers.browser_tutorial import legacy_practical_node_env, request_practical_guidance, install_legacy_practical_course
-from helpers.browser_offers import dismiss_daily_offer
+from helpers.browser_offers import dismiss_daily_offer, dismiss_player_offers
 
 SOURCE = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('onboarding_cloud_fixture', SOURCE / 'tests/harborlight-dev-game-smoke.py')
@@ -427,6 +427,7 @@ def existing_history(browser):
     seed(old)
     context, page = enter(browser)
     assert page.locator('[data-island-onboarding]').count() == 0
+    dismiss_player_offers(page)
     cloud.settings(page)
     expect(page.locator('[data-settings-signout]')).to_be_visible()
     assert not page.locator('[data-dev-account],[data-cloud-save-now],[data-cloud-reload],[data-cloud-save-status]').count()

@@ -17,6 +17,7 @@ from urllib.parse import unquote, urlsplit
 
 from playwright.sync_api import expect, sync_playwright
 from helpers.browser_tutorial import legacy_practical_node_env, install_legacy_practical_course
+from helpers.browser_offers import dismiss_player_offers
 
 SOURCE = Path(__file__).resolve().parents[1]
 ROOT = Path(os.environ.get('HARBORLIGHT_FRONTEND_ROOT', SOURCE)).resolve()
@@ -135,6 +136,7 @@ def ui_scenario(browser, language, mobile):
         assert happiness_geometry['scroll'] <= happiness_geometry['width'] + 1, happiness_geometry
         assert happiness_geometry['overflowY'] == 'visible' or happiness_geometry['scrollHeight'] <= happiness_geometry['height'] + 1, happiness_geometry
 
+        dismiss_player_offers(page)
         page.locator('[data-mobile-control="tutorial"]' if mobile else '#hit-tutorial').click()
         help_panel = page.locator('[data-help-panel]')
         expect(help_panel.locator('.help-learning-grid > .info-card')).to_have_count(2)
@@ -220,6 +222,7 @@ def topup_gates(browser, language, mobile):
     for level in [1, 2]:
         context, page, errors, external = new_page(browser, fixture(level=level), language, mobile)
         try:
+            dismiss_player_offers(page)
             premium(page, language, mobile)
             expect(page.locator('[data-paynow-checkout]')).to_be_disabled()
             expect(page.locator('#paynow-checkout')).to_have_count(0)
