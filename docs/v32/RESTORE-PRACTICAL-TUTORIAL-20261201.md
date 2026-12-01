@@ -9,6 +9,7 @@
 - Jawne wznowienie wraca do zapisanego przeglądu albo aktualnej praktycznej lekcji. Stare reviewActive nie otwiera panelu przy logowaniu.
 - Dostępność samouczka jest oddzielona od zachowanej historycznej polityki blokowania kursu. Zwykła gra, misje i Doradca pozostają dostępne.
 - Poprawka przeglądu filtruje opcjonalne puste elementy przed replaceChildren, aby nie wyświetlać „null”.
+- Angielski opis Młyna w bieżących zasadach podaje poprawne4 zboża→1 mąka i lokalną dostawę; historyczne zasady31 pozostają bez zmian.
 
 ## Walidacja i źródła
 

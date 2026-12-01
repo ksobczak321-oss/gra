@@ -517,6 +517,9 @@ export function tutorialRows(state) {
         description: item.description?.replaceAll('More building details', 'Transport priorities').replaceAll('Warehouse building details', 'Warehouse transport priorities'),
         descriptionPl: item.descriptionPl?.replaceAll('„Więcej o budynku”', '„Priorytety transportu”')
       } : {}),
+      ...(state.ruleset === 32 && item.id === 'food-check' ? {
+        description: 'Find the Windmill on the map and assign one worker. Four units of Grain produce one unit of Flour. Carriers deliver Grain to the Windmill and collect the finished Flour.'
+      } : {}),
       balanced, progressCurrent, progressRequired, autoSkipped, currentSubstep: guidance?.current || null, substeps: guidance?.steps || [],
       ...(guidance?.current ? { guideSelector: guidance.current.selector } : {}), pendingDecision: !autoSkipped && balanced && claimed && !!chest && !chest.skipped && !chest.shared,
       settlement: balanced && item.subject === 'finish-tutorial' ? tutorialSettlementStatus(state) : null,

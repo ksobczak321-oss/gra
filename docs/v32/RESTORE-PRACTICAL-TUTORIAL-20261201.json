@@ -223,5 +223,26 @@
       "log": "/workspace/work/restore-tutorial-20261201/full-frontend-node-attempt1.log",
       "log_sha256": "3c628fae9fcf9c7d0c64c049cd348772a15dce34fa3e02bee7c902632388cd50"
     }
-  ]
+  ],
+  "canonical_attempt_history": [
+    {
+      "attempt": 1,
+      "source_sha": "551c161f3f3cadaca725597a483c94b72c67e129",
+      "status": "FAIL",
+      "phase": "facts-export",
+      "reason": "Old canonical assertion expected GAME_VERSION0.15.4.0; actual restored release is0.15.4.1. No canonical artifacts produced.",
+      "log": "/workspace/work/restore-tutorial-20261201/artifacts/attempt1/facts-export.log",
+      "log_sha256": "0b57d16b76b2d1dafde0cd5f2a2d5f331e625fa6b9780b64877beed7d5d2fda3",
+      "failure_report": "/workspace/work/restore-tutorial-20261201/artifacts/attempt1/failure-facts-export.json",
+      "preflight_additional_correction": "Master source_checks must assert practicalTutorialEnabled True for the restored optional course; previousFalse assertion was not executed in this attempt.",
+      "model_or_account_mutation": false
+    }
+  ],
+  "current_recipe_copy_readback": {
+    "status": "PASS_READBACK",
+    "scope": "EN current recipe corrected; archived rules31 unchanged; readback does not mutate state",
+    "current": "Find the Windmill on the map and assign one worker. Four units of Grain produce one unit of Flour. Carriers deliver Grain to the Windmill and collect the finished Flour.",
+    "legacy": "Find the Windmill on the map and assign one worker. Two units of central Grain make one unit of Food. Carriers collect the finished Food."
+  },
+  "local_validation_scope_note": "Full local1831Node and4default+3targetedbrowsers passed before final canonical assertion updates and one rules32 English mill-description correction; no production/reward formula changed. The new frozen publication must pass its own complete CI."
 }

@@ -406,7 +406,7 @@ def source_checks(exports, source_sha):
     assert exports['texts']['counts']['firstIntroductionSteps'] == exports['texts']['counts']['tourSteps'] == 28
     assert exports['texts']['counts']['archiveTourSteps'] == 56 and exports['texts']['counts']['lessons'] == 25
     assert exports['texts']['counts']['menuInformationTopics'] == 8
-    assert exports['texts']['counts']['practicalTutorialEnabled'] is False
+    assert exports['texts']['counts']['practicalTutorialEnabled'] is True
     assert exports['texts']['counts']['advisorExamplePlans'] == 12
     assert exports['texts']['counts']['advisorExampleTasks'] >= 24
     assert exports['texts']['counts']['advisorExampleActions'] >= exports['texts']['counts']['advisorExampleTasks']
