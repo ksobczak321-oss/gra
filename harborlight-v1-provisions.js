@@ -1,7 +1,7 @@
-import { developmentText, GOODS_NAMES } from './harborlight-v1-development-copy.js?v=frontend-v32-24';
-import { createHistoryIndex } from './harborlight-v1-diet-history-index.js?v=frontend-v32-24';
-import { createDietAccumulator } from './harborlight-v1-diet-accumulator.js?v=frontend-v32-24';
-import { unpackAdventureSave } from './harborlight-v1-save-packing.js?v=frontend-v32-24';
+import { developmentText, GOODS_NAMES } from './harborlight-v1-development-copy.js?v=frontend-v32-25';
+import { createHistoryIndex } from './harborlight-v1-diet-history-index.js?v=frontend-v32-25';
+import { createDietAccumulator } from './harborlight-v1-diet-accumulator.js?v=frontend-v32-25';
+import { unpackAdventureSave } from './harborlight-v1-save-packing.js?v=frontend-v32-25';
 // DEV v32 provisions. No browser, network, wall-clock or world-state imports.
 // The host owns production and transport; this module owns their recipes,
 // protected food, individual meal history, milk batches and civilian clothing.

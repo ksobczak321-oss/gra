@@ -1,5 +1,5 @@
-import { availableGoods } from './harborlight-v1-logistics.js?v=frontend-v32-24';
-import { missionRewardText } from './harborlight-v1-missions.js?v=frontend-v32-24';
+import { availableGoods } from './harborlight-v1-logistics.js?v=frontend-v32-25';
+import { missionRewardText } from './harborlight-v1-missions.js?v=frontend-v32-25';
 
 const NAMES = {
   coins: ['Monety', 'Coins'], wood: ['Drewno', 'Wood'], stone: ['Kamień', 'Stone'],

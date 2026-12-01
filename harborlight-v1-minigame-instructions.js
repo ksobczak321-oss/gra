@@ -1,7 +1,7 @@
 // Player-facing instructions shared by island, adventure rooms and practice links.
 // This module never creates a run, advances a timer or dispatches an action.
-import { ISLAND_PUZZLE_CATALOG, STORY_CATALOG } from './harborlight-v1-story-catalog.js?v=frontend-v32-24';
-import { ADVENTURE_CATALOG } from './harborlight-v1-adventures.js?v=frontend-v32-24';
+import { ISLAND_PUZZLE_CATALOG, STORY_CATALOG } from './harborlight-v1-story-catalog.js?v=frontend-v32-25';
+import { ADVENTURE_CATALOG } from './harborlight-v1-adventures.js?v=frontend-v32-25';
 const PL = {
   "puzzle:signal-line": {
     "scenario": "Latarnik musi przywrócić ciągłość sygnału w przystani. Przekaźniki łączy sieć przewodów, a każdy przewód wolno wykorzystać tylko raz.",
@@ -648,7 +648,7 @@ export function createMiniGameInstructions({ subject, language = 'pl', onStart, 
   const lang = language === 'en' ? 'en' : 'pl', t = (pl, en) => lang === 'en' ? en : pl;
   const copy = getMiniGameInstructionContent(subject, lang);
   if (!document.querySelector('[data-minigame-instructions-css]')) {
-    const style = document.createElement('link'); style.rel = 'stylesheet'; style.href = new URL('./harborlight-v1-minigame-instructions.css?v=frontend-v32-24', import.meta.url).href;
+    const style = document.createElement('link'); style.rel = 'stylesheet'; style.href = new URL('./harborlight-v1-minigame-instructions.css?v=frontend-v32-25', import.meta.url).href;
     style.dataset.minigameInstructionsCss = ''; document.head.append(style);
   }
   const root = node(compact ? 'details' : 'section', 'minigame-instructions');

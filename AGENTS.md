@@ -1,5 +1,14 @@
 # Zasady pracy nad HARBORLIGHT
 
+## Przywrócenie samouczka — DEV0.15.4.1/cache25, publikacje oczekują
+
+Użytkownik zlecił przywrócenie Samouczka oraz DEV i PRE-PROD. Pomoc ponownie udostępnia „Wznów samouczek” i przegląd25 instrukcji od początku. Zapisany postęp i nagrody pozostają zachowane; samouczek jest opcjonalny, nie wyskakuje przy wejściu i nie blokuje Doradcy lub misji. Poprawiono też widoczny tekst „null” w przeglądzie.
+
+Pełny lokalny frontend Node1831/1831 PASS192.673s; kierunkowe15/15 Node PASS oraz4 rzeczywiste konteksty przeglądarki PASS19.638s. Dwie wcześniejsze nieudane próby pozostają oddzielnie w dowodach. Zamrożone źródło, świeże artefakty, własny CI/Pages i nowy standardowy PRE-PROD są PENDING. Bieżące odebrane wydanie nadal0.15.4.0/cache24/PUB7f87.528kart i208ręcznych przypadków; wszystkie wyniki ręczne NOT RUN, poprzednie527/207 zachowane bez zmian.
+
+[Zakres](docs/v32/RESTORE-PRACTICAL-TUTORIAL-20261201.md) · [Dowody](docs/v32/RESTORE-PRACTICAL-TUTORIAL-20261201.json). Bez resetu, zmian haseł, PROD lub DNS.
+
+
 
 
 

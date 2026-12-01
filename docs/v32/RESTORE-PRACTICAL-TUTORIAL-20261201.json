@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-01",
+  "created_at_utc": "2026-12-01T14:42:29.365106+00:00",
+  "status": "LOCAL_IMPLEMENTED_RELEASE_VALIDATION_PENDING",
+  "target": {
+    "version": "0.15.4.1",
+    "cache": "frontend-v32-25",
+    "code_source_sha": null,
+    "publication_source_sha": null
+  },
+  "authorization": {
+    "request": "przywróc samouczka",
+    "followup_DEV_and_PREPROD_explicitly_authorized": true,
+    "authorization_source": "Current conversation, root-confirmed",
+    "PROD_DNS_reset_passwords": "NO_ACTION"
+  },
+  "accepted_before_restore": {
+    "version": "0.15.4.0",
+    "cache": "frontend-v32-24",
+    "code_source_sha": "34dac392fe569c71cee9b913c38ef9c47667ac3e",
+    "publication_source_sha": "7f87e9392211a2e853dd2db744fb04a53fe549ee",
+    "CI": 45042424655,
+    "Pages": 45042424738,
+    "PREPROD": 45045856773,
+    "DEV_tag": "dev-0.15.4.0-20261122",
+    "PREPROD_tag": "preprod-0.15.4.0-20261122",
+    "evidence": "docs/v32/PACKET-20261122-EVIDENCE.json",
+    "inherited_acceptance": false
+  },
+  "implementation": {
+    "available": true,
+    "blocks_missions_or_invitations": false,
+    "help_resume_and_review": true,
+    "lesson_count": 25,
+    "saved_cursor_and_rewards_preserved": true,
+    "no_automatic_popup_from_legacy_review": true,
+    "advisor_retained": true,
+    "null_review_text_fixed": true,
+    "model_or_world_reset": false
+  },
+  "local_targeted_tests": {
+    "policy_and_legacy_engagement": {
+      "status": "PASS",
+      "tests": 15,
+      "pass_count": 15,
+      "fail": 0,
+      "reported_duration_ms": 438.866128,
+      "report": "/workspace/work/restore-tutorial-20261201/policy-and-legacy-engagement-result.json",
+      "report_sha256": "857f5d177b228d99c6bd4bdc5080ceeadf77e3aaa2cd6cab74f7c74e2515a358",
+      "source_hashes": {
+        "harborlight-v1-learning-policy.js": "e43ba338990f777d888686aea37782913fd6d92dc7edcec5bd5a9641b948bb4b",
+        "tests/helpers/legacy-practical-course.mjs": "8a657edf35ac8812af6219adbe6465994eba655ee96a253ad602dcd6f3bdba9a",
+        "tests/helpers/legacy-engagement.mjs": "79a0db240d54198653b88bd179db9b67d9e2edcf5811b870445c0e5333a4612a",
+        "tests/helpers/browser_tutorial.py": "6cbf53b4dce3187b67cf18cb966f6cb25547f24ca126d2e3283887b9006e282f",
+        "tests/harborlight-learning-policy.test.mjs": "3a1b6826efc04dc10220068d02c5cf396ed924169a0ab9a6fe459971d404d03c",
+        "tests/harborlight-learning-ads-v26.test.mjs": "5f11eb6b3feb1c0d3f1d182169b495e96d38e234241568d632653c1b952e17aa"
+      },
+      "scope": "Actual targeted local source pins in report; not a new whole-release CI claim"
+    },
+    "default_browser_attempts": [
+      {
+        "attempt": 1,
+        "status": "FAIL_REAL_UI_NULL_CHILD",
+        "exit_code": 1,
+        "seconds": 6.053208780999967,
+        "source_scope": "Uncommitted intermediate restoration before filtering optional null children in replaceChildren; actual visible null text.",
+        "result_report": "/workspace/work/restore-tutorial-20261201/restored-default-browser-attempt1-result.json",
+        "result_report_sha256": "398db0d95fe1179d9aef19e5e24a2fd6c1aaf42bb42805d6feb4d24ccceb5e60",
+        "log": "/workspace/work/restore-tutorial-20261201/restored-default-browser-attempt1.log",
+        "log_sha256": "adc8962bdf7765c20df207952df6efda959ddb42a118da2e57d944e1a02dd39c"
+      },
+      {
+        "attempt": 2,
+        "status": "FAIL_TEST_CLOSED_DIALOG_DOM_EXPECTATION",
+        "exit_code": 1,
+        "seconds": 11.376387693000027,
+        "source_scope": "After null-child fix; test expected removed DOM after close, although the existing dialog retains hidden DOM. Corrected to visibility assertion, without deleting content.",
+        "result_report": "/workspace/work/restore-tutorial-20261201/restored-default-browser-attempt2-result.json",
+        "result_report_sha256": "83c770f4ed19de2dac08816a99ae3ccd7060ef6a1cc9f04e1eda115e06feb80e",
+        "log": "/workspace/work/restore-tutorial-20261201/restored-default-browser-attempt2.log",
+        "log_sha256": "689c06da6c392f508b961fba308fa30e9a0db4b52e4fa211fc6d3bd7e9d862b9"
+      },
+      {
+        "attempt": 3,
+        "status": "PASS_LOCAL_DEFAULT_BROWSER",
+        "exit_code": 0,
+        "seconds": 19.63839959200004,
+        "source_scope": "Final local browser attempt before later release/source-freeze validation. Four actual contexts; languagesPL/EN and widths1440/390, not a claimed complete Cartesian matrix.",
+        "result_report": "/workspace/work/restore-tutorial-20261201/restored-default-browser-attempt3-result.json",
+        "result_report_sha256": "029700fa2c407a4d126c303348b4d5d7eb0b4db50eb817369577684056f1f82b",
+        "log": "/workspace/work/restore-tutorial-20261201/restored-default-browser-attempt3.log",
+        "log_sha256": "1c5ac1b830e2acc16519bf39de47d54206aa1ac908213966822f38ac4206cc32",
+        "actual_contexts": [
+          {
+            "width": 1440,
+            "language": "pl",
+            "saved_review_index": 7,
+            "review_resumed_at_saved_cursor": true,
+            "no_reward_from_review": true,
+            "no_auto_popup": true,
+            "course_and_advisor_available": true,
+            "ordinary_missions_unblocked": true,
+            "no_account_requests_or_writes": true
+          },
+          {
+            "width": 390,
+            "language": "en",
+            "saved_review_index": 12,
+            "review_resumed_at_saved_cursor": true,
+            "no_reward_from_review": true,
+            "no_auto_popup": true,
+            "course_and_advisor_available": true,
+            "ordinary_missions_unblocked": true,
+            "no_account_requests_or_writes": true
+          },
+          {
+            "width": 390,
+            "language": "pl",
+            "saved_review_index": 24,
+            "review_resumed_at_saved_cursor": true,
+            "no_reward_from_review": true,
+            "no_auto_popup": true,
+            "course_and_advisor_available": true,
+            "ordinary_missions_unblocked": true,
+            "no_account_requests_or_writes": true
+          },
+          {
+            "width": 390,
+            "language": "pl",
+            "saved_review_index": 8,
+            "review_resumed_at_saved_cursor": true,
+            "no_reward_from_review": true,
+            "no_auto_popup": true,
+            "course_and_advisor_available": true,
+            "ordinary_missions_unblocked": true,
+            "no_account_requests_or_writes": true
+          }
+        ]
+      }
+    ],
+    "archival_review_starter_and_actual_cache25": {
+      "status": "PASS_LOCAL_THREE_PROGRAMS",
+      "seconds": 76.1014761350001,
+      "programs": [
+        {
+          "script": "tests/harborlight-learning-review-v26-smoke.py",
+          "exit_code": 0,
+          "seconds": 11.51301370200008
+        },
+        {
+          "script": "tests/harborlight-starter-course-v26-smoke.py",
+          "exit_code": 0,
+          "seconds": 55.22243854199996
+        },
+        {
+          "script": "tests/harborlight-building-cache-v32-smoke.py",
+          "exit_code": 0,
+          "seconds": 9.364808351999955
+        }
+      ],
+      "report": "/workspace/work/restore-tutorial-20261201/targeted-browser-review-and-cache-result.json",
+      "report_sha256": "8de7e2bb47a91157b0da2119261ca402f7eecb16ea587c86bd6f9c6fb10922ec",
+      "log": "/workspace/work/restore-tutorial-20261201/targeted-browser-review-and-cache.log",
+      "log_sha256": "506583b92dbfc9332561947438d1847dd137c9797ca9d50f57658641d649abd7",
+      "source_scope": "Actual0.15.4.1/cache25 local runtime; reviewed archive preserves complete course, starter and native cache query. Own final-source CI remains separate."
+    }
+  },
+  "registry": {
+    "previous527_data_sha256": "2610fc5c17c42f5e12a2e69083ee74ba5b05fe90382397303d45a7fefe1debdb",
+    "previous207_case_data_sha256": "80fafe56dc949145da14d1839d8069ffffed871363f6f1215408fb86b44f5243",
+    "previous_count": 527,
+    "new_count": 528,
+    "previous_cases": 207,
+    "new_cases": 208,
+    "all_manual_results": "NOT RUN"
+  },
+  "new_release": {
+    "CI": {
+      "status": "PENDING_OWN_EXACT_SOURCE",
+      "run_id": null
+    },
+    "Pages": {
+      "status": "PENDING_OWN_SOURCE_AND_PUBLIC_BYTES",
+      "run_id": null
+    },
+    "PREPROD": {
+      "status": "PENDING_NEW_STANDARD_WORKFLOW_NATIVE_ORIGINAL_ARTIFACTS_PUBLIC_BYTES_ACCOUNTS",
+      "run_id": null
+    },
+    "DEV_tag": null,
+    "PREPROD_tag": null,
+    "canonical_artifacts": "PENDING_FROZEN_SOURCE_REFRESH_OR_EXPLICIT_PROOF"
+  },
+  "boundaries": {
+    "actual_account_or_clock_writes": false,
+    "reset_accounts": false,
+    "password_changes": false,
+    "PROD_or_DNS_actions": false,
+    "manual_user_acceptance": "NOT_RUN",
+    "old527_cards_and207_cases_exact": true
+  },
+  "remaining_tests": {
+    "full_frontend_Node": "PASS_LOCAL_1831_FROZEN_SOURCE_CI_STILL_REQUIRED",
+    "backend_and_Python": "PENDING_ACTUAL_ROOT_REPORT",
+    "final_source_browser_regressions": "PASS_LOCAL_DEFAULT4_CONTEXTS_AND_THREE_ARCHIVAL_CACHE_PROGRAMS_OWN_CI_STILL_REQUIRED",
+    "canonical_artifacts": "PENDING_ACTUAL_ROOT_REPORT",
+    "CI_and_Pages": "PENDING",
+    "standard_PREPROD_and_independent_audits": "PENDING"
+  },
+  "local_full_frontend_attempts": [
+    {
+      "attempt": 1,
+      "status": "PASS_LOCAL_UNCOMMITTED_SOURCE",
+      "tests": 1831,
+      "pass_count": 1831,
+      "fail": 0,
+      "exit_code": 0,
+      "seconds": 192.67315332499993,
+      "source_scope": "Actual full local frontend suite before final CODE freeze; new own CI is a separate required gate",
+      "report": "/workspace/work/restore-tutorial-20261201/full-frontend-node-attempt1-result.json",
+      "report_sha256": "e419290ebf884742a8feda1762c4336c48f915f49a9d93b09bbf6bfd6eebc166",
+      "log": "/workspace/work/restore-tutorial-20261201/full-frontend-node-attempt1.log",
+      "log_sha256": "3c628fae9fcf9c7d0c64c049cd348772a15dce34fa3e02bee7c902632388cd50"
+    }
+  ]
+}

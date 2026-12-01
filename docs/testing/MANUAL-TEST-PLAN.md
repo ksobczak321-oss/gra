@@ -261,6 +261,7 @@ TC26 jest obecnie testem zachowania wcześniejszych dwóch światów podczas mig
 | [HL-TC-0205 — Zmiany mechanik Worda są czytelne i rozwiązywalne](manual/HL-TC-0205.md) | Zagadki z Worda | P0 | READY | NOT RUN |
 | [HL-TC-0206 — Misja otwiera dokładnie wskazaną grę i zachowuje wybór po odświeżeniu](manual/HL-TC-0206.md) | Misje i gry | P0 | READY | NOT RUN |
 | [HL-TC-0207 — 81 mieszkańców spełnia próg Ratusza 4 a pozostałe braki są wyjaśnione](manual/HL-TC-0207.md) | Ludność i pomoc | P0 | READY | NOT RUN |
+| [HL-TC-0208 — Przywrócony samouczek wznawia lekcje bez resetu nagród i nie blokuje gry](manual/HL-TC-0208.md) | Samouczek i Pomoc | P0 | READY | NOT RUN |
 
 ## Raport i zgłoszenia
 

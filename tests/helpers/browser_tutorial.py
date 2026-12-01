@@ -1,10 +1,10 @@
-"""Isolated regression fixture for the temporarily hidden practical course.
+"""Isolated regression fixture for the course's historical blocking policy.
 
-The shipped game keeps this course disabled. Historical course regressions opt
-into its preserved policy before generating a world and bootstrapping the
-browser, then use the actual Help controls and ordinary game actions. This
-fixture never edits an existing world, saved progress, reward, public URL option
-or production configuration. Current default-experience tests must not use it.
+The shipped course is available and optional. Historical regressions opt into
+its blocking policy before world generation and browser bootstrap, then use the
+actual Help controls and ordinary game actions. The fixture never edits an
+existing world, saved progress, reward, public URL option or production
+configuration. Current default-experience tests must not use it.
 """
 import os
 from pathlib import Path
@@ -16,7 +16,7 @@ from helpers.browser_offers import dismiss_player_offers
 def legacy_practical_node_env():
     """Scope the retained course policy to one Node fixture subprocess.
 
-    Its browser counterpart uses the same policy. Enabling before model import
+    Its browser counterpart uses the same policy. Blocking before model import
     prevents a new default campaign from being created in an archival world;
     no existing campaign, progress, flag or reward is deleted or rewritten.
     Never install this environment globally or in default-experience checks.
@@ -29,7 +29,7 @@ def legacy_practical_node_env():
 
 
 def install_legacy_practical_course(page):
-    """Serve the original module with its course availability enabled.
+    """Serve the original module with only its historical blocking flag enabled.
 
     Page-level routing deliberately works with both loopback HTTP assets and
     the fake HTTPS origins used by the cloud-response fixtures. Reading the
@@ -41,14 +41,15 @@ def install_legacy_practical_course(page):
         raise AssertionError('Install the legacy practical-course fixture before page bootstrap')
     root = Path(os.environ.get('HARBORLIGHT_FRONTEND_ROOT', Path(__file__).resolve().parents[2])).resolve()
     source = root / 'harborlight-v1-learning-policy.js'
-    declaration = 'export const PRACTICAL_TUTORIAL_ENABLED = false;'
+    availability = 'export const PRACTICAL_TUTORIAL_ENABLED = true;'
+    declaration = 'export const PRACTICAL_TUTORIAL_BLOCKS_PROGRESS = false;'
 
     def preserved_module(route):
         body = source.read_text(encoding='utf-8')
-        if body.count(declaration) != 1:
-            raise AssertionError('Expected one disabled practical-course availability declaration')
+        if body.count(availability) != 1 or body.count(declaration) != 1:
+            raise AssertionError('Expected one available, nonblocking practical-course policy')
         route.fulfill(status=200, content_type='text/javascript; charset=utf-8',
-                      body=body.replace(declaration, 'export const PRACTICAL_TUTORIAL_ENABLED = true;', 1))
+                      body=body.replace(declaration, 'export const PRACTICAL_TUTORIAL_BLOCKS_PROGRESS = true;', 1))
 
     page.route('**/harborlight-v1-learning-policy.js*', preserved_module)
     page._legacy_practical_course_fixture = True

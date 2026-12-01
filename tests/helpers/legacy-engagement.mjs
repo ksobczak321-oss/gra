@@ -1,6 +1,6 @@
-// The practical course is retained for a possible return. Exercise its complete
-// invitation policy in an isolated test module; current-default policy has its
-// own tests and no production query parameter or global override is introduced.
+// The restored practical course is optional. Exercise its historical blocking
+// invitation policy in an isolated module; the nonblocking default has its own
+// tests. No production query parameter or global override is introduced.
 import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
@@ -10,9 +10,12 @@ export async function legacyEngagementModule() {
   const directory = await mkdtemp(join(tmpdir(), 'harborlight-legacy-engagement-'));
   try {
     const policy = await readFile(new URL('../../harborlight-v1-learning-policy.js', import.meta.url), 'utf8');
-    const flag = 'export const PRACTICAL_TUTORIAL_ENABLED = false;';
-    if (policy.split(flag).length !== 2) throw new Error('Expected one unchanged build-time practical course flag');
-    await writeFile(join(directory, 'policy.mjs'), policy.replace(flag, 'export const PRACTICAL_TUTORIAL_ENABLED = true;'));
+    const availability = 'export const PRACTICAL_TUTORIAL_ENABLED = true;';
+    const flag = 'export const PRACTICAL_TUTORIAL_BLOCKS_PROGRESS = false;';
+    if (policy.split(availability).length !== 2 || policy.split(flag).length !== 2) {
+      throw new Error('Expected one available, nonblocking practical-course policy');
+    }
+    await writeFile(join(directory, 'policy.mjs'), policy.replace(flag, 'export const PRACTICAL_TUTORIAL_BLOCKS_PROGRESS = true;'));
     const source = await readFile(new URL('../../harborlight-v1-engagement.js', import.meta.url), 'utf8');
     const dependency = /from '\.\/harborlight-v1-learning-policy\.js\?v=frontend-v32-\d+'/;
     if (!dependency.test(source)) throw new Error('Expected the pure practical course policy import');

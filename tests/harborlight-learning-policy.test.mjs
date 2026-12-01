@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import * as State from '../harborlight-v1-state.js';
 import * as Missions from '../harborlight-v1-missions.js';
 import * as Engagement from '../harborlight-v1-engagement.js';
-import { PRACTICAL_TUTORIAL_ENABLED, practicalCourseBlocksMissions,
+import { PRACTICAL_TUTORIAL_ENABLED, PRACTICAL_TUTORIAL_BLOCKS_PROGRESS, practicalCourseBlocksMissions,
   practicalCourseBlocksInvitations } from '../harborlight-v1-learning-policy.js';
 
 const NOW = Date.UTC(2026, 10, 21, 12);
@@ -20,8 +20,9 @@ function unfinishedIsland() {
   return state;
 }
 
-test('build disables the practical course without changing saved lesson or review flags', () => {
-  assert.equal(PRACTICAL_TUTORIAL_ENABLED, false);
+test('build restores the optional course without blocking progress or changing saved lesson flags', () => {
+  assert.equal(PRACTICAL_TUTORIAL_ENABLED, true);
+  assert.equal(PRACTICAL_TUTORIAL_BLOCKS_PROGRESS, false);
   const state = unfinishedIsland(), before = courseSnapshot(state);
   assert.equal(practicalCourseBlocksMissions(state), false);
   assert.equal(practicalCourseBlocksInvitations(state), false);
@@ -55,7 +56,7 @@ test('mission prerequisites still require Town Hall 2 and a started world', () =
   }
 });
 
-test('hidden practical review does not hold due ordinary invitations or award a reward', () => {
+test('optional practical review does not hold due ordinary invitations or award a reward', () => {
   const state = unfinishedIsland(), before = courseSnapshot(state), resources = clone(state.resources);
   Engagement.advanceEngagementSchedule(state, state.engagementSchedule.initialAt, foreground);
   const offer = Engagement.engagementOfferStatus(state);

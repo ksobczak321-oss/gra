@@ -1,6 +1,6 @@
-import { developmentText } from './harborlight-v1-development-copy.js?v=frontend-v32-24';
-import { originalPuzzleCatalog, originalPuzzleStatus, availableConvoyIds } from './harborlight-v1-original-puzzles.js?v=frontend-v32-24';
-import { createMiniGameInstructions } from './harborlight-v1-minigame-instructions.js?v=frontend-v32-24';
+import { developmentText } from './harborlight-v1-development-copy.js?v=frontend-v32-25';
+import { originalPuzzleCatalog, originalPuzzleStatus, availableConvoyIds } from './harborlight-v1-original-puzzles.js?v=frontend-v32-25';
+import { createMiniGameInstructions } from './harborlight-v1-minigame-instructions.js?v=frontend-v32-25';
 
 const SVG='http://www.w3.org/2000/svg';
 const el=(tag,classes,text)=>{const n=document.createElement(tag);if(classes)n.className=classes;if(text!==undefined)n.textContent=text;return n;};

@@ -1,4 +1,4 @@
-"""Current default: the preserved practical course has no game entry or popup.
+"""Current default: the restored practical course is available on request.
 
 Loads unmodified app bytes with old saved cursors and pending lesson chests.
 Unlike the archival course suites, this test never enables the legacy policy.
@@ -20,11 +20,12 @@ NOW = 1795262400000
 FIXTURES = json.loads(subprocess.check_output(['node', '--input-type=module', '-e', f'''
 import {{createState, normalizeState}} from './harborlight-v1-state.js';
 import {{tutorialRows}} from './harborlight-v1-progression.js';
-import {{PRACTICAL_TUTORIAL_ENABLED}} from './harborlight-v1-learning-policy.js';
-if (PRACTICAL_TUTORIAL_ENABLED !== false) throw Error('Default course must remain paused');
+import {{PRACTICAL_TUTORIAL_ENABLED, PRACTICAL_TUTORIAL_BLOCKS_PROGRESS}} from './harborlight-v1-learning-policy.js';
+if (PRACTICAL_TUTORIAL_ENABLED !== true || PRACTICAL_TUTORIAL_BLOCKS_PROGRESS !== false) throw Error('Default course must be available and optional');
 const now={NOW}, cases=[];
-for (const [index, active, paused, claimed] of [[7,true,false,true],[12,false,true,false],[24,true,true,true]]) {{
+for (const [index, active, paused, claimed, level] of [[7,true,false,true,1],[12,false,true,false,1],[24,true,true,true,1],[8,true,false,true,2]]) {{
   const s=createState(now,{{ruleset:32}});
+  s.buildings.townhall.level=level;
   s.islandName='Przystań Zachowanego Kursu';
   s.learning.practical={{reviewIndex:index,reviewActive:active,reviewPaused:paused}};
   const id=tutorialRows(s)[0].id;
@@ -42,10 +43,10 @@ console.log(JSON.stringify(cases));
 def asset(route):
     request = route.request
     if request.method != 'GET' or '/api/' in request.url:
-        raise AssertionError('Paused-course test attempted an account/game write')
+        raise AssertionError('Optional-course test attempted an account/game write')
     file = (ROOT / unquote(urlsplit(request.url).path).lstrip('/')).resolve()
     if not file.is_relative_to(ROOT) or not file.is_file():
-        return route.fulfill(status=404, body='Missing paused-course fixture asset')
+        return route.fulfill(status=404, body='Missing optional-course fixture asset')
     route.fulfill(path=str(file), content_type=mimetypes.guess_type(file)[0] or 'application/octet-stream')
 
 
@@ -73,7 +74,7 @@ def preserved(page, fixture):
 report = []
 with sync_playwright() as playwright:
     browser = playwright.chromium.launch(executable_path=os.environ.get('HARBORLIGHT_CHROMIUM', '/usr/bin/chromium'), headless=True, args=['--no-sandbox'])
-    for (width, height, language), fixture in zip([(1440,1000,'pl'),(390,844,'en'),(390,844,'pl')], FIXTURES):
+    for (width, height, language), fixture in zip([(1440,1000,'pl'),(390,844,'en'),(390,844,'pl'),(390,844,'pl')], FIXTURES):
         context = browser.new_context(viewport={'width':width,'height':height}, reduced_motion='reduce')
         context.route(BASE+'/**', asset)
         page = context.new_page()
@@ -96,29 +97,66 @@ with sync_playwright() as playwright:
         expect(page.locator('#island-dialog[open]')).to_have_count(0)
         preserved(page, fixture)
 
+        if fixture['state']['buildings']['townhall']['level'] == 2:
+            story = page.locator('#lighthouse-story-intro')
+            expect(story).to_be_visible(timeout=10000)
+            assert 'Samouczek ukończony' not in story.inner_text()
+            assert 'finished the practical guide' not in story.inner_text()
+            story.locator('[data-story-close]').click()
+            preserved(page, fixture)
+
         page.locator('[data-mobile-control="tutorial"]:visible,#hit-tutorial:visible').first.click()
         help_panel = page.locator('[data-help-panel]')
         expect(help_panel).to_be_visible()
-        expect(help_panel.locator('[data-help-return-lessons], [data-help-lessons-from-start]')).to_have_count(0)
+        expect(help_panel.locator('[data-help-return-lessons], [data-help-lessons-from-start]')).to_have_count(2)
         expect(help_panel.locator('[data-help-return-tour], [data-help-tour-from-start]')).to_have_count(2)
-        assert 'samouczek' not in help_panel.inner_text().lower()
-        assert '25 lessons' not in help_panel.inner_text().lower()
+        assert ('samouczek' if language == 'pl' else '25 lessons') in help_panel.inner_text().lower()
         page.locator('#island-dialog .dialog-close').click()
         preserved(page, fixture)
 
         page.locator('[data-mobile-control="menu"]:visible,#hit-menu:visible,.mobile-island-menu:visible').first.click()
         page.locator('#island-dialog').get_by_role('button', name='Island rules' if language=='en' else 'Zasady wyspy', exact=True).click()
         dialog = page.locator('#island-dialog')
-        assert 'samouczek' not in dialog.inner_text().lower()
-        assert 'practical guide' not in dialog.inner_text().lower()
-        assert not dialog.get_by_role('button', name='Continue tutorial', exact=True).count()
+        expect(dialog.get_by_role('button', name='Continue tutorial' if language == 'en' else 'Wróć do samouczka', exact=True)).to_be_visible()
         page.locator('#island-dialog .dialog-close').click()
         preserved(page, fixture)
+
+        economy = page.evaluate('''() => {const s=__HARBORLIGHT_DEV_STATE__;return JSON.stringify({
+          resources:s.resources,completed:s.tutorial.completed,claimed:s.tutorial.claimed,
+          chests:s.tutorial.chests,skipped:s.tutorial.skippedLessons,settled:s.tutorial.settled})}''')
+        page.locator('[data-mobile-control="tutorial"]:visible,#hit-tutorial:visible').first.click()
+        page.locator('[data-help-return-lessons]').click()
+        review = page.locator('[data-tutorial-instructions-review]')
+        index = fixture['state']['learning']['practical']['reviewIndex']
+        expect(review).to_have_attribute('data-tutorial-review-index', str(index))
+        assert 'null' not in review.inner_text().split()
+        if index < 24:
+            review.locator('[data-tutorial-review-next]').click()
+            index += 1
+            expect(review).to_have_attribute('data-tutorial-review-index', str(index))
+        review.locator('[data-tutorial-review-exit]').click()
+        expect(review).to_be_hidden()
+        assert page.evaluate('''() => {const s=__HARBORLIGHT_DEV_STATE__;return JSON.stringify({
+          resources:s.resources,completed:s.tutorial.completed,claimed:s.tutorial.claimed,
+          chests:s.tutorial.chests,skipped:s.tutorial.skippedLessons,settled:s.tutorial.settled})}''') == economy
+        assert page.evaluate('__HARBORLIGHT_DEV_STATE__.learning.practical.reviewIndex') == index
+        expect(page.locator('[data-advisor-open]')).to_be_visible()
+
+        if fixture['state']['learning']['practical']['reviewIndex'] == 7:
+            page.locator('[data-mobile-control="tutorial"]:visible,#hit-tutorial:visible').first.click()
+            page.locator('[data-help-return-lessons]').click()
+            expect(review).to_have_attribute('data-tutorial-review-index', str(index))
+            review.locator('[data-tutorial-review-to-practical]').click()
+            expect(page.locator('[data-tutorial-panel]')).to_be_visible()
+            expect(page.locator('[data-tutorial-instructions-review]')).to_have_count(0)
+            assert page.evaluate('__HARBORLIGHT_DEV_STATE__.learning.practical.reviewActive') is False
+            assert page.evaluate('__HARBORLIGHT_DEV_STATE__.tutorial.autoOpenDisabled') is False
+            assert page.evaluate('id => __HARBORLIGHT_DEV_STATE__.tutorial.claimed[id]', fixture['id']) is True
         assert not requests, requests
         assert not errors, errors
         assert not failed, failed
-        report.append({'width':width,'language':language,'saved_review_index':fixture['state']['learning']['practical']['reviewIndex'],'saved_cursor_and_rewards_preserved':True,'no_course_entry_or_auto_popup':True,'ordinary_help_rules_and_advisor_available':True,'no_account_requests_or_writes':True})
+        report.append({'width':width,'language':language,'saved_review_index':fixture['state']['learning']['practical']['reviewIndex'],'review_resumed_at_saved_cursor':True,'no_reward_from_review':True,'no_auto_popup':True,'course_and_advisor_available':True,'ordinary_missions_unblocked':True,'no_account_requests_or_writes':True})
         context.close()
     browser.close()
 print(json.dumps(report,ensure_ascii=False))
-print('PASS current default practical pause: saved review cursors and earned chests preserved, course entries/popups absent, introduction/Help/advisor available.')
+print('PASS restored optional practical course: Help/rules access, saved cursors and rewards preserved, explicit practical resume, no automatic popup or campaign block, advisor available.')

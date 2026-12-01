@@ -1,16 +1,16 @@
 // Advisory only. The planner owns a small disposable view, never a live world.
 // No model advances, forecast-engine calls, history reads, random choices or commands.
-import {ALL_BUILDINGS, buildingCost, canAfford, upgradeEligibility, workerLimit, freeWorkers, populationRateForState} from './harborlight-v1-state.js?v=frontend-v32-24';
-import {GOODS, FOOD_IDS, RECIPE_CATALOG, NEW_BUILDINGS, availableRecipes, productionAssignments, crewCapacity, foodReservePlan, withProvisionsReadScope} from './harborlight-v1-provisions.js?v=frontend-v32-24';
-import {centralUnreserved, ordinaryWarehouseUsed,ordinaryStock} from './harborlight-v1-inventory.js?v=frontend-v32-24';
-import {activeWorkerIndices, haulCapacity, transportEfficiency, plannedLevel, warehouseLimits, warehouseDispatchStatus, constructionCounts, townhallPopulationRequirement} from './harborlight-v1-logistics.js?v=frontend-v32-24';
-import {directRouteWorkers} from './harborlight-v1-development-logistics.js?v=frontend-v32-24';
-import {residentWorkMultiplier, housingStatus} from './harborlight-v1-housing.js?v=frontend-v32-24';
-import {residentAvailableForAssignment} from './harborlight-v1-residents.js?v=frontend-v32-24';
-import {activePlayMultiplier} from './harborlight-v1-progression.js?v=frontend-v32-24';
-import {eventProductionMultiplier} from './harborlight-v1-events.js?v=frontend-v32-24';
-import {constructionTiming} from './harborlight-v1-economy.js?v=frontend-v32-24';
-import {ADVISOR_BUILDING_NAMES} from './harborlight-v1-advisor.js?v=frontend-v32-24';
+import {ALL_BUILDINGS, buildingCost, canAfford, upgradeEligibility, workerLimit, freeWorkers, populationRateForState} from './harborlight-v1-state.js?v=frontend-v32-25';
+import {GOODS, FOOD_IDS, RECIPE_CATALOG, NEW_BUILDINGS, availableRecipes, productionAssignments, crewCapacity, foodReservePlan, withProvisionsReadScope} from './harborlight-v1-provisions.js?v=frontend-v32-25';
+import {centralUnreserved, ordinaryWarehouseUsed,ordinaryStock} from './harborlight-v1-inventory.js?v=frontend-v32-25';
+import {activeWorkerIndices, haulCapacity, transportEfficiency, plannedLevel, warehouseLimits, warehouseDispatchStatus, constructionCounts, townhallPopulationRequirement} from './harborlight-v1-logistics.js?v=frontend-v32-25';
+import {directRouteWorkers} from './harborlight-v1-development-logistics.js?v=frontend-v32-25';
+import {residentWorkMultiplier, housingStatus} from './harborlight-v1-housing.js?v=frontend-v32-25';
+import {residentAvailableForAssignment} from './harborlight-v1-residents.js?v=frontend-v32-25';
+import {activePlayMultiplier} from './harborlight-v1-progression.js?v=frontend-v32-25';
+import {eventProductionMultiplier} from './harborlight-v1-events.js?v=frontend-v32-25';
+import {constructionTiming} from './harborlight-v1-economy.js?v=frontend-v32-25';
+import {ADVISOR_BUILDING_NAMES} from './harborlight-v1-advisor.js?v=frontend-v32-25';
 
 export const ADVISOR_PLAN_LIMITS=Object.freeze({candidates:20,variants:64,depth:2,recipes:32});
 const EPS=1e-7, ids=Object.keys(ALL_BUILDINGS), goods=Object.keys(GOODS);

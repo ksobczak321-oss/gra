@@ -1,9 +1,9 @@
-import { tutorialLessonText, registerTutorialCopy } from './harborlight-v1-v16-copy.js?v=frontend-v32-24';
-import { GOODS_NAMES } from './harborlight-v1-development-copy.js?v=frontend-v32-24';
+import { tutorialLessonText, registerTutorialCopy } from './harborlight-v1-v16-copy.js?v=frontend-v32-25';
+import { GOODS_NAMES } from './harborlight-v1-development-copy.js?v=frontend-v32-25';
 
-// Presentation and optional-course model gates share one reversible policy.
-// The UI and saved course data remain available for a later restoration.
-export { PRACTICAL_TUTORIAL_ENABLED } from './harborlight-v1-learning-policy.js?v=frontend-v32-24';
+// Presentation is restored independently of the archived blocking policy.
+// Existing lesson history, review positions and rewards remain in the save.
+export { PRACTICAL_TUTORIAL_ENABLED } from './harborlight-v1-learning-policy.js?v=frontend-v32-25';
 
 const MATERIALS = ['wood', 'stone', 'grain', 'food', 'planks'];
 const MATERIAL_NAMES = { en: ['Wood', 'Stone', 'Grain', 'Food', 'Planks'], pl: ['Drewno', 'Kamień', 'Zboże', 'Żywność', 'Deski'] };
@@ -77,7 +77,7 @@ export function createTutorialReview(options) {
     const row = rows[index], copy = row ? lessonCopy(row, language) : null;
     root.dataset.tutorialReviewIndex = String(index);
     root.setAttribute('aria-busy', String(busy));
-    root.replaceChildren(
+    const children = [
       node('div', { class: 'tutorial-v26-review-heading' }, node('strong', {}, pick(language, 'Practical lesson instructions', 'Instrukcje samouczka')), action('×', () => void exit(), { class: 'tutorial-action secondary tutorial-v26-review-exit', 'data-tutorial-review-exit': '', 'aria-label': pick(language, 'Close the practical lesson review', 'Zamknij przegląd samouczka'), disabled: busy })),
       node('p', { class: 'tutorial-v16-hint' }, pick(language, 'This is a review of the instructions. Your island keeps running; your progress and rewards stay unchanged.', 'Przeglądasz instrukcje. Czas na wyspie biegnie dalej, a postęp i odebrane nagrody pozostają bez zmian.')),
       copy ? node('section', { class: 'tutorial-v16-current', 'data-tutorial-review-lesson': row.id },
@@ -91,7 +91,8 @@ export function createTutorialReview(options) {
       node('div', { class: 'tutorial-v16-footer' },
         action(pick(language, 'From the beginning', 'Od początku'), () => void navigate(0), { class: 'tutorial-action quiet', 'data-tutorial-review-restart': '', disabled: busy || index === 0 }),
         typeof onResumePractical === 'function' ? action(pick(language, 'Return to practical lessons', 'Wróć do praktycznych lekcji'), () => void resumePractical(), { class: 'tutorial-action secondary', 'data-tutorial-review-to-practical': '', disabled: busy }) : null)
-    );
+    ];
+    root.replaceChildren(...children.filter(child => child != null));
   }
   render();
   return root;

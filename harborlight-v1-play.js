@@ -1,61 +1,61 @@
-import { advisorSuggestion } from './harborlight-v1-advisor.js?v=frontend-v32-24';
-import { createKingdomAdvisor } from './harborlight-v1-advisor-ui.js?v=frontend-v32-24';
-import { createAdvisorDevelopmentClient } from './harborlight-v1-advisor-development-client.js?v=frontend-v32-24';
-import { createAdvisorGuidance, normalizeAdvisorGuidance } from './harborlight-v1-advisor-guidance.js?v=frontend-v32-24';
-import { createAdvisorIntroduction, tourMenuInformation } from './harborlight-v1-advisor-intro.js?v=frontend-v32-24';
-import { createMapBuildingLabels } from './harborlight-v1-map-labels.js?v=frontend-v32-24';
-import { resourceGraphic } from './harborlight-v1-goods-art.js?v=frontend-v32-24';
-import { createResidentDirectory } from './harborlight-v1-resident-labels.js?v=frontend-v32-24';
-import { mapRegionFor, mapFootprintFor, buildingArtwork, createAcceptedMapLayer } from './harborlight-v1-map-art.js?v=frontend-v32-24';
-import { loadBuildingStages, refreshBuildingStageArtwork, createBuildingStageScene, getBuildingStages, buildingStageLevel } from './harborlight-v1-building-stages.js?v=frontend-v32-24';
-import { createRequestedDevPreview, DEV_LEVEL_FIVE_PREVIEW } from './harborlight-v1-dev-preview.js?v=frontend-v32-24';
-import { normalizeRuntimeWorld } from './harborlight-v1-runtime-upgrade.js?v=frontend-v32-24';
-import * as DevelopmentLogistics from './harborlight-v1-development-logistics.js?v=frontend-v32-24';
-import * as Development from './harborlight-v1-development.js?v=frontend-v32-24';
-import { createDevelopmentUI, developmentBuildingArt, DEVELOPMENT_BUILDINGS, renderDevelopmentBuildingPanel, renderProductionControls, renderFoodControls, renderTransportControls, renderTheatreControls } from './harborlight-v1-development-ui.js?v=frontend-v32-24';
-import { DEVELOPMENT_NAMES, GOODS_NAMES, developmentText, developmentBuildingInformation } from './harborlight-v1-development-copy.js?v=frontend-v32-24';
-import { createKingdomPanel } from './harborlight-v1-kingdom-ui.js?v=frontend-v32-24';
-import { kingdomServiceAction, giftServiceAction } from './harborlight-v1-kingdom-client.js?v=frontend-v32-24';
-import { mountOriginalPuzzle } from './harborlight-v1-original-puzzles-ui.js?v=frontend-v32-24';
-import { BUILDINGS as LEGACY_BUILDINGS, RESOURCES as LEGACY_RESOURCES, EXPEDITIONS, TASKS, createState, normalizeState, act as modelAct, tick, buildingCost, canAfford, taskReady, totalWorkers, populationRateForState, housingCapacity, unhousedResidents, buildingLevelLimit, upgradeEligibility, WORKPLACE_IDS as LEGACY_WORKPLACE_IDS, workerLimit, freeWorkers, happinessGroups, workplaceUnlocked, storagePenalty, recordVisit, foodDemandPerHour, hasFoodForResidents, hungerPenaltyPerHour, residentHappiness, residentHappinessRate, productionMultiplier } from './harborlight-v1-state.js?v=frontend-v32-24';
-import { MATERIAL_IDS as LEGACY_MATERIAL_IDS, PRODUCTION_RECIPES, warehouseLimits, warehouseUsed, stockRoom, producerCapacity, marketCapacity, marketUsed, nextConstruction, constructionCounts, premiumActive, estimateMaterialsSeconds, plannedLevel } from './harborlight-v1-logistics.js?v=frontend-v32-24';
-import * as State from './harborlight-v1-state.js?v=frontend-v32-24';
-import * as Logistics from './harborlight-v1-logistics.js?v=frontend-v32-24';
-import * as Residents from './harborlight-v1-residents.js?v=frontend-v32-24';
-import * as Missions from './harborlight-v1-missions.js?v=frontend-v32-24';
-import { createLighthouseMissionsPanel } from './harborlight-v1-missions-ui.js?v=frontend-v32-24';
-import * as Activities from './harborlight-v1-activities.js?v=frontend-v32-24';
-import * as Leisure from './harborlight-v1-leisure.js?v=frontend-v32-24';
-import * as Effects from './harborlight-v1-effects.js?v=frontend-v32-24';
-import * as Progression from './harborlight-v1-progression.js?v=frontend-v32-24';
-import * as Engagement from './harborlight-v1-engagement.js?v=frontend-v32-24';
-import * as Commerce from './harborlight-v1-commerce.js?v=frontend-v32-24';
-import * as WorldEvents from './harborlight-v1-events.js?v=frontend-v32-24';
-import { shareAchievement } from './harborlight-auth-providers.js?v=frontend-v32-24';
-import * as I18n from './harborlight-v1-i18n.js?v=frontend-v32-24';
-import { createAmbientScene } from './harborlight-v1-ambient.js?v=frontend-v32-24';
-import { profileContext, islandDisplayName, applyIslandNamePreference } from './harborlight-v1-profile.js?v=frontend-v32-24';
-import { createDevCloud, createDevTimeController, accountSaveKey } from './harborlight-dev-cloud.js?v=frontend-v32-24';
-import { createDevSync } from './harborlight-dev-sync.js?v=frontend-v32-24';
-import { buildingPurpose, buildingMenuCopy, gameGoal, residentsPurpose, warehousePurpose, lighthouseLevelName } from './harborlight-v1-copy.js?v=frontend-v32-24';
-import { mountMiniGame } from './harborlight-v1-minigame-ui.js?v=frontend-v32-24';
-import { PRACTICAL_TUTORIAL_ENABLED, createTutorialPanel, createTutorialGuide, showTutorialAchievement } from './harborlight-v1-tutorial-ui.js?v=frontend-v32-24';
-import * as Archipelago from './harborlight-v1-archipelago.js?v=frontend-v32-24';
-import { GAME_VERSION } from './harborlight-version.js?v=frontend-v32-24';
-import { createCharityPanel, createCharityPreviewAdapter, charityPortIlluminated } from './harborlight-v1-charity.js?v=frontend-v32-24';
-import { createCommunityClient, createLocalCommunityClient } from './harborlight-v1-community-client.js?v=frontend-v32-24';
-import { createCommunityPanel } from './harborlight-v1-community-ui.js?v=frontend-v32-24';
-import { APPROVED_TOUR_IDS, getTourCopy, uiCopy as approvedCopy } from './harborlight-v1-approved-copy.js?v=frontend-v32-24';
-import { createLearningFeedback, captureLearningFeedback, showTutorialExitReminder } from './harborlight-v1-learning-feedback.js?v=frontend-v32-24';
-import * as Theatre from './harborlight-v1-theatre.js?v=frontend-v32-24';
-import * as Adventures from './harborlight-v1-adventures.js?v=frontend-v32-24';
-import { createTheatrePanel } from './harborlight-v1-theatre-ui.js?v=frontend-v32-24';
-import { renderTheatreMapBuilding } from './harborlight-v1-theatre-art.js?v=frontend-v32-24';
-import { createAdventuresPanel, renderAdventureEffects } from './harborlight-v1-adventures-ui.js?v=frontend-v32-24';
-import { warsawDayKey } from './harborlight-v1-calendar.js?v=frontend-v32-24';
-import { notificationPresentation } from './harborlight-v1-notification-copy.js?v=frontend-v32-24';
-import { captureInterruption, applyInterruption } from './harborlight-v1-interruption.js?v=frontend-v32-24';
-import { createStartupReplayClient, startupReplayGap, startupReplayIdentityKey, STARTUP_REPLAY_MIN_GAP_MS, STARTUP_REPLAY_RESIDUAL_MS } from './harborlight-v1-startup-replay.js?v=frontend-v32-24';
+import { advisorSuggestion } from './harborlight-v1-advisor.js?v=frontend-v32-25';
+import { createKingdomAdvisor } from './harborlight-v1-advisor-ui.js?v=frontend-v32-25';
+import { createAdvisorDevelopmentClient } from './harborlight-v1-advisor-development-client.js?v=frontend-v32-25';
+import { createAdvisorGuidance, normalizeAdvisorGuidance } from './harborlight-v1-advisor-guidance.js?v=frontend-v32-25';
+import { createAdvisorIntroduction, tourMenuInformation } from './harborlight-v1-advisor-intro.js?v=frontend-v32-25';
+import { createMapBuildingLabels } from './harborlight-v1-map-labels.js?v=frontend-v32-25';
+import { resourceGraphic } from './harborlight-v1-goods-art.js?v=frontend-v32-25';
+import { createResidentDirectory } from './harborlight-v1-resident-labels.js?v=frontend-v32-25';
+import { mapRegionFor, mapFootprintFor, buildingArtwork, createAcceptedMapLayer } from './harborlight-v1-map-art.js?v=frontend-v32-25';
+import { loadBuildingStages, refreshBuildingStageArtwork, createBuildingStageScene, getBuildingStages, buildingStageLevel } from './harborlight-v1-building-stages.js?v=frontend-v32-25';
+import { createRequestedDevPreview, DEV_LEVEL_FIVE_PREVIEW } from './harborlight-v1-dev-preview.js?v=frontend-v32-25';
+import { normalizeRuntimeWorld } from './harborlight-v1-runtime-upgrade.js?v=frontend-v32-25';
+import * as DevelopmentLogistics from './harborlight-v1-development-logistics.js?v=frontend-v32-25';
+import * as Development from './harborlight-v1-development.js?v=frontend-v32-25';
+import { createDevelopmentUI, developmentBuildingArt, DEVELOPMENT_BUILDINGS, renderDevelopmentBuildingPanel, renderProductionControls, renderFoodControls, renderTransportControls, renderTheatreControls } from './harborlight-v1-development-ui.js?v=frontend-v32-25';
+import { DEVELOPMENT_NAMES, GOODS_NAMES, developmentText, developmentBuildingInformation } from './harborlight-v1-development-copy.js?v=frontend-v32-25';
+import { createKingdomPanel } from './harborlight-v1-kingdom-ui.js?v=frontend-v32-25';
+import { kingdomServiceAction, giftServiceAction } from './harborlight-v1-kingdom-client.js?v=frontend-v32-25';
+import { mountOriginalPuzzle } from './harborlight-v1-original-puzzles-ui.js?v=frontend-v32-25';
+import { BUILDINGS as LEGACY_BUILDINGS, RESOURCES as LEGACY_RESOURCES, EXPEDITIONS, TASKS, createState, normalizeState, act as modelAct, tick, buildingCost, canAfford, taskReady, totalWorkers, populationRateForState, housingCapacity, unhousedResidents, buildingLevelLimit, upgradeEligibility, WORKPLACE_IDS as LEGACY_WORKPLACE_IDS, workerLimit, freeWorkers, happinessGroups, workplaceUnlocked, storagePenalty, recordVisit, foodDemandPerHour, hasFoodForResidents, hungerPenaltyPerHour, residentHappiness, residentHappinessRate, productionMultiplier } from './harborlight-v1-state.js?v=frontend-v32-25';
+import { MATERIAL_IDS as LEGACY_MATERIAL_IDS, PRODUCTION_RECIPES, warehouseLimits, warehouseUsed, stockRoom, producerCapacity, marketCapacity, marketUsed, nextConstruction, constructionCounts, premiumActive, estimateMaterialsSeconds, plannedLevel } from './harborlight-v1-logistics.js?v=frontend-v32-25';
+import * as State from './harborlight-v1-state.js?v=frontend-v32-25';
+import * as Logistics from './harborlight-v1-logistics.js?v=frontend-v32-25';
+import * as Residents from './harborlight-v1-residents.js?v=frontend-v32-25';
+import * as Missions from './harborlight-v1-missions.js?v=frontend-v32-25';
+import { createLighthouseMissionsPanel } from './harborlight-v1-missions-ui.js?v=frontend-v32-25';
+import * as Activities from './harborlight-v1-activities.js?v=frontend-v32-25';
+import * as Leisure from './harborlight-v1-leisure.js?v=frontend-v32-25';
+import * as Effects from './harborlight-v1-effects.js?v=frontend-v32-25';
+import * as Progression from './harborlight-v1-progression.js?v=frontend-v32-25';
+import * as Engagement from './harborlight-v1-engagement.js?v=frontend-v32-25';
+import * as Commerce from './harborlight-v1-commerce.js?v=frontend-v32-25';
+import * as WorldEvents from './harborlight-v1-events.js?v=frontend-v32-25';
+import { shareAchievement } from './harborlight-auth-providers.js?v=frontend-v32-25';
+import * as I18n from './harborlight-v1-i18n.js?v=frontend-v32-25';
+import { createAmbientScene } from './harborlight-v1-ambient.js?v=frontend-v32-25';
+import { profileContext, islandDisplayName, applyIslandNamePreference } from './harborlight-v1-profile.js?v=frontend-v32-25';
+import { createDevCloud, createDevTimeController, accountSaveKey } from './harborlight-dev-cloud.js?v=frontend-v32-25';
+import { createDevSync } from './harborlight-dev-sync.js?v=frontend-v32-25';
+import { buildingPurpose, buildingMenuCopy, gameGoal, residentsPurpose, warehousePurpose, lighthouseLevelName } from './harborlight-v1-copy.js?v=frontend-v32-25';
+import { mountMiniGame } from './harborlight-v1-minigame-ui.js?v=frontend-v32-25';
+import { PRACTICAL_TUTORIAL_ENABLED, createTutorialPanel, createTutorialGuide, showTutorialAchievement } from './harborlight-v1-tutorial-ui.js?v=frontend-v32-25';
+import * as Archipelago from './harborlight-v1-archipelago.js?v=frontend-v32-25';
+import { GAME_VERSION } from './harborlight-version.js?v=frontend-v32-25';
+import { createCharityPanel, createCharityPreviewAdapter, charityPortIlluminated } from './harborlight-v1-charity.js?v=frontend-v32-25';
+import { createCommunityClient, createLocalCommunityClient } from './harborlight-v1-community-client.js?v=frontend-v32-25';
+import { createCommunityPanel } from './harborlight-v1-community-ui.js?v=frontend-v32-25';
+import { APPROVED_TOUR_IDS, getTourCopy, uiCopy as approvedCopy } from './harborlight-v1-approved-copy.js?v=frontend-v32-25';
+import { createLearningFeedback, captureLearningFeedback, showTutorialExitReminder } from './harborlight-v1-learning-feedback.js?v=frontend-v32-25';
+import * as Theatre from './harborlight-v1-theatre.js?v=frontend-v32-25';
+import * as Adventures from './harborlight-v1-adventures.js?v=frontend-v32-25';
+import { createTheatrePanel } from './harborlight-v1-theatre-ui.js?v=frontend-v32-25';
+import { renderTheatreMapBuilding } from './harborlight-v1-theatre-art.js?v=frontend-v32-25';
+import { createAdventuresPanel, renderAdventureEffects } from './harborlight-v1-adventures-ui.js?v=frontend-v32-25';
+import { warsawDayKey } from './harborlight-v1-calendar.js?v=frontend-v32-25';
+import { notificationPresentation } from './harborlight-v1-notification-copy.js?v=frontend-v32-25';
+import { captureInterruption, applyInterruption } from './harborlight-v1-interruption.js?v=frontend-v32-25';
+import { createStartupReplayClient, startupReplayGap, startupReplayIdentityKey, STARTUP_REPLAY_MIN_GAP_MS, STARTUP_REPLAY_RESIDUAL_MS } from './harborlight-v1-startup-replay.js?v=frontend-v32-25';
 
 I18n.registerTranslations(Theatre.THEATRE_TRANSLATIONS || {});
 I18n.registerTranslations(Adventures.ADVENTURE_TRANSLATIONS || {});
@@ -1021,7 +1021,7 @@ layer.append(leisureDock);
 function setDockCategory(id, { recordVisit = true } = {}) {
   if (!dockCategories.some(([category]) => category === id)) return;
   activeDockCategory = id;
-  if (PRACTICAL_TUTORIAL_ENABLED && tutorialReady && recordVisit) { act(state, { type: 'tutorialVisit', subject: id }); save(); }
+  if (PRACTICAL_TUTORIAL_ENABLED && practicalGuidanceRequested && tutorialReady && recordVisit) { act(state, { type: 'tutorialVisit', subject: id }); save(); }
   resourceDock.hidden = id !== 'resources';
   leisureDock.hidden = !['decorations', 'paths'].includes(id);
   const group = BUILDING_DOCK_GROUPS[id];
@@ -1540,7 +1540,7 @@ function openPanel(kind, id) {
   }
   else if (!restoringPanel && panel && panel.kind !== 'puzzle' && (panel.kind !== kind || panel.id !== id)) panelHistory.push({ ...panel, scroll: dialog.scrollTop || 0, bodyScroll: dialog.querySelector('.dialog-body')?.scrollTop || 0 });
   panel = { kind, id };
-  if (PRACTICAL_TUTORIAL_ENABLED && !['tutorial', 'puzzle', 'expeditions', 'building-locked'].includes(kind)) {
+  if (PRACTICAL_TUTORIAL_ENABLED && practicalGuidanceRequested && !['tutorial', 'puzzle', 'expeditions', 'building-locked'].includes(kind)) {
     act(state, { type: 'tutorialVisit', subject: ['building', 'building-details'].includes(kind) ? id : kind === 'menu' ? 'home' : kind });
     save();
   }
@@ -4373,7 +4373,8 @@ function beginWorldExperience() {
   tutorialReady = true;
   mountKingdomAdvisor();
   if (state.learning?.tour?.active && !expeditionSession()) { void replayIslandTour(false); return; }
-  if (PRACTICAL_TUTORIAL_ENABLED && state.learning?.practical?.reviewActive && !expeditionSession()) { openPanel('tutorial'); return; }
+  // Keep the saved review cursor, but resume it only through Help. Old review
+  // flags must not open a lesson over the island or the Kingdom Advisor at login.
 }
 const sessionStartedAt = devCloud.lastSessionActivityAt || Date.now();
 let foregroundAnchor = Date.now();
@@ -4429,15 +4430,16 @@ function refreshPlayerOffers() {
   // conversation the player is already reading.
   if (advisorGuidance?.active || document.querySelector('dialog[open], [data-advisor-conversation]:not([hidden])')) return true;
   if (State.onboardingStatus(state).pending || onboardingFlow?.active || replayTour?.active || expeditionSession() || tutorialCelebration || taskCelebration?.open || taskAcceptanceDialog?.open || confirmationDialog?.open || dialog.open || document.querySelector('.island-flow-dialog[open]')) return false;
-  if (PRACTICAL_TUTORIAL_ENABLED && Progression.tutorialPendingRewards(state).length) return false;
+  const practicalCourseActive = PRACTICAL_TUTORIAL_ENABLED && practicalGuidanceRequested && !state.tutorial?.autoOpenDisabled;
+  if (practicalCourseActive && Progression.tutorialPendingRewards(state).length) return false;
   const intro = Missions.missionStoryIntro?.(state);
-  if ((!PRACTICAL_TUTORIAL_ENABLED || Progression.tutorialStatus(state).finished) && intro?.available) {
+  if ((!practicalCourseActive || Progression.tutorialStatus(state).finished) && intro?.available) {
     const result = act(state, { type: 'missionIntroSeen', chapterId: intro.chapterId });
     if (!result.ok) return true;
     save();
     const popup = createFlowDialog('lighthouse-story-intro', language() === 'pl' ? intro.titlePl : intro.title,
       el('div', {}, el('p', { 'data-i18n-ignore': '' }, language() === 'pl' ? intro.descriptionPl : intro.description),
-        note(PRACTICAL_TUTORIAL_ENABLED ? uiCopy('You have finished the practical guide. The island is yours to develop. Your next adventure has eight stages that will help you improve the island and restore the Lighthouse. Review a stage before accepting it: its timer starts only when you accept.', 'Samouczek ukończony! Teraz przejmujesz kontrolę nad wyspą i możesz ją dowolnie rozwijać. Przed Tobą przygoda złożona z ośmiu etapów, które pomogą rozwinąć osadę i Latarnię. Najpierw poznasz wymagania — czas zadania ruszy dopiero po jego przyjęciu.') : uiCopy('Your next adventure has eight stages that will help you develop the island and restore the Lighthouse. Review the requirements before accepting a stage: its timer starts only when you accept.', 'Przed Tobą przygoda złożona z ośmiu etapów, które pomogą rozwinąć osadę i Latarnię. Poznaj wymagania przed przyjęciem etapu — czas zadania ruszy dopiero po jego przyjęciu.'))));
+        note(Progression.tutorialStatus(state).finished ? uiCopy('You have finished the practical guide. The island is yours to develop. Your next adventure has eight stages that will help you improve the island and restore the Lighthouse. Review a stage before accepting it: its timer starts only when you accept.', 'Samouczek ukończony! Teraz przejmujesz kontrolę nad wyspą i możesz ją dowolnie rozwijać. Przed Tobą przygoda złożona z ośmiu etapów, które pomogą rozwinąć osadę i Latarnię. Najpierw poznasz wymagania — czas zadania ruszy dopiero po jego przyjęciu.') : uiCopy('Your next adventure has eight stages that will help you develop the island and restore the Lighthouse. Review the requirements before accepting a stage: its timer starts only when you accept.', 'Przed Tobą przygoda złożona z ośmiu etapów, które pomogą rozwinąć osadę i Latarnię. Poznaj wymagania przed przyjęciem etapu — czas zadania ruszy dopiero po jego przyjęciu.'))));
     const close = () => { popup.close(); popup.remove(); };
     popup.querySelector('.flow-body').append(el('div', { class: 'flow-actions' },
       button(uiCopy('Open your first mission', 'Otwórz pierwszą misję'), () => { close(); openPanel('tasks'); }, { 'data-story-task': '' }),
