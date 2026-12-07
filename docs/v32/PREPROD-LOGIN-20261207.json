@@ -1,0 +1,86 @@
+{
+  "status": "ADMIN1_RESET_VERIFIED_BACKGROUND_REPLAY_RUNNING",
+  "date": "2026-12-07",
+  "source": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
+  "application_changed": false,
+  "deployment_performed": false,
+  "existing_quality_hold_preserved": true,
+  "user_authorization": "zresetuj dla admin1 daj od początku, i w tle licz pozostałe",
+  "admin1": {
+    "reset_at_utc": "2026-12-07T09:37:45.228Z",
+    "uid": "dev-admin1",
+    "generation": 2,
+    "old_revision": 647,
+    "reset_revision": 648,
+    "townhall": 1,
+    "population": 18,
+    "onboarding": "intro",
+    "account_entitlements_preserved": true,
+    "login_and_password_unchanged": true,
+    "native_ready_observed_s": 5.01,
+    "native_page_errors": [],
+    "background_replay_exempt_after_reset": true,
+    "later_readback": {
+      "uid": "dev-admin1",
+      "generation": 2,
+      "revision": 649,
+      "sha256": "962753f20da983c097887ee19f2af1adb4f37ca37596fd72d290cdf7fac021f3",
+      "townhall": 1,
+      "population": 18,
+      "onboarding": "name",
+      "islandStartedAt": null,
+      "worldStartedAt": null
+    }
+  },
+  "admin2_admin3": {
+    "reset_performed": false,
+    "unchanged_after_admin1_reset": true,
+    "background_status": "RUNNING_FULL_ABSENCE",
+    "clock_admin3_unchanged": true,
+    "jobs": [
+      {
+        "uid": "dev-admin2",
+        "status_at_observation": "REPLAY_FULL_ABSENCE",
+        "started_at_utc": "2026-12-07T09:44:46.368Z",
+        "absence_hours": 238.98081833333333,
+        "source_hash": "eabd2d6f39703624f6eeba5e511bda0a97a283f909dbfff3eff35208808a9698",
+        "private_job_dir": "/workspace/work/preprod-login-20261207/background-jobs/admin2-user-request-20261207",
+        "started_proof_sha256": "f5055e7416d45e42ccb94889cadb0f962c64fe23fecc0155514269096223eae0"
+      },
+      {
+        "uid": "dev-admin3",
+        "status_at_observation": "REPLAY_FULL_ABSENCE",
+        "started_at_utc": "2026-12-07T09:44:46.446Z",
+        "absence_hours": 380.2915311111111,
+        "source_hash": "eabd2d6f39703624f6eeba5e511bda0a97a283f909dbfff3eff35208808a9698",
+        "private_job_dir": "/workspace/work/preprod-login-20261207/background-jobs/admin3-user-request-20261207",
+        "started_proof_sha256": "1a4c25e585d669782c9a27c2e44a8c0b81e00b1826842d29f5d325ae3800438f"
+      }
+    ]
+  },
+  "diagnostic_limits": {
+    "long_absence_performance_fixed": false,
+    "old_30s_failure_relabelled": false,
+    "admin1_pre_reset_ready_s": 562.371,
+    "admin2_readonly_ready_s": 336.813,
+    "cpu_contended_diagnostics": true
+  },
+  "evidence": [
+    {
+      "private_path": "/workspace/work/preprod-login-20261207/initial-account-metadata.json",
+      "sha256": "3c7935e7fcaa8c30d4508a4ddade5e30a000c8fee44fe0aad1f36eea9c029172"
+    },
+    {
+      "private_path": "/workspace/work/preprod-login-20261207/admin1-reset-receipt.json",
+      "sha256": "61fb6a3fe4103d4d93d5d11030f14f7ad04b378c28def20a273967d022a6a4d5"
+    },
+    {
+      "private_path": "/workspace/work/preprod-login-20261207/live-login-admin1-after-reset.json",
+      "sha256": "cd5d1a38a870e9f7fc7550961560d5964226307368b3ba54c75e3ba2edd8831c"
+    },
+    {
+      "private_path": "/workspace/work/preprod-login-20261207/after-admin1-reset-scope.json",
+      "sha256": "f0bd508ecca3e6c92800735cfbcf5d71080b8bb96ae44cf6d32b60644aaaa81c"
+    }
+  ]
+}
