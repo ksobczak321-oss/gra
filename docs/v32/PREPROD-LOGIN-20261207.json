@@ -1,5 +1,5 @@
 {
-  "status": "ADMIN1_RESET_VERIFIED_BACKGROUND_REPLAY_RUNNING",
+  "status": "ADMIN1_RESET_VERIFIED_ADMIN2_ADMIN3_BACKGROUND_ADVANCEMENT_VERIFIED",
   "date": "2026-12-07",
   "source": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
   "application_changed": false,
@@ -35,7 +35,7 @@
   "admin2_admin3": {
     "reset_performed": false,
     "unchanged_after_admin1_reset": true,
-    "background_status": "RUNNING_FULL_ABSENCE",
+    "background_status": "COMPLETED_AND_INDEPENDENTLY_VERIFIED",
     "clock_admin3_unchanged": true,
     "jobs": [
       {
@@ -56,7 +56,53 @@
         "private_job_dir": "/workspace/work/preprod-login-20261207/background-jobs/admin3-user-request-20261207",
         "started_proof_sha256": "1a4c25e585d669782c9a27c2e44a8c0b81e00b1826842d29f5d325ae3800438f"
       }
-    ]
+    ],
+    "completion": {
+      "verified_at_utc": "2026-12-07T10:39:42.636Z",
+      "proof_sha256": "ec5f4ddfa300fd62931e91e3d3cc15eeac3ad6530615e9194e2221177f7000b9",
+      "accounts": [
+        {
+          "account": "admin2",
+          "uid": "dev-admin2",
+          "status": "BACKGROUND_ADVANCEMENT_EXACTLY_VERIFIED",
+          "receiptPath": "/workspace/work/preprod-login-20261207/background-jobs/admin2-user-request-20261207/readonly-continuation-20261207T103939701Z.json",
+          "receiptSha256": "c7d40c4489a41116b0155362e92e61ed4cc747d64bc3deb1d10df59647472e6b",
+          "exactPayloadMatch": true,
+          "exactVersionMatch": true,
+          "actualVersion": {
+            "revision": 765,
+            "updateTime": "2026-12-07T09:48:33.833Z"
+          },
+          "actualPayloadSha256": "ee6a107f34567cb9eaffcceebef9ae64084af734c48c645c3e38afb556d250db",
+          "originsPreserved": true,
+          "generationPreserved": true,
+          "clockUnchanged": null,
+          "originalHelperStatusPreserved": true
+        },
+        {
+          "account": "admin3",
+          "uid": "dev-admin3",
+          "status": "BACKGROUND_ADVANCEMENT_EXACTLY_VERIFIED",
+          "receiptPath": "/workspace/work/preprod-login-20261207/background-jobs/admin3-user-request-20261207/readonly-continuation-20261207T103939701Z.json",
+          "receiptSha256": "92999bb8dc67756214065bf7e77bc6c7a034e4cb2c25d6351bc7e714cff98bca",
+          "exactPayloadMatch": true,
+          "exactVersionMatch": true,
+          "actualVersion": {
+            "revision": 598,
+            "updateTime": "2026-12-07T10:24:52.155Z"
+          },
+          "actualPayloadSha256": "7042b5f541ac507cd095310103481685358a0cedafb7f443ade7269bbb230345",
+          "originsPreserved": true,
+          "generationPreserved": true,
+          "clockUnchanged": true,
+          "originalHelperStatusPreserved": true
+        }
+      ],
+      "normalization_difference": "Backend charity-ledger removes charityReward:null. Original helper readback mismatch results remain preserved; separate read-only continuation confirms exact canonical server result.",
+      "additional_verification_writes": 0,
+      "write_retries": 0,
+      "admin3_clock_unchanged": true
+    }
   },
   "diagnostic_limits": {
     "long_absence_performance_fixed": false,

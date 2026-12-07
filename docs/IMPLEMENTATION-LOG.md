@@ -2,7 +2,7 @@
 
 ## PRE-PROD — operacja na kontach, 7 grudnia 2026
 
-Na jawne zlecenie użytkownika zrestartowano wyłącznie admin1: CAS 647→648, Ratusz 1, 18 osób, wprowadzenie od początku; login, hasło i uprawnienia konta zachowane. Rzeczywiste logowanie do nowej wyspy osiągnęło gotowość po około 5 s, bez błędów JS. Admin2 i admin3 pozostały identyczne bajtowo po resecie; ich pełne rozliczenie w tle uruchomiono 7 grudnia o 10:44:46 czasu Warszawy (wynik zapisu PENDING). Aplikacja/PUB 62d5 pozostaje bez zmian, bez nowego wdrożenia lub zamknięcia dotychczasowego QUALITY HOLD. [Szczegóły](v32/PREPROD-LOGIN-20261207.md) · [Dowody](v32/PREPROD-LOGIN-20261207.json).
+Na jawne zlecenie użytkownika zrestartowano wyłącznie admin1: CAS 647→648, Ratusz 1, 18 osób, wprowadzenie od początku; login, hasło i uprawnienia konta zachowane. Rzeczywiste logowanie do nowej wyspy osiągnęło gotowość po około 5 s, bez błędów JS. Admin2 i admin3 pozostały identyczne bajtowo po resecie; ich pełne rozliczenie zapisano po jednym CAS (admin2 764→765, admin3 597→598) i niezależnie potwierdzono 7 grudnia o 11:39:42 czasu Warszawy. Zachowano początki, generacje i zegar admin3 1×/rewizja12; pierwotne błędne kontrole porównania bajtów i osobny poprawny odczyt pozostają rozdzielone w dowodach. Aplikacja/PUB 62d5 pozostaje bez zmian, bez nowego wdrożenia lub zamknięcia dotychczasowego QUALITY HOLD. [Szczegóły](v32/PREPROD-LOGIN-20261207.md) · [Dowody](v32/PREPROD-LOGIN-20261207.json).
 
 ## DEV i PRE-PROD 0.15.4.1 / cache25 — opublikowane; PRE-PROD QUALITY HOLD
 

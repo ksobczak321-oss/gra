@@ -1,5 +1,10 @@
 # PRE-PROD — wejście do gry i reset admin1, 7 grudnia 2026
 
+Rozliczenie admin2 i admin3 **zakończono, zapisano i niezależnie potwierdzono odczytem** 7 grudnia o 11:39:42 czasu Warszawy. Jedyny CAS admin2: 764→765; admin3: 597→598. Oba pełne wyniki zachowały UID, generacje i początki wysp; zegar admin3 nadal 1× / rewizja 12. Konto admin1 nie było objęte tymi zapisami.
+
+Pierwotne kontrolery oznaczyły readback jako wymagający przeglądu po poprawnym PUT200. Wzorzec bajtów pomijał serwerowe usunięcie pola `charityReward:null`; po uwzględnieniu dokładnie tej istniejącej normalizacji świeże GET potwierdziły identyczność całych payloadów i rewizji obu kont. Nie ponawiano żadnego PUT. Oryginalne wyniki błędnych kontroli pozostają zachowane; odrębne kontynuacyjne potwierdzenie ma SHA-256 `ec5f4ddfa300fd62931e91e3d3cc15eeac3ad6530615e9194e2221177f7000b9`. Poniższe PENDING opisuje wcześniejszy etap operacji.
+
+
 Użytkownik zgłosił błąd „Nie udało się wczytać gry” po rozliczaniu nieobecności na wszystkich kontach, a następnie zlecił: „zresetuj dla admin1 daj od początku, i w tle licz pozostałe”.
 
 Authentication i API wszystkich trzech kont przeszły odczytową kontrolę. Pełne próby logowania przez rzeczywisty formularz osiągnęły gotową grę bez błędów JS: admin1 po 562,371 s, admin2 po 336,813 s. To diagnostyka przy współdzielonym CPU, bez zapisów wysp; nie jest odbiorem wydajności ani odtworzeniem zgłaszanego komunikatu błędu. Wielodniowa nieobecność nadal powoduje długi start.
