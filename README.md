@@ -1,5 +1,7 @@
 # HARBORLIGHT
 
+**[Trzy Excele do połączenia offline: tutorial, 20 podpowiedzi doradcy, misje Latarni](docs/arkusze/offline-20261207/README.md)** — źródłowe teksty, cele działań i wspólny indeks ID.
+
 **[Pobierz aktualny Excel „Zasady 15”](https://raw.githubusercontent.com/ksobczak321-oss/gra/main/docs/arkusze/HARBORLIGHT15-zasady.xlsx)** — plik XLSX gry 0.15.4.1; [opis i zapasowy link](docs/arkusze/README.md).
 
 ## DEV i PRE-PROD 0.15.4.1 / cache25 — opublikowane; PRE-PROD QUALITY HOLD

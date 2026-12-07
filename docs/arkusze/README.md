@@ -1,5 +1,7 @@
 # Arkusz zasad HARBORLIGHT
 
+**[Materiały do pracy offline — 3 osobne Excele](offline-20261207/README.md):** tutorial i Samouczek, 20 sytuacji Doradcy Królestwa, pełna kampania misji Latarni. Wspólny indeks ID i żółte kolumny do łączenia oraz redakcji.
+
 ## Pobierz aktualny Excel „Zasady 15”
 
 **[Pobierz HARBORLIGHT15-zasady.xlsx](https://raw.githubusercontent.com/ksobczak321-oss/gra/main/docs/arkusze/HARBORLIGHT15-zasady.xlsx)** — bezpośrednio plik XLSX, bez podglądu GitHuba. Alternatywny [link z podglądu DEV](https://ksobczak321-oss.github.io/gra/docs/arkusze/HARBORLIGHT15-zasady.xlsx).

@@ -1,0 +1,187 @@
+{
+  "status": "PASS",
+  "application_changed": false,
+  "master15_changed": false,
+  "accounts_accessed": false,
+  "date": "2026-12-07",
+  "source_publication": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
+  "input_sha256": {
+    "tutorial": "d8eac03a6d27b2d54d88cd5330ffa0cbbb32812c99e4aef1d525c310dda293ea",
+    "advisor": "e65f1e879101d0a4ac4f2d91f2824fd6a9ef99a4abedc55173b71458f2bc25ed",
+    "lighthouse": "476eafbbe7a7eed28adf747e7f2b9058a76dc4094b6c8bde5d0167ba5b5aa149"
+  },
+  "global_index_count": 1067,
+  "counts": {
+    "tour": 28,
+    "lessons": 25,
+    "advisor_hints": 20,
+    "advisor_cards": 52,
+    "advisor_actions": 103,
+    "lighthouse_chapters": 19,
+    "lighthouse_steps": 152,
+    "lighthouse_actions": 589,
+    "support_steps": 64,
+    "postcampaign_template": 8,
+    "puzzle_instructions": 24,
+    "story_variants": 95,
+    "story_rooms": 535
+  },
+  "files": [
+    {
+      "file": "HARBORLIGHT_01_Tutorial.xlsx",
+      "bytes": 112925,
+      "sha256": "de7b664987898ef920ccec413f62143ef45ebc34f33d6ebca1ff3eb039162bb1",
+      "sheets": [
+        {
+          "name": "Jak pracować",
+          "rows": 9
+        },
+        {
+          "name": "Tutorial — 28 kroków",
+          "rows": 28
+        },
+        {
+          "name": "Samouczek — 25 lekcji",
+          "rows": 25
+        },
+        {
+          "name": "Podkroki działań",
+          "rows": 12
+        },
+        {
+          "name": "Wprowadzenie",
+          "rows": 2
+        },
+        {
+          "name": "Warianty tekstów",
+          "rows": 4
+        },
+        {
+          "name": "Informacje pod i",
+          "rows": 8
+        },
+        {
+          "name": "Teksty wspólne",
+          "rows": 9
+        },
+        {
+          "name": "Wspólny indeks ID",
+          "rows": 1067
+        },
+        {
+          "name": "Uwagi do spójności",
+          "rows": 12
+        },
+        {
+          "name": "Źródła i zakres",
+          "rows": 9
+        }
+      ],
+      "readback": "ALL_EXPORTED_CELLS_IDENTICAL",
+      "macros": false
+    },
+    {
+      "file": "HARBORLIGHT_02_Doradca_20.xlsx",
+      "bytes": 103079,
+      "sha256": "e584adfbea6bfb8b82b77e3af885c979436028b682d1feec620acfb0a5f106aa",
+      "sheets": [
+        {
+          "name": "Jak pracować",
+          "rows": 9
+        },
+        {
+          "name": "20 podpowiedzi",
+          "rows": 20
+        },
+        {
+          "name": "Karty zadań",
+          "rows": 52
+        },
+        {
+          "name": "Działania doradcy",
+          "rows": 103
+        },
+        {
+          "name": "Wspólny indeks ID",
+          "rows": 1067
+        },
+        {
+          "name": "Uwagi do spójności",
+          "rows": 4
+        },
+        {
+          "name": "Źródła i zakres",
+          "rows": 12
+        }
+      ],
+      "readback": "ALL_EXPORTED_CELLS_IDENTICAL",
+      "macros": false
+    },
+    {
+      "file": "HARBORLIGHT_03_Misje_Latarni.xlsx",
+      "bytes": 250411,
+      "sha256": "2c58e43c2889c91bc12860bb5882e25509e601217aefaad5c2c057892368338c",
+      "sheets": [
+        {
+          "name": "Jak pracować",
+          "rows": 9
+        },
+        {
+          "name": "152 etapy misji",
+          "rows": 152
+        },
+        {
+          "name": "Działania misji",
+          "rows": 589
+        },
+        {
+          "name": "19 rozdziałów",
+          "rows": 19
+        },
+        {
+          "name": "Plany pomocy",
+          "rows": 64
+        },
+        {
+          "name": "Zagadki — instrukcje",
+          "rows": 24
+        },
+        {
+          "name": "Opowieści",
+          "rows": 19
+        },
+        {
+          "name": "Kolejność pomieszczeń",
+          "rows": 535
+        },
+        {
+          "name": "Po kampanii i stare misje",
+          "rows": 8
+        },
+        {
+          "name": "Teksty interfejsu",
+          "rows": 9
+        },
+        {
+          "name": "Wspólny indeks ID",
+          "rows": 1067
+        },
+        {
+          "name": "Uwagi do spójności",
+          "rows": 14
+        },
+        {
+          "name": "Źródła i zakres",
+          "rows": 10
+        }
+      ],
+      "readback": "ALL_EXPORTED_CELLS_IDENTICAL",
+      "macros": false
+    }
+  ],
+  "archive": {
+    "file": "HARBORLIGHT_3_Excele_do_polaczenia.zip",
+    "bytes": 439480,
+    "sha256": "d37fe6497b474d9f31be59dd88f78a2c88a7a4f428cb73fa090c0bb5837b63dd"
+  }
+}
