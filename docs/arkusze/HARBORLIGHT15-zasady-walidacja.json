@@ -4,9 +4,9 @@
   "game_version": "0.15.4.1",
   "ruleset": 32,
   "file": "docs/arkusze/HARBORLIGHT15-zasady.xlsx",
-  "sha256": "f1bffcd8552cf927233d1a0ac6f12459244167dc500e35f5c41113f94dbc18fd",
-  "bytes": 8617437,
-  "source_git_commit": "bfd74dfdd2f19a931a427f3d720221e3763b785a",
+  "sha256": "3dd8e2338fe1b55b079beb4a27f0c571cd87f36773938f94745a4ebcf75b1e6f",
+  "bytes": 8617665,
+  "source_git_commit": "90c66f6f99ef6c1c19e898b0b65293c869c8d501",
   "accepted_application_source": "37061c43139f32dfba61e4d837b133ed9d2d7da8",
   "accepted_publication_source": "c4f752142c0421aad1dc0490a2f5139c277e6ee5",
   "accepted_reference_scope": "Historical shared DEV/PRE-PROD0.15.0.2; current tables and fingerprints use source_git_commit, not these historical reference fields.",
@@ -79,7 +79,7 @@
     "Kalkulator v15",
     "Kontrola źródeł v15"
   ],
-  "rows_current": 69213,
+  "rows_current": 69216,
   "new_cached_formulas": 12,
   "formula_samples_against_code": 160,
   "source_hashes": {
@@ -186,7 +186,7 @@
     "harborlight-v1-onboarding-ui.js": "f6e2d4bb054316949b239247e2fbab585e9ad33c6dda1aa08b67a279e4eb53a5",
     "harborlight-v1-original-puzzles-ui.js": "55b9f5e793cf71d732dd612cba427ce8b89a6cc62d21e6a0cfa4b1942752740b",
     "harborlight-v1-original-puzzles.js": "ddeff42e74781c54ca18e3880d91b5be226f04099dfef874e6d9132d71d4cbb9",
-    "harborlight-v1-play.js": "e4dc18f59c43b453f841181fee9b6e3976f0966684290e4dada4bc58413278e8",
+    "harborlight-v1-play.js": "d344260ea4f15ac59691bccc28bc36137c621c9a4e3f1120273def4b77c34255",
     "harborlight-v1-profile.js": "28eac30f2f1b800474ea7aa4f4524d64efe72796e575e88b1b6c68811aa36fc2",
     "harborlight-v1-progression.js": "d5a9b372092ccad1f05af383777491d7956bfb97a881bedb9604470d64a79b6e",
     "harborlight-v1-provisions.js": "a99c690a7253e040a99a1513e0fe0e5e3cff0c5f72b28b61a51e07725247985d",
@@ -228,9 +228,9 @@
   },
   "builder_sha256": "3df762939b9054b977f2a5b094da434231caca32d0361e9866511e3bd6c8b1af",
   "export_payload_hashes": {
-    "facts": "d4a713c6f3927fd0ff88bf1eddb19ea83cea881c7baa442a76248f4820342c62",
-    "texts": "1513c5103c8c2ed6fc39d494d5d6cfddd8629300a79bc5997d0d8d9d14a172d9",
-    "scenarios": "7df21a407b6b29949d019c34b40168f34c6ddc6208830fa8df0f15fc94798047"
+    "facts": "4aac465bfc22c121572ea6532a201e7c47cc14889dfaad85a965f1791dbc2f75",
+    "texts": "14484bc47f2e9f926284c4242e671bda6b03baf3ddcda5ea478fd5a6245e0701",
+    "scenarios": "dd1a0d902a69ef9224ba76aefdb839e4a06643bcceb43afd8a5a1f5e4cfe4e31"
   },
   "tables": [
     {
@@ -584,19 +584,19 @@
     {
       "id": "source_functions",
       "sheet": "Funkcje — indeks v15",
-      "rows": 7831,
+      "rows": 7832,
       "hidden": true
     },
     {
       "id": "source_constants",
       "sheet": "Stałe — indeks v15",
-      "rows": 10766,
+      "rows": 10767,
       "hidden": true
     },
     {
       "id": "source_conditions",
       "sheet": "Warunki — indeks v15",
-      "rows": 21800,
+      "rows": 21801,
       "hidden": true
     },
     {
@@ -620,7 +620,7 @@
   ],
   "scope": "Aktualny kod, pełne katalogi, warunki i źródła; wyniki symulacji tylko według jawnych horyzontów i strategii.",
   "simulation_snapshot": "docs/design/WORKBOOK-V32-SIMULATION.json",
-  "simulation_sha256": "f26ddf61fea2385f4effbd310167e24ae04df19e7deedcc5549437c387bc66e6",
+  "simulation_sha256": "893815634cc712a6faf45d6b5f040ed7f943f2dc3952527c87afeb422de9bedd",
   "facts_checks": {
     "passed": true,
     "physicalRecipeExamples": 20,
@@ -676,10 +676,10 @@
     "conditionalTextCandidates": 12185,
     "staticHtmlTexts": 388,
     "applicationFiles": 136,
-    "astNodes": 515998,
-    "functions": 7831,
-    "constants": 10748,
-    "conditionBranches": 21800,
+    "astNodes": 515999,
+    "functions": 7832,
+    "constants": 10749,
+    "conditionBranches": 21801,
     "sourceChunks": 236
   },
   "game_or_cloud_changes": false,

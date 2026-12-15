@@ -94,7 +94,7 @@ Każda pozycja biblioteki ma własny adres. Wariant wybierzesz w adresie lub w p
 
 Identyfikator gry: adventure-treasure-map.
 
-Źródło katalogu: bfd74dfdd2f19a931a427f3d720221e3763b785a.
+Źródło katalogu: 90c66f6f99ef6c1c19e898b0b65293c869c8d501.
 
 Stan opisu: 22 listopada 2026. Opis dotyczy modeli gry wskazanych poniżej.
 

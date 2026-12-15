@@ -1,0 +1,215 @@
+{
+  "app_source": "90c66f6f99ef6c1c19e898b0b65293c869c8d501",
+  "app_sha256": "d344260ea4f15ac59691bccc28bc36137c621c9a4e3f1120273def4b77c34255",
+  "tested_package_app_sha256": "d344260ea4f15ac59691bccc28bc36137c621c9a4e3f1120273def4b77c34255",
+  "tested_app_bytes_match_frozen_app": true,
+  "isolated_ui": {
+    "passed": 13,
+    "cases": [
+      {
+        "case": "normal click beneath heart dismisses and performs original action",
+        "pass": true,
+        "box": {
+          "x": 480,
+          "y": 194.078125,
+          "width": 480,
+          "height": 511.84375
+        }
+      },
+      {
+        "case": "normal click beneath title dismisses and performs original action",
+        "pass": true,
+        "box": {
+          "x": 480,
+          "y": 194.078125,
+          "width": 480,
+          "height": 511.84375
+        }
+      },
+      {
+        "case": "normal click beneath mobile title dismisses and performs original action",
+        "pass": true,
+        "box": {
+          "x": 16,
+          "y": 194.6796875,
+          "width": 358,
+          "height": 454.640625
+        }
+      },
+      {
+        "case": "hidden notice survives modal pointer actions, then appears and closes with Escape",
+        "pass": true
+      },
+      {
+        "case": "five-minute timeout begins after readiness, despite ten-minute queue",
+        "pass": true
+      },
+      {
+        "case": "absolute expiry closes a visible message",
+        "pass": true
+      },
+      {
+        "case": "admin1 excluded",
+        "pass": true
+      },
+      {
+        "case": "admin3 excluded",
+        "pass": true
+      },
+      {
+        "case": "anonymous excluded",
+        "pass": true
+      },
+      {
+        "case": "production excluded",
+        "pass": true
+      },
+      {
+        "case": "local excluded",
+        "pass": true
+      },
+      {
+        "case": "disabled preview excluded",
+        "pass": true
+      },
+      {
+        "case": "expired login excluded",
+        "pass": true
+      }
+    ],
+    "storage_network_model_calls": "blocked by throwing getters in probe"
+  },
+  "node_tests": {
+    "passed": 5,
+    "test_file": "tests/harborlight-admin2-temporary-heart.test.mjs"
+  },
+  "actual_control_regression": {
+    "source": "uncommitted transparent candidate package",
+    "package_manifest_commit": "0000000000000000000000000000000000000000",
+    "play_sha256": "d344260ea4f15ac59691bccc28bc36137c621c9a4e3f1120273def4b77c34255",
+    "fixture": "isolated Firebase REST admin2; no real authentication or world writes",
+    "cases": [
+      {
+        "viewport": [
+          1366,
+          768
+        ],
+        "selector": "#hit-category-economy",
+        "heart_initially_visible": true,
+        "ordinary_click": true,
+        "forced_click": false,
+        "prior_dismissal": false,
+        "economy_selected": true,
+        "greeting_removed_by_same_click": true,
+        "pointerdown_default_prevented": false,
+        "passive_capture_listener_added": [
+          {
+            "id": 1,
+            "capture": true,
+            "passive": true
+          }
+        ],
+        "same_listener_removed_on_close": [
+          {
+            "id": 1,
+            "capture": true
+          }
+        ],
+        "remaining_heart_pointer_listeners": 0,
+        "elapsed_click_s": 0.161,
+        "status": "PASS"
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "selector": "[data-mobile-category=\"economy\"]",
+        "heart_initially_visible": true,
+        "ordinary_click": true,
+        "forced_click": false,
+        "prior_dismissal": false,
+        "economy_selected": true,
+        "greeting_removed_by_same_click": true,
+        "pointerdown_default_prevented": false,
+        "passive_capture_listener_added": [
+          {
+            "id": 1,
+            "capture": true,
+            "passive": true
+          }
+        ],
+        "same_listener_removed_on_close": [
+          {
+            "id": 1,
+            "capture": true
+          }
+        ],
+        "remaining_heart_pointer_listeners": 0,
+        "elapsed_click_s": 0.158,
+        "status": "PASS"
+      },
+      {
+        "viewport": [
+          360,
+          800
+        ],
+        "selector": "[data-mobile-category=\"economy\"]",
+        "heart_initially_visible": true,
+        "ordinary_click": true,
+        "forced_click": false,
+        "prior_dismissal": false,
+        "economy_selected": true,
+        "greeting_removed_by_same_click": true,
+        "pointerdown_default_prevented": false,
+        "passive_capture_listener_added": [
+          {
+            "id": 1,
+            "capture": true,
+            "passive": true
+          }
+        ],
+        "same_listener_removed_on_close": [
+          {
+            "id": 1,
+            "capture": true
+          }
+        ],
+        "remaining_heart_pointer_listeners": 0,
+        "elapsed_click_s": 0.097,
+        "status": "PASS"
+      }
+    ],
+    "status": "PASS",
+    "real_auth_operations": 0,
+    "live_world_writes": 0,
+    "source_edits": 0,
+    "git_mutations": 0
+  },
+  "exact_packaged_tutorial": {
+    "test_file": "tests/harborlight-tutorial-v22-smoke.py",
+    "exit_code": 0,
+    "result_lines": [
+      "PASS22 actual early House action disappears without reward; Farm and Warehouse retain normal rewards, visible numbering and cloud reload history",
+      "PASS22 six real reward tiles form a readable3×2 grid on desktop and360px mobile without horizontal overflow"
+    ]
+  },
+  "private_package_metadata_sha": "0000000000000000000000000000000000000000",
+  "real_auth_or_world_writes": 0,
+  "gcp_dispatches": 0,
+  "scope": "Local isolated UI, ordinary controls and privately packaged tutorial; not evidence of live publication or native live Auth.",
+  "original_report_sha256": "ab2732d65252bb08f16ef6ffc1d6fabea281d061bafc52d8701678032c140656",
+  "withdrawn_candidate_regression": {
+    "source_commit": "1244655a19f2fcd308d8102b350264a286a9dec4",
+    "viewport": [
+      1366,
+      768
+    ],
+    "target": "#hit-category-economy",
+    "normal_pointer_click": true,
+    "forced_click": false,
+    "normal_click_blocked": true,
+    "same_click_after_dismiss": "PASS",
+    "original_report_sha256": "d282552cb96dd72c38690eef8545625c9b8e16892a59abfc3530698914f9dc1a"
+  }
+}

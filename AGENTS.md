@@ -1,8 +1,8 @@
 # Zasady pracy nad HARBORLIGHT
 
-## Tymczasowe serce admin2 — poprawiona interakcja, publikacja PENDING
+## Tymczasowe serce admin2 — przezroczyste dla kliknięć, publikacja PENDING
 
-Poprawione źródło `bfd74dfdd2f19a931a427f3d720221e3763b785a`: serce i „kocham Cię Kasiu” tylko na PRE-PROD admin2, z zamykaniem i terminem wygaśnięcia. Pierwszy CI49595809647/PUB89 miał FAILURE: serce przechwytywało kliknięcie Magazynu w pełnym samouczku; nie uruchomiono GCP. Po korekcie normalne kliknięcia pod grafiką/tytułem, zamykanie, 5Node/11UI i dokładny poprzednio nieudany test pakietowy desktop/mobile PASS. Nowe kanoniczne artefakty i audyt zachowania PASS. Nowy CI/PRE-PROD PENDING; dotychczasowy QUALITY HOLD zachowany. [Zakres i dowody](docs/v32/ADMIN2-TEMPORARY-HEART.md).
+Końcowe źródło `90c66f6f99ef6c1c19e898b0b65293c869c8d501`: serce i „kocham Cię Kasiu” tylko na PRE-PROD admin2. Pierwsze kliknięcie przepuszcza akcję gry i chowa komunikat; Escape, limit 5 min i termin wygaśnięcia pozostają. Lokalnie: 5 testów Node, 13 przypadków UI, 3 rzeczywiste widoki Gospodarki i dokładny samouczek desktop/mobile PASS; 119 artefaktów kanonicznych i świeży audyt zachowania PASS. Pierwszy CI 49595809647 / PUB 89 miał FAILURE przez przechwytywanie kliknięcia; drugi CI 49603612786 / PUB 124 anulowano po dodatkowej regresji przycisku nad Gospodarką. GCP dla nich nie uruchomiono. Nowy CI/PRE-PROD PENDING; dotychczasowy QUALITY HOLD zachowany. [Zakres i dowody](docs/v32/ADMIN2-TEMPORARY-HEART.md).
 
 ## PRE-PROD — operacja na kontach, 7 grudnia 2026
 

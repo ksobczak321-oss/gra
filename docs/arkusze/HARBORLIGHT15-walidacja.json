@@ -1,10 +1,10 @@
 {
   "file": "docs/arkusze/HARBORLIGHT15-redakcja-6-zakladek.xlsx",
-  "sha256": "8d2a2b48bcd834d8729451360c6fd15d2e8cf0ba81da541036d759c983af7df3",
+  "sha256": "133d1389b9cbb4b714180fd27c876d56b9ab3bd6a64759e0aabf8ba9859db534",
   "version": "DEV 0.15.4.1 / v32 — redakcja sześciu zakładek",
   "base_git_commit": "485f46664c35643813c37506a1561cecf84986de",
-  "source_git_commit": "bfd74dfdd2f19a931a427f3d720221e3763b785a",
-  "source_fingerprint": "219108b8b24c06f82e3043166b8db81ade66a003a7240fed4c5108a26b06af29",
+  "source_git_commit": "90c66f6f99ef6c1c19e898b0b65293c869c8d501",
+  "source_fingerprint": "a7a165f75d65763874686ae10560cc9310b643c0c42da2eb2c62b12b2d876a20",
   "source_sha256": {
     "backend/island-name.mjs": "d84d85d93a922017a4d160ae98adcced18a7b455cc4e44e0606fc36695c2efb1",
     "backend/league-rules.mjs": "b8b81f16e12fc9b981e3b310efd049460e83dbef31ae58b533d3f1b8ebbe592c",
@@ -97,7 +97,7 @@
     "harborlight-v1-original-puzzles.css": "1b70d02877b2b76c5d78cade807279efd929a39b8248a5ac287d90297886cf2d",
     "harborlight-v1-original-puzzles.js": "ddeff42e74781c54ca18e3880d91b5be226f04099dfef874e6d9132d71d4cbb9",
     "harborlight-v1-play.css": "a07e878618ee0c004715a547b11cc60190fd6fadc9a73f60eee69fbf550a2445",
-    "harborlight-v1-play.js": "e4dc18f59c43b453f841181fee9b6e3976f0966684290e4dada4bc58413278e8",
+    "harborlight-v1-play.js": "d344260ea4f15ac59691bccc28bc36137c621c9a4e3f1120273def4b77c34255",
     "harborlight-v1-profile.js": "28eac30f2f1b800474ea7aa4f4524d64efe72796e575e88b1b6c68811aa36fc2",
     "harborlight-v1-progression.js": "d5a9b372092ccad1f05af383777491d7956bfb97a881bedb9604470d64a79b6e",
     "harborlight-v1-provisions.js": "a99c690a7253e040a99a1513e0fe0e5e3cff0c5f72b28b61a51e07725247985d",

@@ -6,7 +6,7 @@
 
 **[Pobierz HARBORLIGHT15-zasady.xlsx](https://raw.githubusercontent.com/ksobczak321-oss/gra/main/docs/arkusze/HARBORLIGHT15-zasady.xlsx)** — bezpośrednio plik XLSX, bez podglądu GitHuba. Alternatywny [link z podglądu DEV](https://ksobczak321-oss.github.io/gra/docs/arkusze/HARBORLIGHT15-zasady.xlsx).
 
-Bieżący plik opisuje grę **0.15.4.1**, ma **164 zakładki (64 bieżące)** i 8 617 437 bajtów. Źródło: `bfd74dfdd2f19a931a427f3d720221e3763b785a`; [raport walidacji](HARBORLIGHT15-zasady-walidacja.json). Po odświeżeniu proweniencji tymczasowego komunikatu admin2 skoroszyt ma świeżą walidację; bieżący SHA-256 `f1bffcd8552cf927233d1a0ac6f12459244167dc500e35f5c41113f94dbc18fd`.
+Bieżący plik opisuje grę **0.15.4.1**, ma **164 zakładki (64 bieżące)** i 8 617 665 bajtów. Źródło: `90c66f6f99ef6c1c19e898b0b65293c869c8d501`; [raport walidacji](HARBORLIGHT15-zasady-walidacja.json). Po odświeżeniu proweniencji tymczasowego komunikatu admin2 skoroszyt ma świeżą walidację; bieżący SHA-256 `3dd8e2338fe1b55b079beb4a27f0c571cd87f36773938f94745a4ebcf75b1e6f`.
 
 Adres `/docs/arkusze/HARBORLIGHT15-zasady.xlsx` w hostingu PRE-PROD zwraca 404; do pobrania służą powyższe linki. Starsze opisy i liczby poniżej dokumentują historyczne generacje. Ta korekta adresów nie zmienia skoroszytu ani gry.
 
