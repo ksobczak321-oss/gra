@@ -4187,12 +4187,10 @@ function mountAdmin2TemporaryHeart({ cloud = devCloud, account = devAccount, roo
   title.id = 'admin2-temporary-heart-title';
   title.textContent = 'kocham Cię Kasiu';
   Object.assign(title.style, { fontSize: 'clamp(1.7rem, 5vw, 2.7rem)', lineHeight: '1.2', margin: '16px 0 24px' });
-  const dismiss = root.createElement('button');
-  dismiss.type = 'button';
-  dismiss.textContent = 'Zamknij';
-  Object.assign(dismiss.style, { minHeight: '44px', padding: '12px 28px', border: '0', borderRadius: '999px',
-    background: '#be123c', color: '#fff', fontSize: '1rem', fontWeight: '700', cursor: 'pointer', pointerEvents: 'auto' });
-  popup.append(heart, title, dismiss);
+  const hint = root.createElement('p');
+  hint.textContent = 'Kliknij w grę lub naciśnij Esc, aby zamknąć';
+  Object.assign(hint.style, { margin: '0', fontSize: '1rem', lineHeight: '1.5' });
+  popup.append(heart, title, hint);
   let closed = false, visibleTimer = null;
   const close = () => {
     if (closed) return;
@@ -4200,6 +4198,7 @@ function mountAdmin2TemporaryHeart({ cloud = devCloud, account = devAccount, roo
     observer.disconnect();
     cancel(expiryTimer);
     if (visibleTimer !== null) cancel(visibleTimer);
+    root.removeEventListener('pointerdown', onPointerdown, true);
     root.removeEventListener('keydown', onKeydown, true);
     root.defaultView.removeEventListener('pagehide', close);
     popup.remove();
@@ -4208,6 +4207,7 @@ function mountAdmin2TemporaryHeart({ cloud = devCloud, account = devAccount, roo
     if (event.key !== 'Escape' || popup.hidden) return;
     event.preventDefault(); event.stopPropagation(); close();
   };
+  const onPointerdown = () => { if (!popup.hidden) close(); };
   const refresh = () => {
     if (closed) return;
     if (!temporaryAdmin2HeartEligible({ cloud, account, now: now() })) { close(); return; }
@@ -4217,7 +4217,7 @@ function mountAdmin2TemporaryHeart({ cloud = devCloud, account = devAccount, roo
   };
   const observer = new root.defaultView.MutationObserver(refresh);
   const expiryTimer = schedule(close, ADMIN2_TEMPORARY_HEART_EXPIRES_AT - now());
-  dismiss.addEventListener('click', close);
+  root.addEventListener('pointerdown', onPointerdown, { capture: true, passive: true });
   root.addEventListener('keydown', onKeydown, true);
   root.defaultView.addEventListener('pagehide', close, { once: true });
   root.body.append(popup);
