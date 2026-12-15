@@ -1,0 +1,43 @@
+{
+  "status": "SOURCE_READY_NOT_DEPLOYED",
+  "application_source": "9762c9b2b5950481676fc6499f509a073ad75309",
+  "base_publication": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
+  "application_version": "0.15.4.1",
+  "cache": "frontend-v32-25",
+  "target_uid": "dev-admin2",
+  "target_environment": "preprod",
+  "message": "kocham Cię Kasiu",
+  "maximum_display_ms": 300000,
+  "absolute_expiry_utc": "2026-12-16T16:44:02Z",
+  "clock_basis": "Real UTC clock, independent from the island simulation clock.",
+  "world_or_clock_writes": false,
+  "auth_or_password_changes": false,
+  "storage_writes": false,
+  "tests": {
+    "node_focused_pass": 5,
+    "isolated_native_ui_cases_pass": 11,
+    "existing_pages_origin_cases_pass": 6
+  },
+  "artifact_refresh": {
+    "status": "PASS",
+    "canonical_files": 119,
+    "game_facts_rows_unchanged": 7181,
+    "editorial_rows_unchanged": 413,
+    "historical_sheets_unchanged": 100,
+    "historical_zip_parts_unchanged": 220,
+    "historical_comments_unchanged": 48,
+    "historical_cached_formulas_unchanged": 4982,
+    "new_simulation_run": false,
+    "cached_simulation_scope": "Same model source hashes and exporter. Reused canonical 24/24/72h results unchanged; meta.sourceCommit rebound with a separate provenance audit.",
+    "master_sha256": "387f576212d89a2144e2a45d27b562c40ce666536b4c0af4312076e0b21635a9",
+    "private_audit_sha256": "da5a943bf667d5d8cec64f9a16c9a02bfc37b2fc82b21e4e8b9038ebd6399153"
+  },
+  "ci": {
+    "status": "NOT_STARTED"
+  },
+  "preprod": {
+    "status": "NOT_STARTED",
+    "existing_quality_hold_preserved": true
+  },
+  "production_or_dns_actions": false
+}

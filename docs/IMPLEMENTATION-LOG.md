@@ -1,5 +1,9 @@
 # Dziennik implementacji
 
+## Tymczasowe serce admin2 — kod przygotowany, publikacja PENDING
+
+Źródło `9762c9b2b5950481676fc6499f509a073ad75309`: duże serce i „kocham Cię Kasiu” tylko na uwierzytelnionym PRE-PROD admin2, z zamykaniem i terminem wygaśnięcia. Lokalnie 5 Node / 11 izolowanych UI / 6 istniejących Pages PASS; artefakty kanoniczne odświeżone z zachowaniem reguł i zaakceptowanych tekstów. Własny CI i nowa publikacja jeszcze niepotwierdzone. Dotychczasowy QUALITY HOLD zachowany. [Zakres i dowody](v32/ADMIN2-TEMPORARY-HEART.md).
+
 ## PRE-PROD — operacja na kontach, 7 grudnia 2026
 
 Na jawne zlecenie użytkownika zrestartowano wyłącznie admin1: CAS 647→648, Ratusz 1, 18 osób, wprowadzenie od początku; login, hasło i uprawnienia konta zachowane. Rzeczywiste logowanie do nowej wyspy osiągnęło gotowość po około 5 s, bez błędów JS. Admin2 i admin3 pozostały identyczne bajtowo po resecie; ich pełne rozliczenie zapisano po jednym CAS (admin2 764→765, admin3 597→598) i niezależnie potwierdzono 7 grudnia o 11:39:42 czasu Warszawy. Zachowano początki, generacje i zegar admin3 1×/rewizja12; pierwotne błędne kontrole porównania bajtów i osobny poprawny odczyt pozostają rozdzielone w dowodach. Aplikacja/PUB 62d5 pozostaje bez zmian, bez nowego wdrożenia lub zamknięcia dotychczasowego QUALITY HOLD. [Szczegóły](v32/PREPROD-LOGIN-20261207.md) · [Dowody](v32/PREPROD-LOGIN-20261207.json).

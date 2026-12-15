@@ -3,7 +3,7 @@
     "schema": 1,
     "version": "0.15.4.1",
     "ruleset": 32,
-    "sourceCommit": "3c7011d278019bb6c04a06469057dfdbedce7a7a",
+    "sourceCommit": "9762c9b2b5950481676fc6499f509a073ad75309",
     "sourceHashes": {
       "backend/island-name.mjs": "d84d85d93a922017a4d160ae98adcced18a7b455cc4e44e0606fc36695c2efb1",
       "harborlight-v1-activities.js": "4af2ebb1da96d5f4954eead0c2134b4827cf7cf24cc72c3391252516ad96dd3c",
