@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "commit": "52f5535723e6ec02c2e49a5366686ae3b54b74ea",
+  "files": [
+    {
+      "url": "https://raw.githubusercontent.com/ksobczak321-oss/gra/52f5535723e6ec02c2e49a5366686ae3b54b74ea/docs/arkusze/sciezka-1-20/HARBORLIGHT_Sciezka_rozwoju_1_20.xlsx",
+      "http": 200,
+      "normal_tls": true,
+      "mime": "application/octet-stream",
+      "bytes": 6743152,
+      "sha256": "8c5b73017007d5671ffbe4d91fcacb5e6d27d966cfdc93a38b5c86b4e62a6404",
+      "original_bytes_match": true,
+      "zip_integrity": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ksobczak321-oss/gra/52f5535723e6ec02c2e49a5366686ae3b54b74ea/docs/arkusze/sciezka-1-20/HARBORLIGHT_Sciezka_rozwoju_1_20.zip",
+      "http": 200,
+      "normal_tls": true,
+      "mime": "application/zip",
+      "bytes": 5752015,
+      "sha256": "70f70c69e91b90e5919bbe745798f7487f3d04decb0ca1a643236a6a6fdde4e3",
+      "original_bytes_match": true,
+      "zip_integrity": "PASS"
+    }
+  ]
+}

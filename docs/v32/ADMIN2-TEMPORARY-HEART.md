@@ -1,5 +1,13 @@
 # Tymczasowe serce dla admin2
 
+**PRE-PROD opublikowany; konkretna funkcja admin2 PASS; pełny odbiór QUALITY HOLD.** Aktualny Hosting serwuje PUB `a258bdaa1d1976dc792c06c2ace6332af276bc31`. Rzeczywiste logowanie admin2 przez formularz potwierdziło duże serce, dokładny napis, zamknięcie Escape, brak błędów JS i identyczny zapis wyspy przed/po. Pierwszą gotowość odczytano po 125,310 s przy odpytywaniu co 5 s; nie jest to zaliczenie standardowej bramki wydajności. Wszystkie trzy zapisy wysp, UID/generacje/początki i zegar admin3 zachowano.
+
+[CI 49608202229](https://github.com/ksobczak321-oss/gra/actions/runs/49608202229) **SUCCESS 35 min 44 s**: 2021 Node, 173 Python, 84 programy Chromium. [Pages 49608202000](https://github.com/ksobczak321-oss/gra/actions/runs/49608202000) **SUCCESS 37 s**; publiczne bajty aplikacji zgodne, normalny TLS. Niezmienny DEV tag `dev-0.15.4.1-admin2-heart-20261215` wskazuje PUB a258.
+
+[Standardowy GCP 49615795774 / próba1](https://github.com/ksobczak321-oss/gra/actions/runs/49615795774/attempts/1) **FAILURE 8 min 27 s**: po prawidłowej publikacji i minigrach pierwszy profil nie osiągnął gotowości przed niezmienionym limitem 30 s. Osobny admin3 i końcowa izolacja kont zostały pominięte. Nie powstały udane artefakty frontend/receipt ani zaakceptowany tag PRE-PROD. Oryginalny diagnostyczny ZIP 820 B pobrano i sprawdzono względem pełnego SHA-256 GitHuba; log potwierdza timeout. Nie podniesiono progu i nie zapisano przeliczonego świata przez QA.
+
+[Odrębne dowody hostingu, natywnego UI i zachowania danych](ADMIN2-TEMPORARY-HEART-LIVE.json). [Excel symulacji rozwoju 1–20](../arkusze/sciezka-1-20/README.md) jest osobnym artefaktem offline, z identycznym powtórzeniem silnika i bez operacji na kontach.
+
 Na zlecenie użytkownika przygotowano duże czerwone serce i dokładny napis „kocham Cię Kasiu”, wyłącznie dla uwierzytelnionego UID `dev-admin2` na PRE-PROD `harborlight-dev`. Inne konta, lokalny/publiczny podgląd i PROD nie otrzymują komunikatu. Nie zmieniono zasad, kont, haseł, zapisów świata ani zegara.
 
 Nakładka pojawia się po gotowości gry i ustępuje istniejącym oknom. Cała grafika przepuszcza kliknięcia do gry. Pierwsze zwykłe kliknięcie chowa serce i normalnie wykonuje wybraną akcję; pasywny listener nie zatrzymuje zdarzenia. Escape także zamyka komunikat. Nakładka znika po pięciu minutach od pierwszego pokazania lub po technicznym terminie `2026-12-16T16:44:02Z`, według rzeczywistego zegara UTC. Przed tym terminem ponowne wejście może pokazać komunikat ponownie; nie zapisuje się flagi w przeglądarce ani w świecie. Kliknięcia w istniejącym oknie nie usuwają ukrytego komunikatu oczekującego.
@@ -10,6 +18,6 @@ Końcowy wariant usuwa powierzchnię przycisku i zamyka komunikat pasywnie. Loka
 
 Standardowo odświeżono master i sześć kart redakcyjnych oraz proweniencję katalogów i instrukcji minigier. Świeże walidacje i audyt zachowania PASS: 413 zaakceptowanych wierszy, 100 archiwalnych kart, 48 komentarzy i 4982 wyniki formuł zachowano. Master: 8 617 665 bajtów, SHA-256 `3dd8e2338fe1b55b079beb4a27f0c571cd87f36773938f94745a4ebcf75b1e6f`, 164 karty / 64 bieżące / 69 216 wierszy. Model i wszystkie 7181 wierszy gospodarki pozostają identyczne. Wykorzystano dotychczasowe kanoniczne symulacje 24/24/72 h po potwierdzeniu identycznych 43 źródeł modelu i eksportera; nie jest to nowe wykonanie tych kanonicznych symulacji.
 
-Nowy CI i standardowa publikacja PRE-PROD są PENDING. Istniejący QUALITY HOLD wydania cache25 oraz jego nieudany standardowy test uruchomienia pozostają oddzielnymi, zachowanymi faktami. Nie zmieniono limitów wydajności i nie zapisuje się przeliczonych światów dla poprawienia wyników QA. PROD/DNS bez działań.
+Aktualny CI i Pages mają SUCCESS; Hosting a258 i konkretna funkcja admin2 są potwierdzone. Standardowy GCP ma FAILURE/QUALITY HOLD ze względu na czas uruchamiania. Zachowano wcześniejszy nieudany odbiór cache25 jako historię; nowy wynik również nie jest pełną akceptacją. PROD/DNS bez działań.
 
 [Metadane i wyniki](ADMIN2-TEMPORARY-HEART.json).

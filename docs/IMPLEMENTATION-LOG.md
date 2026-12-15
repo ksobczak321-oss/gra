@@ -6,9 +6,11 @@ Opublikowano osobny skoroszyt offline w `docs/arkusze/sciezka-1-20/`: 14 kart, 2
 
 Odczyt 783 544 komórek i niezależny audyt 21/21 PASS. Pełne powtórzenie bez prywatnego obserwatora dało identyczne 51 332 737 bajtów modelu; SHA-256 `8f3c1cbc4c87fda30abd5599327a7e5433e681c69c93faa6b10ed22b9ff0c0b6`. XLSX: 6 743 152 bajty, SHA-256 `8c5b73017007d5671ffbe4d91fcacb5e6d27d966cfdc93a38b5c86b4e62a6404`. Zawarto założenia, kary i ochrony, bilanse, dokładne czasy oraz pola do łączenia SAM/LAT. To publikacja dokumentów; logika aplikacji, konta i zegary nie są zmieniane przez ten skoroszyt. [Pobranie i dowody](arkusze/sciezka-1-20/README.md).
 
-## Tymczasowe serce admin2 — przezroczyste dla kliknięć, publikacja PENDING
+## Tymczasowe serce admin2 — opublikowane; natywny UI PASS, PRE-PROD QUALITY HOLD
 
-Końcowe źródło `90c66f6f99ef6c1c19e898b0b65293c869c8d501`: serce i „kocham Cię Kasiu” tylko na PRE-PROD admin2. Pierwsze kliknięcie przepuszcza akcję gry i chowa komunikat; Escape, limit 5 min i termin wygaśnięcia pozostają. Lokalnie: 5 testów Node, 13 przypadków UI, 3 rzeczywiste widoki Gospodarki i dokładny samouczek desktop/mobile PASS; 119 artefaktów kanonicznych i świeży audyt zachowania PASS. Pierwszy CI 49595809647 / PUB 89 miał FAILURE przez przechwytywanie kliknięcia; drugi CI 49603612786 / PUB 124 anulowano po dodatkowej regresji przycisku nad Gospodarką. GCP dla nich nie uruchomiono. Nowy CI/PRE-PROD PENDING; dotychczasowy QUALITY HOLD zachowany. [Zakres i dowody](v32/ADMIN2-TEMPORARY-HEART.md).
+Aplikacja `90c66f6f99ef6c1c19e898b0b65293c869c8d501`, opublikowany PUB `a258bdaa1d1976dc792c06c2ace6332af276bc31`: serce i „kocham Cię Kasiu” tylko na PRE-PROD admin2. Pierwszy klik przechodzi do gry i chowa komunikat; Escape i automatyczne terminy pozostają. Własny CI 49608202229 SUCCESS 35 min 44 s (2021 Node/173 Python/84 Chromium), Pages49608202000 SUCCESS 37 s. DEV tag `dev-0.15.4.1-admin2-heart-20261215` jest zdalnie potwierdzony na a258.
+
+Standardowy GCP 49615795774 / próba 1 ma FAILURE/QUALITY HOLD: opublikował Hosting/API i zaliczył minigry, lecz pierwszy profil nie przeszedł limitu 30 s; osobny admin3, końcowa izolacja i udane frontend/receipt zostały pominięte. Nie utworzono zaakceptowanego tagu PRE-PROD. Odrębne rzeczywiste logowanie admin2 potwierdziło widoczny komunikat/Escape po ok. 2 min, normalny TLS i brak błędów. Wszystkie trzy zapisy wysp, UID/generacje/początki i zegar admin3 zachowano; QA niczego nie resetował ani nie zapisywał. Oryginalny ZIP diagnostyczny 820 B ma niezależnie zgodny SHA-256. Pierwszy CI 49595809647 FAILURE i wycofany CI 49603612786 CANCELLED pozostają odrębną historią. [Zakres i komplet dowodów](v32/ADMIN2-TEMPORARY-HEART.md).
 
 ## PRE-PROD — operacja na kontach, 7 grudnia 2026
 

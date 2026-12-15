@@ -1,0 +1,197 @@
+{
+  "scope": "Actual hosted authenticated admin2 UI and read-only account preservation; independent from standard full-release acceptance.",
+  "application_source": "90c66f6f99ef6c1c19e898b0b65293c869c8d501",
+  "publication": "a258bdaa1d1976dc792c06c2ace6332af276bc31",
+  "native": {
+    "status": "PASS",
+    "account": "dev-admin2",
+    "uid": "dev-admin2",
+    "normal_tls": true,
+    "first_ready_observation_elapsed_s": 125.31,
+    "poll_interval_s": 5,
+    "heart": {
+      "visible": true,
+      "title": "kocham Cię Kasiu",
+      "svg": 1,
+      "nonmodal": "false",
+      "width": 480,
+      "height": 511.84375
+    },
+    "dismissal_method": "Escape",
+    "dismissed": true,
+    "actual_source_play_matches": [
+      true
+    ],
+    "world_unchanged": true,
+    "trust_unchanged": true,
+    "javascript_errors": [],
+    "allowed_gameplay_writes": 0,
+    "fixture_or_clock_injection": false,
+    "safe_information_closers": []
+  },
+  "account_preservation": {
+    "status": "PASS",
+    "source": "a258bdaa1d1976dc792c06c2ace6332af276bc31",
+    "utc_read_at": "2026-12-15T18:41:03.795757+00:00",
+    "gameplay_or_clock_writes": 0,
+    "raw_saves_saved": false,
+    "accounts": [
+      {
+        "uid": "dev-admin1",
+        "generation": 2,
+        "revision": 789,
+        "unchanged_fields": {
+          "uid": true,
+          "generation": true,
+          "revision": true,
+          "update_time": true,
+          "payload_sha256": true,
+          "payload_bytes": true,
+          "last_simulated_at": true,
+          "world_started_at": true,
+          "island_started_at": true,
+          "population": true,
+          "townhall": true
+        }
+      },
+      {
+        "uid": "dev-admin2",
+        "generation": 2,
+        "revision": 765,
+        "unchanged_fields": {
+          "uid": true,
+          "generation": true,
+          "revision": true,
+          "update_time": true,
+          "payload_sha256": true,
+          "payload_bytes": true,
+          "last_simulated_at": true,
+          "world_started_at": true,
+          "island_started_at": true,
+          "population": true,
+          "townhall": true
+        }
+      },
+      {
+        "uid": "dev-admin3",
+        "generation": 2,
+        "revision": 598,
+        "unchanged_fields": {
+          "uid": true,
+          "generation": true,
+          "revision": true,
+          "update_time": true,
+          "payload_sha256": true,
+          "payload_bytes": true,
+          "last_simulated_at": true,
+          "world_started_at": true,
+          "island_started_at": true,
+          "population": true,
+          "townhall": true
+        },
+        "unchanged_clock": {
+          "generation": true,
+          "rate": true,
+          "clockRevision": true
+        }
+      }
+    ]
+  },
+  "private_evidence_hashes": {
+    "actual-hosted-admin2-heart.json": "812fd1ada67a16eca3507f7d6af0ec863a35ed8856cc89517c4d6e52b90d528d",
+    "accounts-after.json": "0e3c42f7816ea2a31d556ca6d5bdb78ad4dca868b94f584c9cb37587594c04a9",
+    "physical-a258.json": "420260c06543fc333bd6c541f02449340a5153eb2be99378929ce116b19503e8",
+    "ci-pages-a258-success-summary.json": "ef8e3c9df063252c38a1032aefc4064289d4fecc4f16833a5753fabbe2f361a5",
+    "gcp-49615795774-final-summary.json": "c9069603a26f74b891e461d73f941dfbb130c861b4df0d66d59d25c213f3c35f"
+  },
+  "ci": {
+    "id": 49608202229,
+    "url": "https://github.com/ksobczak321-oss/gra/actions/runs/49608202229",
+    "conclusion": "success",
+    "created_at": "2026-12-15T17:54:18Z",
+    "job_started_at": "2026-12-15T17:54:21Z",
+    "job_completed_at": "2026-12-15T18:30:02Z",
+    "overall_elapsed_seconds": 2144,
+    "job_elapsed_seconds": 2141,
+    "node_tests": {
+      "frontend": 1836,
+      "backend": 178,
+      "boardgame": 7,
+      "total": 2021
+    },
+    "python_tests": 173,
+    "browser_suite_tuple_counts": [
+      36,
+      3,
+      26,
+      17
+    ],
+    "browser_programs": 84,
+    "step_results": {
+      "success": 36,
+      "failure": 0,
+      "cancelled": 0,
+      "skipped": 2
+    }
+  },
+  "pages": {
+    "id": 49608202000,
+    "url": "https://github.com/ksobczak321-oss/gra/actions/runs/49608202000",
+    "conclusion": "success",
+    "created_at": "2026-12-15T17:54:18Z",
+    "job_started_at": "2026-12-15T17:54:25Z",
+    "job_completed_at": "2026-12-15T17:54:55Z",
+    "overall_elapsed_seconds": 37,
+    "job_elapsed_seconds": 30
+  },
+  "dev_tag": {
+    "name": "dev-0.15.4.1-admin2-heart-20261215",
+    "object": "0126a2d70ea584bb84b80b028c74249a11e7d977",
+    "target": "a258bdaa1d1976dc792c06c2ace6332af276bc31",
+    "remotely_verified": true
+  },
+  "standard_gcp": {
+    "run": 49615795774,
+    "attempt": 1,
+    "conclusion": "FAILURE",
+    "quality_hold": true,
+    "overall_seconds": 507,
+    "deploy_seconds": 487,
+    "failure": {
+      "step": "Test the actual hosted game in Chromium",
+      "file": "tests/harborlight-hosted-v18-smoke.py",
+      "line": 377,
+      "condition": "document.getElementById(\"loading\").hidden",
+      "exception": "playwright._impl._errors.TimeoutError",
+      "timeout_ms": 30000,
+      "selection": "first/default existing PRE-PROD account; subsequent explicitly selected admin3 run not reached"
+    },
+    "physical_hosting_published": true,
+    "hosted_minigames_passed": true,
+    "separate_admin3_skipped": true,
+    "final_account_isolation_skipped": true,
+    "successful_frontend_and_receipt_artifacts_created": false,
+    "accepted_preprod_tag_created": false,
+    "workflow_url": "https://github.com/ksobczak321-oss/gra/actions/runs/49615795774",
+    "gate_conclusion": "success",
+    "created_at": "2026-12-15T18:30:54Z",
+    "completed_at": "2026-12-15T18:39:21Z",
+    "step_counts": {
+      "success": 26,
+      "failure": 1,
+      "skipped": 6
+    },
+    "diagnostic_artifact": {
+      "id": 16915458564,
+      "name": "hosted-browserfailure-49615795774-1",
+      "bytes": 820,
+      "sha256": "c80dd28cf5bfc1def9501de24c291c1a478a0c5a17c90475d307197253780fff",
+      "original_bytes_retrieved_verified": true,
+      "original_log_bytes": 1882
+    },
+    "workflow_built_archive_sha256": "4d1f86ca67d1c4db69c54a9f3837814fc8573c60536fc968c3646adf2fc883a1",
+    "workflow_built_manifest_sha256": "13b08c4fd7cdd94bb22edb6a9daa4e9c1835d09b81b0980e030f031965d601b6",
+    "workflow_deployed_image": "europe-central2-docker.pkg.dev/harborlight-dev/harborlight/api@sha256:527164883e7d3a18cf7f4493dc95e9813094a36a090eab7028cc3c910b81698c",
+    "image_digest_provenance": "Successful workflow resolve/push and deploy log; independent registry read not performed."
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "status": "FINAL_TRANSPARENT_SOURCE_READY_NOT_DEPLOYED",
+  "status": "PUBLISHED_FUNCTIONAL_ADMIN2_PASS_QUALITY_HOLD",
   "application_source": "90c66f6f99ef6c1c19e898b0b65293c869c8d501",
   "base_publication": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
   "application_version": "0.15.4.1",
@@ -55,12 +55,53 @@
     "master_bytes": 8617665
   },
   "ci": {
-    "status": "AWAITING_NEW_RUN"
+    "id": 49608202229,
+    "url": "https://github.com/ksobczak321-oss/gra/actions/runs/49608202229",
+    "conclusion": "success",
+    "created_at": "2026-12-15T17:54:18Z",
+    "job_started_at": "2026-12-15T17:54:21Z",
+    "job_completed_at": "2026-12-15T18:30:02Z",
+    "overall_elapsed_seconds": 2144,
+    "job_elapsed_seconds": 2141,
+    "node_tests": {
+      "frontend": 1836,
+      "backend": 178,
+      "boardgame": 7,
+      "total": 2021
+    },
+    "python_tests": 173,
+    "browser_suite_tuple_counts": [
+      36,
+      3,
+      26,
+      17
+    ],
+    "browser_programs": 84,
+    "step_results": {
+      "success": 36,
+      "failure": 0,
+      "cancelled": 0,
+      "skipped": 2
+    }
   },
   "preprod": {
-    "status": "NOT_STARTED",
+    "status": "PUBLISHED_QUALITY_HOLD",
+    "currently_hosted_source": "a258bdaa1d1976dc792c06c2ace6332af276bc31",
+    "workflow_run": 49615795774,
+    "attempt": 1,
+    "conclusion": "FAILURE",
     "existing_quality_hold_preserved": true,
-    "currently_hosted_source": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98"
+    "exact_source_gate_pass": true,
+    "exact_hosted_release_pass": true,
+    "hosted_minigames_pass": true,
+    "native_admin2_ui": "PASS separately; first ready observation125.310s at5s polling",
+    "standard_hosted_startup_timeout_ms": 30000,
+    "standard_hosted_startup_pass": false,
+    "separate_admin3_skipped": true,
+    "final_account_isolation_skipped": true,
+    "successful_frontend_and_receipt_created": false,
+    "accepted_preprod_tag_created": false,
+    "original_failure_diagnostic_retrieved_verified": true
   },
   "production_or_dns_actions": false,
   "first_implementation_source": "9762c9b2b5950481676fc6499f509a073ad75309",
@@ -94,5 +135,34 @@
     "pages": "SUCCESS",
     "gcp_dispatch": false,
     "regression": "At1366x768 the remaining close button blocked normal #hit-category-economy click; the same click succeeded after dismissal."
+  },
+  "application_publication": "a258bdaa1d1976dc792c06c2ace6332af276bc31",
+  "pages": {
+    "id": 49608202000,
+    "url": "https://github.com/ksobczak321-oss/gra/actions/runs/49608202000",
+    "conclusion": "success",
+    "created_at": "2026-12-15T17:54:18Z",
+    "job_started_at": "2026-12-15T17:54:25Z",
+    "job_completed_at": "2026-12-15T17:54:55Z",
+    "overall_elapsed_seconds": 37,
+    "job_elapsed_seconds": 30
+  },
+  "dev_tag": {
+    "name": "dev-0.15.4.1-admin2-heart-20261215",
+    "object": "0126a2d70ea584bb84b80b028c74249a11e7d977",
+    "target": "a258bdaa1d1976dc792c06c2ace6332af276bc31",
+    "remotely_verified": true
+  },
+  "native_and_data_evidence": "ADMIN2-TEMPORARY-HEART-LIVE.json",
+  "data_preservation": {
+    "all_three_island_payloads_exact": true,
+    "uid_generations_revisions_origins_exact": true,
+    "admin3_clock_rate_revision_generation_exact": true,
+    "live_gameplay_or_clock_writes": 0
+  },
+  "workbook_deliverable": {
+    "publication": "52f5535723e6ec02c2e49a5366686ae3b54b74ea",
+    "path": "../arkusze/sciezka-1-20/README.md",
+    "scope": "Separate verified offline engine simulation, not live account progress."
   }
 }
