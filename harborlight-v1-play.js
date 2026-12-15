@@ -4174,7 +4174,7 @@ function mountAdmin2TemporaryHeart({ cloud = devCloud, account = devAccount, roo
     zIndex: '2147483000', boxSizing: 'border-box', width: 'min(30rem, calc(100vw - 32px))',
     maxHeight: 'calc(100dvh - 32px)', overflowY: 'auto', padding: 'clamp(20px, 5vw, 36px)',
     border: '2px solid #fda4af', borderRadius: '28px', background: '#fff5f7', color: '#9f1239',
-    textAlign: 'center', boxShadow: '0 20px 70px #88133766' });
+    textAlign: 'center', boxShadow: '0 20px 70px #88133766', pointerEvents: 'none' });
   const heart = root.createElementNS('http://www.w3.org/2000/svg', 'svg');
   heart.setAttribute('viewBox', '0 0 24 24');
   heart.setAttribute('aria-hidden', 'true');
@@ -4191,7 +4191,7 @@ function mountAdmin2TemporaryHeart({ cloud = devCloud, account = devAccount, roo
   dismiss.type = 'button';
   dismiss.textContent = 'Zamknij';
   Object.assign(dismiss.style, { minHeight: '44px', padding: '12px 28px', border: '0', borderRadius: '999px',
-    background: '#be123c', color: '#fff', fontSize: '1rem', fontWeight: '700', cursor: 'pointer' });
+    background: '#be123c', color: '#fff', fontSize: '1rem', fontWeight: '700', cursor: 'pointer', pointerEvents: 'auto' });
   popup.append(heart, title, dismiss);
   let closed = false, visibleTimer = null;
   const close = () => {
