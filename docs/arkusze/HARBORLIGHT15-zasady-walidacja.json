@@ -4,9 +4,9 @@
   "game_version": "0.15.4.1",
   "ruleset": 32,
   "file": "docs/arkusze/HARBORLIGHT15-zasady.xlsx",
-  "sha256": "387f576212d89a2144e2a45d27b562c40ce666536b4c0af4312076e0b21635a9",
-  "bytes": 8617381,
-  "source_git_commit": "9762c9b2b5950481676fc6499f509a073ad75309",
+  "sha256": "f1bffcd8552cf927233d1a0ac6f12459244167dc500e35f5c41113f94dbc18fd",
+  "bytes": 8617437,
+  "source_git_commit": "bfd74dfdd2f19a931a427f3d720221e3763b785a",
   "accepted_application_source": "37061c43139f32dfba61e4d837b133ed9d2d7da8",
   "accepted_publication_source": "c4f752142c0421aad1dc0490a2f5139c277e6ee5",
   "accepted_reference_scope": "Historical shared DEV/PRE-PROD0.15.0.2; current tables and fingerprints use source_git_commit, not these historical reference fields.",
@@ -186,7 +186,7 @@
     "harborlight-v1-onboarding-ui.js": "f6e2d4bb054316949b239247e2fbab585e9ad33c6dda1aa08b67a279e4eb53a5",
     "harborlight-v1-original-puzzles-ui.js": "55b9f5e793cf71d732dd612cba427ce8b89a6cc62d21e6a0cfa4b1942752740b",
     "harborlight-v1-original-puzzles.js": "ddeff42e74781c54ca18e3880d91b5be226f04099dfef874e6d9132d71d4cbb9",
-    "harborlight-v1-play.js": "f758386a624407d0ecb914dabeda4b3a6d4c7b7ec24b63b82a482e830c3d8dd8",
+    "harborlight-v1-play.js": "e4dc18f59c43b453f841181fee9b6e3976f0966684290e4dada4bc58413278e8",
     "harborlight-v1-profile.js": "28eac30f2f1b800474ea7aa4f4524d64efe72796e575e88b1b6c68811aa36fc2",
     "harborlight-v1-progression.js": "d5a9b372092ccad1f05af383777491d7956bfb97a881bedb9604470d64a79b6e",
     "harborlight-v1-provisions.js": "a99c690a7253e040a99a1513e0fe0e5e3cff0c5f72b28b61a51e07725247985d",
@@ -228,9 +228,9 @@
   },
   "builder_sha256": "3df762939b9054b977f2a5b094da434231caca32d0361e9866511e3bd6c8b1af",
   "export_payload_hashes": {
-    "facts": "8b67a3daf9bb9377fa75492fd433ea2b8b207a26851c7f2b51091737466c8200",
-    "texts": "9c92cbd9fbeba155be923836d92a04c628c9d9c6674e6d30f5f70ecad660716c",
-    "scenarios": "41e1a8b994353dec7e46093e2784e06740d0b4ae4c0c3b6c146017f967a7eee8"
+    "facts": "d4a713c6f3927fd0ff88bf1eddb19ea83cea881c7baa442a76248f4820342c62",
+    "texts": "1513c5103c8c2ed6fc39d494d5d6cfddd8629300a79bc5997d0d8d9d14a172d9",
+    "scenarios": "7df21a407b6b29949d019c34b40168f34c6ddc6208830fa8df0f15fc94798047"
   },
   "tables": [
     {
@@ -620,7 +620,7 @@
   ],
   "scope": "Aktualny kod, pełne katalogi, warunki i źródła; wyniki symulacji tylko według jawnych horyzontów i strategii.",
   "simulation_snapshot": "docs/design/WORKBOOK-V32-SIMULATION.json",
-  "simulation_sha256": "8292534cd11cb16afe3d1237b8137189cb7600dee6e684f86316d59f53381391",
+  "simulation_sha256": "f26ddf61fea2385f4effbd310167e24ae04df19e7deedcc5549437c387bc66e6",
   "facts_checks": {
     "passed": true,
     "physicalRecipeExamples": 20,
@@ -676,7 +676,7 @@
     "conditionalTextCandidates": 12185,
     "staticHtmlTexts": 388,
     "applicationFiles": 136,
-    "astNodes": 515992,
+    "astNodes": 515998,
     "functions": 7831,
     "constants": 10748,
     "conditionBranches": 21800,

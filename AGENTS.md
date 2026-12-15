@@ -1,8 +1,8 @@
 # Zasady pracy nad HARBORLIGHT
 
-## Tymczasowe serce admin2 — kod przygotowany, publikacja PENDING
+## Tymczasowe serce admin2 — poprawiona interakcja, publikacja PENDING
 
-Źródło `9762c9b2b5950481676fc6499f509a073ad75309`: duże serce i „kocham Cię Kasiu” tylko na uwierzytelnionym PRE-PROD admin2, z zamykaniem i terminem wygaśnięcia. Lokalnie 5 Node / 11 izolowanych UI / 6 istniejących Pages PASS; artefakty kanoniczne odświeżone z zachowaniem reguł i zaakceptowanych tekstów. Własny CI i nowa publikacja jeszcze niepotwierdzone. Dotychczasowy QUALITY HOLD zachowany. [Zakres i dowody](docs/v32/ADMIN2-TEMPORARY-HEART.md).
+Poprawione źródło `bfd74dfdd2f19a931a427f3d720221e3763b785a`: serce i „kocham Cię Kasiu” tylko na PRE-PROD admin2, z zamykaniem i terminem wygaśnięcia. Pierwszy CI49595809647/PUB89 miał FAILURE: serce przechwytywało kliknięcie Magazynu w pełnym samouczku; nie uruchomiono GCP. Po korekcie normalne kliknięcia pod grafiką/tytułem, zamykanie, 5Node/11UI i dokładny poprzednio nieudany test pakietowy desktop/mobile PASS. Nowe kanoniczne artefakty i audyt zachowania PASS. Nowy CI/PRE-PROD PENDING; dotychczasowy QUALITY HOLD zachowany. [Zakres i dowody](docs/v32/ADMIN2-TEMPORARY-HEART.md).
 
 ## PRE-PROD — operacja na kontach, 7 grudnia 2026
 

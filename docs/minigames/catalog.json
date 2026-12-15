@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "title": "HARBORLIGHT — wszystkie aktywne minigry i przygody",
   "language": "pl",
-  "sourceCommit": "9762c9b2b5950481676fc6499f509a073ad75309",
+  "sourceCommit": "bfd74dfdd2f19a931a427f3d720221e3763b785a",
   "baseUrl": "https://harborlight-dev.web.app/minigames/",
   "counts": {
     "total": 55,

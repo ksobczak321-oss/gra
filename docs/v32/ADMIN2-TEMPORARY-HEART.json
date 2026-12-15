@@ -1,6 +1,6 @@
 {
-  "status": "SOURCE_READY_NOT_DEPLOYED",
-  "application_source": "9762c9b2b5950481676fc6499f509a073ad75309",
+  "status": "CORRECTED_SOURCE_READY_NOT_DEPLOYED",
+  "application_source": "bfd74dfdd2f19a931a427f3d720221e3763b785a",
   "base_publication": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98",
   "application_version": "0.15.4.1",
   "cache": "frontend-v32-25",
@@ -16,7 +16,10 @@
   "tests": {
     "node_focused_pass": 5,
     "isolated_native_ui_cases_pass": 11,
-    "existing_pages_origin_cases_pass": 6
+    "existing_pages_origin_cases_pass": 6,
+    "normal_click_under_svg_and_title": "RED on original source; GREEN on corrected helper",
+    "exact_failed_packaged_tutorial_v22": "PASS desktop early House/Farm/Warehouse/reload and360px reward-grid cases",
+    "private_pointer_regression_sha256": "c942bbd9dd0c4d6d481a1455e687d4d6ca11cc7bd71eb21d9c782bda493c7906"
   },
   "artifact_refresh": {
     "status": "PASS",
@@ -29,15 +32,36 @@
     "historical_cached_formulas_unchanged": 4982,
     "new_simulation_run": false,
     "cached_simulation_scope": "Same model source hashes and exporter. Reused canonical 24/24/72h results unchanged; meta.sourceCommit rebound with a separate provenance audit.",
-    "master_sha256": "387f576212d89a2144e2a45d27b562c40ce666536b4c0af4312076e0b21635a9",
-    "private_audit_sha256": "da5a943bf667d5d8cec64f9a16c9a02bfc37b2fc82b21e4e8b9038ebd6399153"
+    "master_sha256": "f1bffcd8552cf927233d1a0ac6f12459244167dc500e35f5c41113f94dbc18fd",
+    "private_audit_sha256": "2eebc4c461fffedf78ae3bbafe2725425da4104d4a73c0ba30da64e4c42ede15",
+    "master_bytes": 8617437
   },
   "ci": {
-    "status": "NOT_STARTED"
+    "status": "AWAITING_NEW_RUN"
   },
   "preprod": {
     "status": "NOT_STARTED",
-    "existing_quality_hold_preserved": true
+    "existing_quality_hold_preserved": true,
+    "currently_hosted_source": "62d5d0bc239e7c5c92e7c85f0ee2c0367a170c98"
   },
-  "production_or_dns_actions": false
+  "production_or_dns_actions": false,
+  "first_implementation_source": "9762c9b2b5950481676fc6499f509a073ad75309",
+  "interaction": {
+    "decorative_area": "pointer-events:none; normal map and menu clicks pass through",
+    "close_button": "pointer-events:auto; keyboard and Escape retained"
+  },
+  "initial_candidate": {
+    "source": "89a519db6ece7a768c93fb512455535a2a571128",
+    "ci_run": 49595809647,
+    "ci": "FAILURE",
+    "ci_started_at": "2026-12-15T16:56:26Z",
+    "ci_completed_at": "2026-12-15T17:22:20Z",
+    "failure": "Normal #hit-world-warehouse click intercepted by temporary heart h2 in tests/harborlight-tutorial-v22-smoke.py:177",
+    "node_pass": 2021,
+    "python_pass": 173,
+    "completed_step31_browser_programs": 47,
+    "gcp_dispatch": false,
+    "pages_run": 49595809719,
+    "pages": "SUCCESS"
+  }
 }
