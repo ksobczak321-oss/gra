@@ -1,0 +1,52 @@
+{
+  "scope": "Offline artifact publication only; no application, account or game-clock changes.",
+  "application_source_reference": "90c66f6f99ef6c1c19e898b0b65293c869c8d501",
+  "application_publication_reference": "a258bdaa1d1976dc792c06c2ace6332af276bc31",
+  "files": [
+    {
+      "file": "HARBORLIGHT_Sciezka_rozwoju_1_20.README.md",
+      "bytes": 2699,
+      "sha256": "2dd676cad0ec121add2928285d9351816bb0964506c3a19c1e969587f73e772c"
+    },
+    {
+      "file": "HARBORLIGHT_Sciezka_rozwoju_1_20.manifest.json",
+      "bytes": 3111,
+      "sha256": "502e6c649007df4ae81252d5a85e70a57726c2412ef2702b8cfd71522f317781"
+    },
+    {
+      "file": "HARBORLIGHT_Sciezka_rozwoju_1_20.walidacja.json",
+      "bytes": 4202,
+      "sha256": "1d11e8cfab54d1b2837a0551e60f98f0fd185df9a6a46c1ac9a5dc37c509c335"
+    },
+    {
+      "file": "HARBORLIGHT_Sciezka_rozwoju_1_20.xlsx",
+      "bytes": 6743152,
+      "sha256": "8c5b73017007d5671ffbe4d91fcacb5e6d27d966cfdc93a38b5c86b4e62a6404"
+    },
+    {
+      "file": "HARBORLIGHT_Sciezka_rozwoju_1_20.zip",
+      "bytes": 5752015,
+      "sha256": "70f70c69e91b90e5919bbe745798f7487f3d04decb0ca1a643236a6a6fdde4e3"
+    },
+    {
+      "file": "README.md",
+      "bytes": 1059,
+      "sha256": "9c4c856417505ee6fd557df2e3b1630ddcdf9071f71af9b00017b93ee91b2e84"
+    },
+    {
+      "file": "model-proof.json",
+      "bytes": 1342,
+      "sha256": "37a0aebc936bcbe854c867fb7a3134a91903eeed9cdfd6c616a434477b73353f"
+    },
+    {
+      "file": "ui-source-invariant.json",
+      "bytes": 453,
+      "sha256": "6e4af83ef3431e6b145138ad0f5867b7f63efe28b012d7d33079b15cc42198ab"
+    },
+    {
+      "file": "workbook-review.json",
+      "bytes": 2808,
+      "sha256": "b58fb049310841786f6fbdbee87d1ef5785a11b0fccb79c1b26640aa57b07766"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "baseline": "70f6890d007dcf4fad603632eb5c4681b4943c05",
+  "final_app_source": "90c66f6f99ef6c1c19e898b0b65293c869c8d501",
+  "file": "harborlight-v1-play.js",
+  "only_changes": "One marked greeting helper and one mounting call",
+  "other_source_bytes_exact": true,
+  "baseline_sha256": "bb717354ba85cb7216ac3501ca3ecbf70104c784bf02c7a32579e484a9184aef",
+  "stripped_final_sha256": "bb717354ba85cb7216ac3501ca3ecbf70104c784bf02c7a32579e484a9184aef"
+}

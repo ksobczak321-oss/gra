@@ -1,5 +1,7 @@
 # Arkusz zasad HARBORLIGHT
 
+**[Ścieżka rozwoju 1–20 — Excel krok po kroku](sciezka-1-20/README.md):** zweryfikowana symulacja, 25 lekcji, 152 cele, czasy, nagrody, kary i pełny dziennik; pola do pracy offline.
+
 **[Materiały do pracy offline — 3 osobne Excele](offline-20261207/README.md):** tutorial i Samouczek, 20 sytuacji Doradcy Królestwa, pełna kampania misji Latarni. Wspólny indeks ID i żółte kolumny do łączenia oraz redakcji.
 
 ## Pobierz aktualny Excel „Zasady 15”

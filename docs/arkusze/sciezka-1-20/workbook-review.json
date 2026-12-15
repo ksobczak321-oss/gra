@@ -1,0 +1,113 @@
+{
+  "passed": true,
+  "path": "/workspace/output/HARBORLIGHT_Sciezka_rozwoju_1_20.xlsx",
+  "bytes": 6743152,
+  "sha256": "8c5b73017007d5671ffbe4d91fcacb5e6d27d966cfdc93a38b5c86b4e62a6404",
+  "checks": [
+    {
+      "check": "XLSX ZIP integrity",
+      "passed": true,
+      "evidence": ""
+    },
+    {
+      "check": "No external Excel workbook relationships",
+      "passed": true,
+      "evidence": ""
+    },
+    {
+      "check": "Elapsed hours chart uses numeric X and Ratusz Y",
+      "passed": true,
+      "evidence": ""
+    },
+    {
+      "check": "All14 expected sheets",
+      "passed": true,
+      "evidence": "14"
+    },
+    {
+      "check": "Full fresh unobserved companion exactly equals primary serialized model",
+      "passed": true,
+      "evidence": "/workspace/work/health-path/unobserved-v3/equivalence.json"
+    },
+    {
+      "check": "All trace IDs represented once and in source order",
+      "passed": true,
+      "evidence": "11896"
+    },
+    {
+      "check": "Every ledger row fingerprint matches source",
+      "passed": true,
+      "evidence": ""
+    },
+    {
+      "check": "Raw JSON reconstructs source byte-exact",
+      "passed": true,
+      "evidence": ""
+    },
+    {
+      "check": "Main plan groups cover all IDs exactly once",
+      "passed": true,
+      "evidence": ""
+    },
+    {
+      "check": "Single waiting steps display actual elapsed duration",
+      "passed": true,
+      "evidence": "[]"
+    },
+    {
+      "check": "25 lessons completed with stable SAM cross-IDs",
+      "passed": true,
+      "evidence": ""
+    },
+    {
+      "check": "All25 lessons have completion and reward-reference IDs",
+      "passed": true,
+      "evidence": ""
+    },
+    {
+      "check": "All152 mission stages completed with stable LAT IDs",
+      "passed": true,
+      "evidence": ""
+    },
+    {
+      "check": "All152 mission rows link to actual official reward packets",
+      "passed": true,
+      "evidence": ""
+    },
+    {
+      "check": "All20 actual level milestones",
+      "passed": true,
+      "evidence": ""
+    },
+    {
+      "check": "Milestone exact completion times never later than associated state observation",
+      "passed": true,
+      "evidence": ""
+    },
+    {
+      "check": "Free-player, solver-time, non-global-optimum assumptions explicit",
+      "passed": true,
+      "evidence": ""
+    },
+    {
+      "check": "No Excel error cells",
+      "passed": true,
+      "evidence": "[]"
+    },
+    {
+      "check": "No unresolved human-instruction template placeholders",
+      "passed": true,
+      "evidence": "[]"
+    },
+    {
+      "check": "No unsupported dynamic formulas",
+      "passed": true,
+      "evidence": "[]"
+    },
+    {
+      "check": "Final source reports TH20 and full campaign",
+      "passed": true,
+      "evidence": ""
+    }
+  ]
+}

@@ -1,5 +1,11 @@
 # HARBORLIGHT — stan środowisk
 
+## Excel — zweryfikowana symulacja rozwoju 1–20
+
+Opublikowano osobny skoroszyt offline w `docs/arkusze/sciezka-1-20/`: 14 kart, 20 poziomów, 25 lekcji, 152 cele i 11 896 zdarzeń. Ratusz 20 po 15:05:41,220; końcowy zapis po 17:00:43,720 czasu symulacji. Wariant wykorzystuje ciągłą aktywność, legalne ruchy solvera, 189 Konwojów, 21 ratunków i usługi za zarobione monety; nie jest pomiarem ludzkiej gry ani dowodem globalnego optimum.
+
+Odczyt 783 544 komórek i niezależny audyt 21/21 PASS. Pełne powtórzenie bez prywatnego obserwatora dało identyczne 51 332 737 bajtów modelu; SHA-256 `8f3c1cbc4c87fda30abd5599327a7e5433e681c69c93faa6b10ed22b9ff0c0b6`. XLSX: 6 743 152 bajty, SHA-256 `8c5b73017007d5671ffbe4d91fcacb5e6d27d966cfdc93a38b5c86b4e62a6404`. Zawarto założenia, kary i ochrony, bilanse, dokładne czasy oraz pola do łączenia SAM/LAT. To publikacja dokumentów; logika aplikacji, konta i zegary nie są zmieniane przez ten skoroszyt. [Pobranie i dowody](arkusze/sciezka-1-20/README.md).
+
 ## Tymczasowe serce admin2 — przezroczyste dla kliknięć, publikacja PENDING
 
 Końcowe źródło `90c66f6f99ef6c1c19e898b0b65293c869c8d501`: serce i „kocham Cię Kasiu” tylko na PRE-PROD admin2. Pierwsze kliknięcie przepuszcza akcję gry i chowa komunikat; Escape, limit 5 min i termin wygaśnięcia pozostają. Lokalnie: 5 testów Node, 13 przypadków UI, 3 rzeczywiste widoki Gospodarki i dokładny samouczek desktop/mobile PASS; 119 artefaktów kanonicznych i świeży audyt zachowania PASS. Pierwszy CI 49595809647 / PUB 89 miał FAILURE przez przechwytywanie kliknięcia; drugi CI 49603612786 / PUB 124 anulowano po dodatkowej regresji przycisku nad Gospodarką. GCP dla nich nie uruchomiono. Nowy CI/PRE-PROD PENDING; dotychczasowy QUALITY HOLD zachowany. [Zakres i dowody](v32/ADMIN2-TEMPORARY-HEART.md).
