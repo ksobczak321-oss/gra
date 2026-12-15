@@ -4152,6 +4152,81 @@ function createFlowDialog(id, title, description) {
   const popup = el('dialog', { id, class: 'island-flow-dialog', 'aria-labelledby': `${id}-title` }, el('header', {}, el('h2', { id: `${id}-title` }, title)), el('div', { class: 'flow-body' }, description));
   document.body.append(popup); return popup;
 }
+/* ADMIN2_TEMPORARY_HEART_BEGIN */
+// A temporary personal greeting, separate from the island and its saved state.
+const ADMIN2_TEMPORARY_HEART_EXPIRES_AT = Date.parse('2026-12-16T16:44:02Z');
+function temporaryAdmin2HeartEligible({ cloud, account, now } = {}) {
+  return cloud?.enabled === true && cloud.preprod === true && cloud.projectId === 'harborlight-dev' &&
+    cloud.local !== true && account?.uid === 'dev-admin2' && Number.isFinite(now) && now > 0 &&
+    now < ADMIN2_TEMPORARY_HEART_EXPIRES_AT;
+}
+function mountAdmin2TemporaryHeart({ cloud = devCloud, account = devAccount, root = document,
+  now = () => Date.now(), schedule = globalThis.setTimeout, cancel = globalThis.clearTimeout } = {}) {
+  if (!temporaryAdmin2HeartEligible({ cloud, account, now: now() }) || !root.body) return null;
+  const popup = root.createElement('aside');
+  popup.id = 'admin2-temporary-heart';
+  popup.hidden = true;
+  popup.setAttribute('role', 'dialog');
+  popup.setAttribute('aria-modal', 'false');
+  popup.setAttribute('aria-labelledby', 'admin2-temporary-heart-title');
+  popup.setAttribute('data-i18n-ignore', '');
+  Object.assign(popup.style, { position: 'fixed', top: '50%', left: '50%', transform: 'translate(-50%, -50%)',
+    zIndex: '2147483000', boxSizing: 'border-box', width: 'min(30rem, calc(100vw - 32px))',
+    maxHeight: 'calc(100dvh - 32px)', overflowY: 'auto', padding: 'clamp(20px, 5vw, 36px)',
+    border: '2px solid #fda4af', borderRadius: '28px', background: '#fff5f7', color: '#9f1239',
+    textAlign: 'center', boxShadow: '0 20px 70px #88133766' });
+  const heart = root.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  heart.setAttribute('viewBox', '0 0 24 24');
+  heart.setAttribute('aria-hidden', 'true');
+  Object.assign(heart.style, { display: 'block', width: '100%', maxHeight: 'min(42vh, 20rem)',
+    fill: '#e11d48', filter: 'drop-shadow(0 8px 12px #fb718566)' });
+  const path = root.createElementNS('http://www.w3.org/2000/svg', 'path');
+  path.setAttribute('d', 'M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z');
+  heart.append(path);
+  const title = root.createElement('h2');
+  title.id = 'admin2-temporary-heart-title';
+  title.textContent = 'kocham Cię Kasiu';
+  Object.assign(title.style, { fontSize: 'clamp(1.7rem, 5vw, 2.7rem)', lineHeight: '1.2', margin: '16px 0 24px' });
+  const dismiss = root.createElement('button');
+  dismiss.type = 'button';
+  dismiss.textContent = 'Zamknij';
+  Object.assign(dismiss.style, { minHeight: '44px', padding: '12px 28px', border: '0', borderRadius: '999px',
+    background: '#be123c', color: '#fff', fontSize: '1rem', fontWeight: '700', cursor: 'pointer' });
+  popup.append(heart, title, dismiss);
+  let closed = false, visibleTimer = null;
+  const close = () => {
+    if (closed) return;
+    closed = true;
+    observer.disconnect();
+    cancel(expiryTimer);
+    if (visibleTimer !== null) cancel(visibleTimer);
+    root.removeEventListener('keydown', onKeydown, true);
+    root.defaultView.removeEventListener('pagehide', close);
+    popup.remove();
+  };
+  const onKeydown = event => {
+    if (event.key !== 'Escape' || popup.hidden) return;
+    event.preventDefault(); event.stopPropagation(); close();
+  };
+  const refresh = () => {
+    if (closed) return;
+    if (!temporaryAdmin2HeartEligible({ cloud, account, now: now() })) { close(); return; }
+    // Let onboarding, puzzles and every native game dialog keep their own flow.
+    popup.hidden = root.documentElement.dataset.gameStartup !== 'ready' || !!root.querySelector('dialog[open]');
+    if (!popup.hidden && visibleTimer === null) visibleTimer = schedule(close, 5 * 60_000);
+  };
+  const observer = new root.defaultView.MutationObserver(refresh);
+  const expiryTimer = schedule(close, ADMIN2_TEMPORARY_HEART_EXPIRES_AT - now());
+  dismiss.addEventListener('click', close);
+  root.addEventListener('keydown', onKeydown, true);
+  root.defaultView.addEventListener('pagehide', close, { once: true });
+  root.body.append(popup);
+  observer.observe(root.documentElement, { subtree: true, childList: true, attributes: true,
+    attributeFilter: ['open', 'data-game-startup'] });
+  refresh();
+  return { element: popup, close };
+}
+/* ADMIN2_TEMPORARY_HEART_END */
 function showWarehouseRecall(beforeIds) {
   const recalledIds = beforeIds.filter(id => { const person = state.residents.find(resident => resident.id === id); return person && (person.pendingRelease || person.workplace !== 'warehouse'); });
   if (!recalledIds.length || state.buildings.townhall.level > 5 || state.carrierRecallNoticeDay === warsawDayKey(Date.now())) return;
@@ -4597,6 +4672,7 @@ try {
 startupPreparing=false;
 if (State.onboardingStatus(state).pending) await beginOnboarding();
 else beginWorldExperience();
+mountAdmin2TemporaryHeart();
 renderHUD();
 setInterval(() => {
   settleForegroundTime();
